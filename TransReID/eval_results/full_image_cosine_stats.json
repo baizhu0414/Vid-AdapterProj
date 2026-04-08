@@ -1,0 +1,16 @@
+{
+  "saved_vehicle_model/reidModel/veri_vit_transreid_stride/transformer_40_selected.pth": {
+    "num_query": 306,
+    "num_gallery": 2190,
+    "same_pairs": 2190,
+    "diff_pairs": 667950,
+    "same_mean": 0.8754740953445435,
+    "same_min": 0.4363246560096741,
+    "same_max": 0.9920745491981506,
+    "diff_mean": 0.15363511443138123,
+    "diff_min": -0.2520712614059448,
+    "diff_max": 0.9517009258270264,
+    "mean_gap": 0.7218389809131622,
+    "hard_gap": -0.5153762698173523
+  }
+}

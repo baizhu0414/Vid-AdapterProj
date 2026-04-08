@@ -1,0 +1,16 @@
+{
+  "saved_vehicle_model/reidModel/veri_vit_transreid_stride_box_finetune/transformer_20.pth": {
+    "num_query": 306,
+    "num_gallery": 2190,
+    "same_pairs": 2190,
+    "diff_pairs": 667950,
+    "same_mean": 0.8343931436538696,
+    "same_min": 0.27564549446105957,
+    "same_max": 0.9921066164970398,
+    "diff_mean": 0.15283428132534027,
+    "diff_min": -0.24996212124824524,
+    "diff_max": 0.9099040031433105,
+    "mean_gap": 0.6815588623285294,
+    "hard_gap": -0.634258508682251
+  }
+}

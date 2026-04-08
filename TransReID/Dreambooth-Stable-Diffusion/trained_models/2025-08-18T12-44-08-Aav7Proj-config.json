@@ -1,0 +1,32 @@
+{
+    "class_word": "amphibious assault vehicle",
+    "config_date_time": "2025-08-18T12-44-08",
+    "debug": false,
+    "flip_percent": 0.0,
+    "gpu": 0,
+    "learning_rate": 1e-06,
+    "max_training_steps": 2000,
+    "model_path": "models/sd15/v1-5-pruned-emaonly.ckpt",
+    "model_repo_id": "",
+    "project_config_filename": "2025-08-18T12-44-08-Aav7Proj-config.json",
+    "project_name": "Aav7Proj",
+    "regularization_images_folder_path": "data/amphi_ass_veh_regu",
+    "save_every_x_steps": 500,
+    "schema": 1,
+    "seed": 23,
+    "token": "aav7",
+    "token_only": false,
+    "training_images": [
+        "001@an aav7 amphibious vehicle.jpg",
+        "005@an aav7 amphibious vehicle.jpg",
+        "003@an aav7 amphibious vehicle.jpg",
+        "004@an aav7 amphibious vehicle.jpg",
+        "006@an aav7 amphibious vehicle.jpg",
+        "002@an aav7 amphibious vehicle.jpg",
+        "009@an aav7 amphibious vehicle.jpg",
+        "008@an aav7 amphibious vehicle.jpg",
+        "007@an aav7 amphibious vehicle.jpg"
+    ],
+    "training_images_count": 9,
+    "training_images_folder_path": "data/AAV7_Amphibious_Assault_Vehicle"
+}

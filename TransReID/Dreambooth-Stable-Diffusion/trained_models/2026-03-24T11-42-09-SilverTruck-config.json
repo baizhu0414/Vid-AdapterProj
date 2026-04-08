@@ -1,0 +1,31 @@
+{
+    "class_word": "silver truck",
+    "config_date_time": "2026-03-24T11-42-09",
+    "debug": false,
+    "flip_percent": 0.0,
+    "gpu": 0,
+    "learning_rate": 1.5e-06,
+    "max_training_steps": 1800,
+    "model_path": "models/sd15/v1-5-pruned-emaonly.ckpt",
+    "model_repo_id": "",
+    "project_config_filename": "2026-03-24T11-42-09-SilverTruck-config.json",
+    "project_name": "SilverTruck",
+    "regularization_images_folder_path": "data/silver-truck-regu",
+    "save_every_x_steps": 500,
+    "schema": 1,
+    "seed": 23,
+    "token": "sks",
+    "token_only": false,
+    "training_images": [
+        "frame_00000.jpg",
+        "frame_00360.jpg",
+        "frame_00235.jpg",
+        "frame_00394.jpg",
+        "frame_00109.jpg",
+        "frame_00296.jpg",
+        "frame_00342.jpg",
+        "frame_00253.jpg"
+    ],
+    "training_images_count": 8,
+    "training_images_folder_path": "/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/3drealcar_dataset/train_adapter_images/2024_07_18_11_51_25/"
+}

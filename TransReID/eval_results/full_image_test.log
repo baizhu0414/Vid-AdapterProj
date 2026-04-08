@@ -1,0 +1,185 @@
+2026-03-19 05:25:40,424 transreid INFO: Namespace(config_file='configs/VeRi/vit_transreid_stride.yml', opts=['TEST.WEIGHT', 'saved_vehicle_model/reidModel/veri_vit_transreid_stride/transformer_40_selected.pth'])
+2026-03-19 05:25:40,424 transreid INFO: Loaded configuration file configs/VeRi/vit_transreid_stride.yml
+2026-03-19 05:25:40,424 transreid INFO: 
+MODEL:
+  PRETRAIN_CHOICE: 'self'
+  PRETRAIN_PATH: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/vit_transreid_veri.pth'
+  RESUME: ''
+  METRIC_LOSS_TYPE: 'triplet'
+  IF_LABELSMOOTH: 'off'
+  IF_WITH_CENTER: 'no'
+  NAME: 'transformer'
+  NO_MARGIN: True
+  TRANSFORMER_TYPE: 'vit_base_patch16_224_TransReID'
+  STRIDE_SIZE: [12, 12]
+  SIE_CAMERA: False
+  SIE_VIEW: False
+  SIE_COE: 3.0
+  JPM: True
+  SHIFT_NUM: 8
+  RE_ARRANGE: True
+
+INPUT:
+  SIZE_TRAIN: [256, 256]
+  SIZE_TEST: [256, 256]
+  PROB: 0.5 # random horizontal flip
+  RE_PROB: 0.5 # random erasing
+  PADDING: 10
+  PIXEL_MEAN: [0.5, 0.5, 0.5]
+  PIXEL_STD: [0.5, 0.5, 0.5]
+
+DATASETS:
+  NAMES: ['veri'] # 这里的名字要和datasets/veri.py中的类名一致，直接修改veri适配我的3drealcar数据集。
+  ROOT_DIR: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/3drealcar_dataset/split'
+
+DATALOADER:
+  SAMPLER: 'softmax_triplet'
+  NUM_INSTANCE: 4
+  NUM_WORKERS: 8
+
+SOLVER:
+  OPTIMIZER_NAME: 'AdamW'
+  MAX_EPOCHS: 60
+  BASE_LR: 3e-5
+  IMS_PER_BATCH: 16
+  WARMUP_METHOD: 'linear'
+  LARGE_FC_LR: False
+  CHECKPOINT_PERIOD: 20
+  LOG_PERIOD: 50
+  EVAL_PERIOD: 20 # # 每20epoch评估一次
+  WEIGHT_DECAY:  1e-4
+  WEIGHT_DECAY_BIAS: 1e-4
+  BIAS_LR_FACTOR: 2
+
+TEST:
+  EVAL: True
+  IMS_PER_BATCH: 64
+  RE_RANKING: False
+  WEIGHT: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/saved_vehicle_model/reidModel/veri_vit_transreid_stride_box_finetune/transformer_10.pth'
+  NECK_FEAT: 'before'
+  FEAT_NORM: 'yes'
+
+OUTPUT_DIR: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/saved_vehicle_model/reidModel/veri_vit_transreid_stride'
+
+
+
+2026-03-19 05:25:40,424 transreid INFO: Running with config:
+DATALOADER:
+  NUM_INSTANCE: 4
+  NUM_WORKERS: 8
+  SAMPLER: softmax_triplet
+DATASETS:
+  NAMES: ['veri']
+  ROOT_DIR: /media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/3drealcar_dataset/split
+INPUT:
+  BOX_EXPAND_RATIO: 0.1
+  BOX_FILL_VALUE: 0
+  BOX_JSON_PATH: 
+  BOX_MIN_SIZE: 64
+  BOX_PADDING_MODE: square
+  PADDING: 10
+  PIXEL_MEAN: [0.5, 0.5, 0.5]
+  PIXEL_STD: [0.5, 0.5, 0.5]
+  PROB: 0.5
+  RE_PROB: 0.5
+  SIZE_TEST: [256, 256]
+  SIZE_TRAIN: [256, 256]
+  USE_BOX_CROP: False
+MODEL:
+  ATT_DROP_RATE: 0.0
+  COS_LAYER: False
+  DEVICE: cuda
+  DEVICE_ID: 0
+  DEVIDE_LENGTH: 4
+  DIST_TRAIN: False
+  DROP_OUT: 0.0
+  DROP_PATH: 0.1
+  ID_LOSS_TYPE: softmax
+  ID_LOSS_WEIGHT: 1.0
+  IF_LABELSMOOTH: off
+  IF_WITH_CENTER: no
+  JPM: True
+  LAST_STRIDE: 1
+  METRIC_LOSS_TYPE: triplet
+  NAME: transformer
+  NECK: bnneck
+  NO_MARGIN: True
+  PRETRAIN_CHOICE: self
+  PRETRAIN_PATH: /media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/vit_transreid_veri.pth
+  RESUME: 
+  RE_ARRANGE: True
+  SHIFT_NUM: 8
+  SHUFFLE_GROUP: 2
+  SIE_CAMERA: False
+  SIE_COE: 3.0
+  SIE_VIEW: False
+  STRIDE_SIZE: [12, 12]
+  TRANSFORMER_TYPE: vit_base_patch16_224_TransReID
+  TRIPLET_LOSS_WEIGHT: 1.0
+OUTPUT_DIR: /media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/saved_vehicle_model/reidModel/veri_vit_transreid_stride
+SOLVER:
+  BASE_LR: 3e-05
+  BIAS_LR_FACTOR: 2
+  CENTER_LOSS_WEIGHT: 0.0005
+  CENTER_LR: 0.5
+  CHECKPOINT_PERIOD: 20
+  COSINE_MARGIN: 0.5
+  COSINE_SCALE: 30
+  EVAL_PERIOD: 20
+  GAMMA: 0.1
+  IMS_PER_BATCH: 16
+  LARGE_FC_LR: False
+  LOG_PERIOD: 50
+  MARGIN: 0.3
+  MAX_EPOCHS: 60
+  MOMENTUM: 0.9
+  OPTIMIZER_NAME: AdamW
+  SEED: 1234
+  STEPS: (40, 70)
+  WARMUP_EPOCHS: 5
+  WARMUP_FACTOR: 0.01
+  WARMUP_METHOD: linear
+  WEIGHT_DECAY: 0.0001
+  WEIGHT_DECAY_BIAS: 0.0001
+TEST:
+  DIST_MAT: dist_mat.npy
+  EVAL: True
+  FEAT_NORM: yes
+  IMS_PER_BATCH: 64
+  NECK_FEAT: before
+  RE_RANKING: False
+  WEIGHT: saved_vehicle_model/reidModel/veri_vit_transreid_stride/transformer_40_selected.pth
+=> 3DRealCar ReID 数据集加载完成
+Dataset statistics:
+  ----------------------------------------
+  subset   | # ids | # images | # cameras
+  ----------------------------------------
+  train    |  1730 |    14164 |         1
+  query    |   306 |      306 |         1
+  gallery  |   306 |     2190 |         1
+  ----------------------------------------
+[INFO] Box crop disabled, using full image
+using Transformer_type: vit_base_patch16_224_TransReID as a backbone
+using stride: [12, 12], and patch number is num_y21 * num_x21
+using drop_out rate is : 0.0
+using attn_drop_out rate is : 0.0
+using drop_path rate is : 0.1
+using shuffle_groups size:2
+using shift_num size:8
+using divide_length size:4
+===========building transformer with JPM module ===========
+Loading pretrained model from saved_vehicle_model/reidModel/veri_vit_transreid_stride/transformer_40_selected.pth (loaded: 210, skipped: 0)
+2026-03-19 05:25:41,498 transreid.test INFO: Enter inferencing
+2026-03-19 05:25:51,836 transreid.eval INFO: The test feature is normalized
+2026-03-19 05:25:51,840 transreid.eval INFO: Query: 306个样本, Gallery: 2190个样本
+2026-03-19 05:25:51,840 transreid.eval INFO: => Computing DistMat with euclidean_distance
+2026-03-19 05:25:51,850 transreid.eval INFO: === 评估配置 ===
+2026-03-19 05:25:51,850 transreid.eval INFO: Query总数: 306, Gallery总数: 2190
+2026-03-19 05:25:51,850 transreid.eval INFO: 使用Camera过滤: False
+2026-03-19 05:25:51,850 transreid.eval INFO: Query与Gallery重叠ID数: 306
+2026-03-19 05:25:51,867 transreid.eval INFO: 有效Query数: 306.0, mAP: 0.9647, Rank-1: 0.9935
+2026-03-19 05:25:51,867 transreid.test INFO: Validation Results 
+2026-03-19 05:25:51,867 transreid.test INFO: mAP: 96.5%
+2026-03-19 05:25:51,867 transreid.test INFO: CMC curve, Rank-1  :99.3%
+2026-03-19 05:25:51,867 transreid.test INFO: CMC curve, Rank-5  :100.0%
+2026-03-19 05:25:51,867 transreid.test INFO: CMC curve, Rank-10 :100.0%

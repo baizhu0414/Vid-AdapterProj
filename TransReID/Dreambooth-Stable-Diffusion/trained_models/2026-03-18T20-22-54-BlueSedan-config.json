@@ -1,0 +1,29 @@
+{
+    "class_word": "blue sedan",
+    "config_date_time": "2026-03-18T20-22-54",
+    "debug": false,
+    "flip_percent": 0.0,
+    "gpu": 0,
+    "learning_rate": 1.5e-06,
+    "max_training_steps": 1800,
+    "model_path": "models/sd15/v1-5-pruned-emaonly.ckpt",
+    "model_repo_id": "",
+    "project_config_filename": "2026-03-18T20-22-54-BlueSedan-config.json",
+    "project_name": "BlueSedan",
+    "regularization_images_folder_path": "data/blue-sedan-regu",
+    "save_every_x_steps": 500,
+    "schema": 1,
+    "seed": 23,
+    "token": "sks",
+    "token_only": false,
+    "training_images": [
+        "frame_00277.jpg",
+        "frame_00000.jpg",
+        "frame_00099.jpg",
+        "frame_00329.jpg",
+        "frame_00240.jpg",
+        "frame_00178.jpg"
+    ],
+    "training_images_count": 6,
+    "training_images_folder_path": "data/blue-sedan"
+}

@@ -1,0 +1,30 @@
+{
+    "class_word": "missile truck",
+    "config_date_time": "2025-10-02T16-32-27",
+    "debug": false,
+    "flip_percent": 0.0,
+    "gpu": 0,
+    "learning_rate": 1e-06,
+    "max_training_steps": 2500,
+    "model_path": "models/sd15/v1-5-pruned-emaonly.ckpt",
+    "model_repo_id": "",
+    "project_config_filename": "2025-10-02T16-32-27-MissileTruck-config.json",
+    "project_name": "MissileTruck",
+    "regularization_images_folder_path": "data/missile-truck-regu",
+    "save_every_x_steps": 500,
+    "schema": 1,
+    "seed": 23,
+    "token": "sks",
+    "token_only": false,
+    "training_images": [
+        "00005@a sks missile truck.png",
+        "00007@a sks missile truck.png",
+        "00002@a sks missile truck.png",
+        "00004@a sks missile truck.png",
+        "00006@a sks missile truck.png",
+        "00001@a sks missile truck.png",
+        "00003@a sks missile truck.png"
+    ],
+    "training_images_count": 7,
+    "training_images_folder_path": "data/missile-truck"
+}

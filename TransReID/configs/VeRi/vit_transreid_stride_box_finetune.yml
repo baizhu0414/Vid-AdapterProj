@@ -1,0 +1,70 @@
+MODEL:
+  PRETRAIN_CHOICE: 'self'
+  # 使用 transformer_40_selected.pth 作为初始化（这是原始训练的最佳模型）
+  PRETRAIN_PATH: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/saved_vehicle_model/reidModel/veri_vit_transreid_stride/transformer_40_selected.pth'
+  RESUME: ''
+  METRIC_LOSS_TYPE: 'triplet'
+  IF_LABELSMOOTH: 'off'
+  IF_WITH_CENTER: 'no'
+  NAME: 'transformer'
+  NO_MARGIN: True
+  TRANSFORMER_TYPE: 'vit_base_patch16_224_TransReID'
+  STRIDE_SIZE: [12, 12]
+  SIE_CAMERA: False
+  SIE_VIEW: False
+  SIE_COE: 3.0
+  JPM: True
+  SHIFT_NUM: 8
+  RE_ARRANGE: True  # 保持与原始模型一致（使用 local feature）
+
+INPUT:
+  SIZE_TRAIN: [256, 256]
+  SIZE_TEST: [256, 256]
+  PROB: 0.5 # random horizontal flip
+  RE_PROB: 0.5 # random erasing
+  PADDING: 10
+  PIXEL_MEAN: [0.5, 0.5, 0.5]
+  PIXEL_STD: [0.5, 0.5, 0.5]
+
+  # ===== Box裁剪相关配置（新增）=====
+  USE_BOX_CROP: True
+  # 使用 box_annotations_split.json（包含split信息，路径格式正确）
+  BOX_JSON_PATH: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/3drealcar_dataset/processed_output/box_annotations_split.json'
+  BOX_PADDING_MODE: 'square'  # 'square': padding成方形, 'stretch': 直接拉伸
+  BOX_EXPAND_RATIO: 0.05       # box扩展比例（防止裁剪太紧）
+  BOX_MIN_SIZE: 64            # 最小box尺寸（过滤太小的box）
+  BOX_FILL_VALUE: 0           # padding填充值 (0=黑色, 128=灰色)
+
+DATASETS:
+  NAMES: ['veri']
+  ROOT_DIR: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/3drealcar_dataset/split'
+
+DATALOADER:
+  SAMPLER: 'softmax_triplet'
+  NUM_INSTANCE: 4
+  NUM_WORKERS: 8
+
+SOLVER:
+  OPTIMIZER_NAME: 'AdamW'
+  MAX_EPOCHS: 30              # 微调减少epoch（从60降到30）
+  BASE_LR: 1e-5               # 微调降低学习率（从3e-5降到1e-5）
+  IMS_PER_BATCH: 16
+  WARMUP_METHOD: 'linear'
+  WARMUP_EPOCHS: 5            # warmup epoch数
+  LARGE_FC_LR: False
+  CHECKPOINT_PERIOD: 10       # 更频繁保存checkpoint（从20降到10）
+  LOG_PERIOD: 50
+  EVAL_PERIOD: 10             # 更频繁评估（从20降到10）
+  WEIGHT_DECAY: 1e-4
+  WEIGHT_DECAY_BIAS: 1e-4
+  BIAS_LR_FACTOR: 2
+
+TEST:
+  EVAL: True
+  IMS_PER_BATCH: 64
+  RE_RANKING: False
+  WEIGHT: ''
+  NECK_FEAT: 'before'
+  FEAT_NORM: 'yes'
+
+OUTPUT_DIR: '/media/c303-2/225b3449-be93-436c-9dca-9188d2e145c21/cuiy/3dgsEnhancedDiffusion/TransReID/saved_vehicle_model/reidModel/veri_vit_transreid_stride_box_finetune'

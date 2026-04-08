@@ -1,0 +1,886 @@
+2026-03-22 12:48:03,439 - INFO - ==================================================
+2026-03-22 12:48:03,439 - INFO - Training Started
+2026-03-22 12:48:03,439 - INFO - Hyperparameters:
+2026-03-22 12:48:03,439 - INFO -   TOTAL_EPOCHS = 50
+2026-03-22 12:48:03,439 - INFO -   BATCH_SIZE = 2
+2026-03-22 12:48:03,439 - INFO -   LEARNING_RATE = 0.0002
+2026-03-22 12:48:03,439 - INFO -   SAVE_INTERVAL = 10
+2026-03-22 12:48:03,439 - INFO -   GRAD_CLIP_NORM = 1.0
+2026-03-22 12:48:03,439 - INFO -   NUM_TOKENS = 4
+2026-03-22 12:48:03,439 - INFO - ==================================================
+2026-03-22 12:48:17,731 - INFO - Step 0 | ID_Cos_Sim_Mean: 0.8833 | ID_Cos_Sim_Std: 0.0532
+2026-03-22 12:48:17,992 - INFO - Step 0 | Grad_Norms: {'id_proj': 0.0955364853143692, 'id_fusion': 6.052661774447188e-06, 'avg_scale': 0.0015449267775693443} | Diff_Loss: 0.6312 | ID_Loss: 0.1167
+2026-03-22 12:51:58,288 - INFO - Step 500 | ID_Cos_Sim_Mean: 0.6158 | ID_Cos_Sim_Std: 0.2981
+2026-03-22 12:55:40,290 - INFO - Step 1000 | ID_Cos_Sim_Mean: 0.0403 | ID_Cos_Sim_Std: 0.0298
+2026-03-22 12:55:40,503 - INFO - Step 1000 | Grad_Norms: {'id_proj': 0.4620833396911621, 'id_fusion': 1.19389733299613e-05, 'avg_scale': 0.0017487356531091791} | Diff_Loss: 0.0136 | ID_Loss: 0.9597
+2026-03-22 12:59:19,938 - INFO - Step 1500 | ID_Cos_Sim_Mean: 0.7347 | ID_Cos_Sim_Std: 0.0263
+2026-03-22 13:03:01,290 - INFO - Step 2000 | ID_Cos_Sim_Mean: 0.5234 | ID_Cos_Sim_Std: 0.2097
+2026-03-22 13:03:01,502 - INFO - Step 2000 | Grad_Norms: {'id_proj': 0.2504862844944, 'id_fusion': 4.552039899863303e-05, 'avg_scale': 0.0010090050354847335} | Diff_Loss: 0.2125 | ID_Loss: 0.4766
+2026-03-22 13:06:41,228 - INFO - Step 2500 | ID_Cos_Sim_Mean: 0.1756 | ID_Cos_Sim_Std: 0.2351
+2026-03-22 13:10:22,337 - INFO - Step 3000 | ID_Cos_Sim_Mean: 0.2206 | ID_Cos_Sim_Std: 0.1890
+2026-03-22 13:10:22,550 - INFO - Step 3000 | Grad_Norms: {'id_proj': 0.6649373173713684, 'id_fusion': 1.7791171558201313e-06, 'avg_scale': 0.0037061759085190715} | Diff_Loss: 0.1252 | ID_Loss: 0.7794
+2026-03-22 13:14:03,682 - INFO - Step 3500 | ID_Cos_Sim_Mean: 0.3959 | ID_Cos_Sim_Std: 0.2624
+2026-03-22 13:17:43,232 - INFO - Step 4000 | ID_Cos_Sim_Mean: 0.4369 | ID_Cos_Sim_Std: 0.4175
+2026-03-22 13:17:43,444 - INFO - Step 4000 | Grad_Norms: {'id_proj': 0.31954070925712585, 'id_fusion': 4.888221155852079e-06, 'avg_scale': 0.0025239663700631354} | Diff_Loss: 0.1266 | ID_Loss: 0.5631
+2026-03-22 13:21:24,778 - INFO - Step 4500 | ID_Cos_Sim_Mean: 0.4255 | ID_Cos_Sim_Std: 0.4014
+2026-03-22 13:25:04,644 - INFO - Step 5000 | ID_Cos_Sim_Mean: 0.6112 | ID_Cos_Sim_Std: 0.3572
+2026-03-22 13:25:04,856 - INFO - Step 5000 | Grad_Norms: {'id_proj': 0.12174159288406372, 'id_fusion': 1.59985211212188e-06, 'avg_scale': 0.0011246469040315787} | Diff_Loss: 0.3927 | ID_Loss: 0.3888
+2026-03-22 13:28:45,629 - INFO - Step 5500 | ID_Cos_Sim_Mean: 0.5940 | ID_Cos_Sim_Std: 0.3520
+2026-03-22 13:32:26,612 - INFO - Step 6000 | ID_Cos_Sim_Mean: 0.4247 | ID_Cos_Sim_Std: 0.4623
+2026-03-22 13:32:26,824 - INFO - Step 6000 | Grad_Norms: {'id_proj': 0.4331204891204834, 'id_fusion': 2.7704983949661255e-05, 'avg_scale': 0.002410417844203039} | Diff_Loss: 0.1156 | ID_Loss: 0.5753
+2026-03-22 13:36:06,512 - INFO - Step 6500 | ID_Cos_Sim_Mean: 0.3740 | ID_Cos_Sim_Std: 0.2288
+2026-03-22 13:39:48,243 - INFO - Step 7000 | ID_Cos_Sim_Mean: 0.1008 | ID_Cos_Sim_Std: 0.0311
+2026-03-22 13:39:48,455 - INFO - Step 7000 | Grad_Norms: {'id_proj': 0.7174490094184875, 'id_fusion': 3.2899435609579086e-05, 'avg_scale': 0.0030751162084925454} | Diff_Loss: 0.0087 | ID_Loss: 0.8992
+2026-03-22 13:43:28,164 - INFO - Step 7500 | ID_Cos_Sim_Mean: 0.6001 | ID_Cos_Sim_Std: 0.5022
+2026-03-22 13:47:09,037 - INFO - Step 8000 | ID_Cos_Sim_Mean: 0.6025 | ID_Cos_Sim_Std: 0.1529
+2026-03-22 13:47:09,249 - INFO - Step 8000 | Grad_Norms: {'id_proj': 0.5986372232437134, 'id_fusion': 2.826307900249958e-05, 'avg_scale': 0.003901254280208377} | Diff_Loss: 0.1709 | ID_Loss: 0.3975
+2026-03-22 13:49:34,251 - INFO - Epoch 1/50 | Step 8330 | Loss: 0.7479 | Diff_Loss: 0.1593 | ID_Loss: 0.5886 | ROI_Ratio: 0.301 | LR: 0.00e+00
+2026-03-22 13:50:50,050 - INFO - Step 8500 | ID_Cos_Sim_Mean: 0.3307 | ID_Cos_Sim_Std: 0.4120
+2026-03-22 13:54:30,248 - INFO - Step 9000 | ID_Cos_Sim_Mean: 0.1953 | ID_Cos_Sim_Std: 0.1281
+2026-03-22 13:54:30,460 - INFO - Step 9000 | Grad_Norms: {'id_proj': 0.7465698719024658, 'id_fusion': 4.310533404350281e-05, 'avg_scale': 0.003936882676214282} | Diff_Loss: 0.0212 | ID_Loss: 0.8047
+2026-03-22 13:58:12,377 - INFO - Step 9500 | ID_Cos_Sim_Mean: 0.4795 | ID_Cos_Sim_Std: 0.4336
+2026-03-22 14:01:51,526 - INFO - Step 10000 | ID_Cos_Sim_Mean: 0.5902 | ID_Cos_Sim_Std: 0.2736
+2026-03-22 14:01:51,738 - INFO - Step 10000 | Grad_Norms: {'id_proj': 0.4730775058269501, 'id_fusion': 1.8322025425732136e-05, 'avg_scale': 0.0018452528474881547} | Diff_Loss: 0.2459 | ID_Loss: 0.4098
+2026-03-22 14:05:32,829 - INFO - Step 10500 | ID_Cos_Sim_Mean: 0.1109 | ID_Cos_Sim_Std: 0.0652
+2026-03-22 14:09:13,489 - INFO - Step 11000 | ID_Cos_Sim_Mean: 0.2324 | ID_Cos_Sim_Std: 0.0103
+2026-03-22 14:09:13,701 - INFO - Step 11000 | Grad_Norms: {'id_proj': 0.9080771207809448, 'id_fusion': 0.00011487281881272793, 'avg_scale': 0.0018986940367540228} | Diff_Loss: 0.0109 | ID_Loss: 0.7676
+2026-03-22 14:12:53,713 - INFO - Step 11500 | ID_Cos_Sim_Mean: 0.4310 | ID_Cos_Sim_Std: 0.0341
+2026-03-22 14:16:35,719 - INFO - Step 12000 | ID_Cos_Sim_Mean: 0.3015 | ID_Cos_Sim_Std: 0.1731
+2026-03-22 14:16:35,931 - INFO - Step 12000 | Grad_Norms: {'id_proj': 0.5245712399482727, 'id_fusion': 1.5285331755876541e-06, 'avg_scale': 0.0017746330495356233} | Diff_Loss: 0.0114 | ID_Loss: 0.6985
+2026-03-22 14:20:15,014 - INFO - Step 12500 | ID_Cos_Sim_Mean: 0.5358 | ID_Cos_Sim_Std: 0.5209
+2026-03-22 14:23:56,140 - INFO - Step 13000 | ID_Cos_Sim_Mean: 0.3484 | ID_Cos_Sim_Std: 0.1274
+2026-03-22 14:23:56,352 - INFO - Step 13000 | Grad_Norms: {'id_proj': 0.5544205904006958, 'id_fusion': 2.7029658667743206e-05, 'avg_scale': 0.0023418105683958856} | Diff_Loss: 0.0966 | ID_Loss: 0.6516
+2026-03-22 14:27:36,467 - INFO - Step 13500 | ID_Cos_Sim_Mean: 0.1551 | ID_Cos_Sim_Std: 0.2121
+2026-03-22 14:31:16,950 - INFO - Step 14000 | ID_Cos_Sim_Mean: 0.9506 | ID_Cos_Sim_Std: 0.0096
+2026-03-22 14:31:17,162 - INFO - Step 14000 | Grad_Norms: {'id_proj': 0.05544356629252434, 'id_fusion': 7.910857675597072e-07, 'avg_scale': 0.0007778915278322529} | Diff_Loss: 0.6065 | ID_Loss: 0.0494
+2026-03-22 14:34:58,517 - INFO - Step 14500 | ID_Cos_Sim_Mean: 0.5355 | ID_Cos_Sim_Std: 0.4595
+2026-03-22 14:38:38,113 - INFO - Step 15000 | ID_Cos_Sim_Mean: 0.2163 | ID_Cos_Sim_Std: 0.0605
+2026-03-22 14:38:38,325 - INFO - Step 15000 | Grad_Norms: {'id_proj': 0.3459794521331787, 'id_fusion': 3.312784247100353e-05, 'avg_scale': 0.002335525803573546} | Diff_Loss: 0.0557 | ID_Loss: 0.7837
+2026-03-22 14:42:19,502 - INFO - Step 15500 | ID_Cos_Sim_Mean: 0.6063 | ID_Cos_Sim_Std: 0.4124
+2026-03-22 14:45:59,803 - INFO - Step 16000 | ID_Cos_Sim_Mean: 0.1202 | ID_Cos_Sim_Std: 0.1454
+2026-03-22 14:46:00,016 - INFO - Step 16000 | Grad_Norms: {'id_proj': 0.4303072392940521, 'id_fusion': 2.3314962163567543e-05, 'avg_scale': 0.0018198013440269278} | Diff_Loss: 0.0304 | ID_Loss: 0.8798
+2026-03-22 14:49:40,456 - INFO - Step 16500 | ID_Cos_Sim_Mean: 0.1463 | ID_Cos_Sim_Std: 0.0422
+2026-03-22 14:50:50,891 - INFO - Epoch 2/50 | Step 16660 | Loss: 0.8435 | Diff_Loss: 0.1536 | ID_Loss: 0.5749 | ROI_Ratio: 0.301 | LR: 1.25e-07
+2026-03-22 14:53:21,902 - INFO - Step 17000 | ID_Cos_Sim_Mean: 0.3317 | ID_Cos_Sim_Std: 0.1465
+2026-03-22 14:53:22,113 - INFO - Step 17000 | Grad_Norms: {'id_proj': 0.7109407782554626, 'id_fusion': 4.724948666989803e-05, 'avg_scale': 0.003638501518253179} | Diff_Loss: 0.0462 | ID_Loss: 0.6683
+2026-03-22 14:57:02,121 - INFO - Step 17500 | ID_Cos_Sim_Mean: 0.5454 | ID_Cos_Sim_Std: 0.6155
+2026-03-22 15:00:43,645 - INFO - Step 18000 | ID_Cos_Sim_Mean: 0.7759 | ID_Cos_Sim_Std: 0.0758
+2026-03-22 15:00:43,857 - INFO - Step 18000 | Grad_Norms: {'id_proj': 0.2264651358127594, 'id_fusion': 1.4638470020145178e-05, 'avg_scale': 0.0008515864537912421} | Diff_Loss: 0.2005 | ID_Loss: 0.2241
+2026-03-22 15:04:23,357 - INFO - Step 18500 | ID_Cos_Sim_Mean: 0.5255 | ID_Cos_Sim_Std: 0.5414
+2026-03-22 15:08:04,361 - INFO - Step 19000 | ID_Cos_Sim_Mean: 0.4798 | ID_Cos_Sim_Std: 0.2691
+2026-03-22 15:08:04,573 - INFO - Step 19000 | Grad_Norms: {'id_proj': 0.9550902247428894, 'id_fusion': 0.00020874477922916412, 'avg_scale': 0.003110705065410002} | Diff_Loss: 0.1184 | ID_Loss: 0.5202
+2026-03-22 15:11:45,158 - INFO - Step 19500 | ID_Cos_Sim_Mean: 0.5715 | ID_Cos_Sim_Std: 0.1889
+2026-03-22 15:15:25,758 - INFO - Step 20000 | ID_Cos_Sim_Mean: 0.2612 | ID_Cos_Sim_Std: 0.0607
+2026-03-22 15:15:25,971 - INFO - Step 20000 | Grad_Norms: {'id_proj': 1.3768141269683838, 'id_fusion': 7.252720388351008e-05, 'avg_scale': 0.006500778047666245} | Diff_Loss: 0.0200 | ID_Loss: 0.7388
+2026-03-22 15:19:07,527 - INFO - Step 20500 | ID_Cos_Sim_Mean: 0.2113 | ID_Cos_Sim_Std: 0.0277
+2026-03-22 15:22:47,195 - INFO - Step 21000 | ID_Cos_Sim_Mean: 0.2733 | ID_Cos_Sim_Std: 0.1427
+2026-03-22 15:22:47,407 - INFO - Step 21000 | Grad_Norms: {'id_proj': 0.6267892718315125, 'id_fusion': 0.00010242382995784283, 'avg_scale': 0.002024126188871378} | Diff_Loss: 0.0597 | ID_Loss: 0.7267
+2026-03-22 15:26:28,198 - INFO - Step 21500 | ID_Cos_Sim_Mean: 0.3705 | ID_Cos_Sim_Std: 0.2364
+2026-03-22 15:30:08,858 - INFO - Step 22000 | ID_Cos_Sim_Mean: 0.3670 | ID_Cos_Sim_Std: 0.0506
+2026-03-22 15:30:09,070 - INFO - Step 22000 | Grad_Norms: {'id_proj': 1.5337586402893066, 'id_fusion': 2.2194581106305122e-05, 'avg_scale': 0.004112721694582433} | Diff_Loss: 0.0406 | ID_Loss: 0.6330
+2026-03-22 15:33:49,141 - INFO - Step 22500 | ID_Cos_Sim_Mean: 0.6946 | ID_Cos_Sim_Std: 0.1809
+2026-03-22 15:37:31,240 - INFO - Step 23000 | ID_Cos_Sim_Mean: 0.2166 | ID_Cos_Sim_Std: 0.2094
+2026-03-22 15:37:31,453 - INFO - Step 23000 | Grad_Norms: {'id_proj': 0.5339064002037048, 'id_fusion': 1.4810647371632513e-05, 'avg_scale': 0.002696435028825661} | Diff_Loss: 0.0617 | ID_Loss: 0.7834
+2026-03-22 15:41:10,595 - INFO - Step 23500 | ID_Cos_Sim_Mean: 0.5413 | ID_Cos_Sim_Std: 0.3240
+2026-03-22 15:44:51,940 - INFO - Step 24000 | ID_Cos_Sim_Mean: 0.5441 | ID_Cos_Sim_Std: 0.0279
+2026-03-22 15:44:52,152 - INFO - Step 24000 | Grad_Norms: {'id_proj': 1.1246323585510254, 'id_fusion': 2.6439318389748223e-05, 'avg_scale': 0.00910612857023807} | Diff_Loss: 0.1854 | ID_Loss: 0.4559
+2026-03-22 15:48:32,360 - INFO - Step 24500 | ID_Cos_Sim_Mean: 0.4458 | ID_Cos_Sim_Std: 0.1290
+2026-03-22 15:52:08,469 - INFO - Epoch 3/50 | Step 24990 | Loss: 0.9307 | Diff_Loss: 0.1529 | ID_Loss: 0.5556 | ROI_Ratio: 0.298 | LR: 2.50e-07
+2026-03-22 15:52:13,514 - INFO - Step 25000 | ID_Cos_Sim_Mean: 0.3582 | ID_Cos_Sim_Std: 0.0486
+2026-03-22 15:52:13,727 - INFO - Step 25000 | Grad_Norms: {'id_proj': 1.0161831378936768, 'id_fusion': 4.034116500406526e-05, 'avg_scale': 0.004620642191184743} | Diff_Loss: 0.0088 | ID_Loss: 0.6418
+2026-03-22 15:55:53,915 - INFO - Step 25500 | ID_Cos_Sim_Mean: 0.0934 | ID_Cos_Sim_Std: 0.0546
+2026-03-22 15:59:34,689 - INFO - Step 26000 | ID_Cos_Sim_Mean: 0.5026 | ID_Cos_Sim_Std: 0.2565
+2026-03-22 15:59:34,901 - INFO - Step 26000 | Grad_Norms: {'id_proj': 0.9329735040664673, 'id_fusion': 0.0001763668842613697, 'avg_scale': 0.00474225608195411} | Diff_Loss: 0.1024 | ID_Loss: 0.4974
+2026-03-22 16:03:16,504 - INFO - Step 26500 | ID_Cos_Sim_Mean: 0.2839 | ID_Cos_Sim_Std: 0.3533
+2026-03-22 16:06:56,183 - INFO - Step 27000 | ID_Cos_Sim_Mean: 0.3951 | ID_Cos_Sim_Std: 0.0261
+2026-03-22 16:06:56,395 - INFO - Step 27000 | Grad_Norms: {'id_proj': 0.5874881744384766, 'id_fusion': 5.262825288809836e-05, 'avg_scale': 0.003530254702127422} | Diff_Loss: 0.0799 | ID_Loss: 0.6049
+2026-03-22 16:10:37,531 - INFO - Step 27500 | ID_Cos_Sim_Mean: 0.3366 | ID_Cos_Sim_Std: 0.0445
+2026-03-22 16:14:17,641 - INFO - Step 28000 | ID_Cos_Sim_Mean: 0.2321 | ID_Cos_Sim_Std: 0.0777
+2026-03-22 16:14:17,854 - INFO - Step 28000 | Grad_Norms: {'id_proj': 0.7536539435386658, 'id_fusion': 5.8842822909355164e-05, 'avg_scale': 0.0031859002883720677} | Diff_Loss: 0.0084 | ID_Loss: 0.7679
+2026-03-22 16:17:58,815 - INFO - Step 28500 | ID_Cos_Sim_Mean: 0.4489 | ID_Cos_Sim_Std: 0.3973
+2026-03-22 16:21:39,839 - INFO - Step 29000 | ID_Cos_Sim_Mean: 0.4032 | ID_Cos_Sim_Std: 0.4483
+2026-03-22 16:21:40,052 - INFO - Step 29000 | Grad_Norms: {'id_proj': 0.7001272439956665, 'id_fusion': 5.1627688662847504e-05, 'avg_scale': 0.004475929903492215} | Diff_Loss: 0.1772 | ID_Loss: 0.5968
+2026-03-22 16:25:20,317 - INFO - Step 29500 | ID_Cos_Sim_Mean: 0.5094 | ID_Cos_Sim_Std: 0.3863
+2026-03-22 16:29:02,121 - INFO - Step 30000 | ID_Cos_Sim_Mean: 0.6442 | ID_Cos_Sim_Std: 0.1234
+2026-03-22 16:29:02,333 - INFO - Step 30000 | Grad_Norms: {'id_proj': 0.47894442081451416, 'id_fusion': 2.957880042231409e-06, 'avg_scale': 0.0030976072212069994} | Diff_Loss: 0.1529 | ID_Loss: 0.3558
+2026-03-22 16:32:41,762 - INFO - Step 30500 | ID_Cos_Sim_Mean: 0.3498 | ID_Cos_Sim_Std: 0.2982
+2026-03-22 16:36:22,813 - INFO - Step 31000 | ID_Cos_Sim_Mean: 0.5583 | ID_Cos_Sim_Std: 0.4936
+2026-03-22 16:36:23,025 - INFO - Step 31000 | Grad_Norms: {'id_proj': 1.3946980237960815, 'id_fusion': 6.597162428079173e-05, 'avg_scale': 0.009114556982240174} | Diff_Loss: 0.2818 | ID_Loss: 0.4417
+2026-03-22 16:40:03,530 - INFO - Step 31500 | ID_Cos_Sim_Mean: 0.2895 | ID_Cos_Sim_Std: 0.3458
+2026-03-22 16:43:44,465 - INFO - Step 32000 | ID_Cos_Sim_Mean: 0.7866 | ID_Cos_Sim_Std: 0.0549
+2026-03-22 16:43:44,677 - INFO - Step 32000 | Grad_Norms: {'id_proj': 0.24947276711463928, 'id_fusion': 4.5963092816236895e-06, 'avg_scale': 0.001226384407345904} | Diff_Loss: 0.3396 | ID_Loss: 0.2134
+2026-03-22 16:47:26,416 - INFO - Step 32500 | ID_Cos_Sim_Mean: 0.8134 | ID_Cos_Sim_Std: 0.0546
+2026-03-22 16:51:06,188 - INFO - Step 33000 | ID_Cos_Sim_Mean: 0.4992 | ID_Cos_Sim_Std: 0.3086
+2026-03-22 16:51:06,401 - INFO - Step 33000 | Grad_Norms: {'id_proj': 0.48042964935302734, 'id_fusion': 1.767673165886663e-05, 'avg_scale': 0.00325140875793295} | Diff_Loss: 0.0754 | ID_Loss: 0.5008
+2026-03-22 16:53:28,459 - INFO - Epoch 4/50 | Step 33320 | Loss: 1.0236 | Diff_Loss: 0.1513 | ID_Loss: 0.5452 | ROI_Ratio: 0.302 | LR: 3.75e-07
+2026-03-22 16:54:47,993 - INFO - Step 33500 | ID_Cos_Sim_Mean: 0.6744 | ID_Cos_Sim_Std: 0.0986
+2026-03-22 16:58:28,220 - INFO - Step 34000 | ID_Cos_Sim_Mean: 0.4818 | ID_Cos_Sim_Std: 0.5231
+2026-03-22 16:58:28,433 - INFO - Step 34000 | Grad_Norms: {'id_proj': 0.6521376371383667, 'id_fusion': 7.553955219918862e-05, 'avg_scale': 0.0035143191716997535} | Diff_Loss: 0.1916 | ID_Loss: 0.5182
+2026-03-22 17:02:08,890 - INFO - Step 34500 | ID_Cos_Sim_Mean: 0.6164 | ID_Cos_Sim_Std: 0.0046
+2026-03-22 17:05:50,629 - INFO - Step 35000 | ID_Cos_Sim_Mean: 0.3068 | ID_Cos_Sim_Std: 0.2158
+2026-03-22 17:05:50,841 - INFO - Step 35000 | Grad_Norms: {'id_proj': 0.7959717512130737, 'id_fusion': 4.490225182962604e-05, 'avg_scale': 0.005377343769396248} | Diff_Loss: 0.0469 | ID_Loss: 0.6932
+2026-03-22 17:09:30,303 - INFO - Step 35500 | ID_Cos_Sim_Mean: 0.1484 | ID_Cos_Sim_Std: 0.0057
+2026-03-22 17:13:11,710 - INFO - Step 36000 | ID_Cos_Sim_Mean: 0.7356 | ID_Cos_Sim_Std: 0.2109
+2026-03-22 17:13:11,922 - INFO - Step 36000 | Grad_Norms: {'id_proj': 0.12994971871376038, 'id_fusion': 1.6337606211891398e-05, 'avg_scale': 0.0007398713869406492} | Diff_Loss: 0.3975 | ID_Loss: 0.2644
+2026-03-22 17:16:51,959 - INFO - Step 36500 | ID_Cos_Sim_Mean: 0.6293 | ID_Cos_Sim_Std: 0.4110
+2026-03-22 17:20:32,678 - INFO - Step 37000 | ID_Cos_Sim_Mean: 0.2124 | ID_Cos_Sim_Std: 0.1244
+2026-03-22 17:20:32,889 - INFO - Step 37000 | Grad_Norms: {'id_proj': 0.7929983735084534, 'id_fusion': 2.60131146205822e-05, 'avg_scale': 0.0025186907444094686} | Diff_Loss: 0.0890 | ID_Loss: 0.7876
+2026-03-22 17:24:13,916 - INFO - Step 37500 | ID_Cos_Sim_Mean: 0.2794 | ID_Cos_Sim_Std: 0.1442
+2026-03-22 17:27:53,885 - INFO - Step 38000 | ID_Cos_Sim_Mean: 0.7303 | ID_Cos_Sim_Std: 0.1087
+2026-03-22 17:27:54,098 - INFO - Step 38000 | Grad_Norms: {'id_proj': 1.3960721492767334, 'id_fusion': 0.00012192325084470212, 'avg_scale': 0.005818427584017627} | Diff_Loss: 0.1819 | ID_Loss: 0.2697
+2026-03-22 17:31:35,453 - INFO - Step 38500 | ID_Cos_Sim_Mean: 0.5067 | ID_Cos_Sim_Std: 0.3427
+2026-03-22 17:35:15,390 - INFO - Step 39000 | ID_Cos_Sim_Mean: 0.7523 | ID_Cos_Sim_Std: 0.1812
+2026-03-22 17:35:15,601 - INFO - Step 39000 | Grad_Norms: {'id_proj': 0.248960942029953, 'id_fusion': 9.73115334090835e-07, 'avg_scale': 0.001969039904906822} | Diff_Loss: 0.3113 | ID_Loss: 0.2477
+2026-03-22 17:38:56,329 - INFO - Step 39500 | ID_Cos_Sim_Mean: 0.2442 | ID_Cos_Sim_Std: 0.0949
+2026-03-22 17:42:37,330 - INFO - Step 40000 | ID_Cos_Sim_Mean: 0.3509 | ID_Cos_Sim_Std: 0.1009
+2026-03-22 17:42:37,543 - INFO - Step 40000 | Grad_Norms: {'id_proj': 0.923503577709198, 'id_fusion': 1.1279941645625513e-05, 'avg_scale': 0.002864950776711339} | Diff_Loss: 0.0096 | ID_Loss: 0.6491
+2026-03-22 17:46:17,276 - INFO - Step 40500 | ID_Cos_Sim_Mean: 0.5542 | ID_Cos_Sim_Std: 0.2839
+2026-03-22 17:49:58,809 - INFO - Step 41000 | ID_Cos_Sim_Mean: 0.9025 | ID_Cos_Sim_Std: 0.0547
+2026-03-22 17:49:59,022 - INFO - Step 41000 | Grad_Norms: {'id_proj': 0.11407224088907242, 'id_fusion': 1.0313106031389907e-05, 'avg_scale': 0.00037209056475262514} | Diff_Loss: 0.4551 | ID_Loss: 0.0975
+2026-03-22 17:53:38,813 - INFO - Step 41500 | ID_Cos_Sim_Mean: 0.7797 | ID_Cos_Sim_Std: 0.1193
+2026-03-22 17:54:45,435 - INFO - Epoch 5/50 | Step 41650 | Loss: 1.1017 | Diff_Loss: 0.1509 | ID_Loss: 0.5282 | ROI_Ratio: 0.300 | LR: 5.00e-07
+2026-03-22 17:57:20,278 - INFO - Step 42000 | ID_Cos_Sim_Mean: 0.5947 | ID_Cos_Sim_Std: 0.4208
+2026-03-22 17:57:20,490 - INFO - Step 42000 | Grad_Norms: {'id_proj': 1.0145378112792969, 'id_fusion': 5.5964086641324684e-05, 'avg_scale': 0.005369575088479905} | Diff_Loss: 0.2244 | ID_Loss: 0.4053
+2026-03-22 18:01:01,394 - INFO - Step 42500 | ID_Cos_Sim_Mean: 0.3596 | ID_Cos_Sim_Std: 0.1445
+2026-03-22 18:04:41,893 - INFO - Step 43000 | ID_Cos_Sim_Mean: 0.5024 | ID_Cos_Sim_Std: 0.5747
+2026-03-22 18:04:42,105 - INFO - Step 43000 | Grad_Norms: {'id_proj': 0.48242470622062683, 'id_fusion': 1.9131975932396017e-05, 'avg_scale': 0.0014321698083676893} | Diff_Loss: 0.3164 | ID_Loss: 0.4976
+2026-03-22 18:08:23,812 - INFO - Step 43500 | ID_Cos_Sim_Mean: 0.6286 | ID_Cos_Sim_Std: 0.1487
+2026-03-22 18:12:03,700 - INFO - Step 44000 | ID_Cos_Sim_Mean: 0.6679 | ID_Cos_Sim_Std: 0.0111
+2026-03-22 18:12:03,912 - INFO - Step 44000 | Grad_Norms: {'id_proj': 0.9861365556716919, 'id_fusion': 3.7697591324103996e-05, 'avg_scale': 0.0052577812639356125} | Diff_Loss: 0.0776 | ID_Loss: 0.3321
+2026-03-22 18:15:44,867 - INFO - Step 44500 | ID_Cos_Sim_Mean: 0.7079 | ID_Cos_Sim_Std: 0.2317
+2026-03-22 18:19:25,621 - INFO - Step 45000 | ID_Cos_Sim_Mean: 0.8417 | ID_Cos_Sim_Std: 0.0804
+2026-03-22 18:19:25,833 - INFO - Step 45000 | Grad_Norms: {'id_proj': 0.5139541029930115, 'id_fusion': 5.407279604696669e-05, 'avg_scale': 0.0038211961182241794} | Diff_Loss: 0.3707 | ID_Loss: 0.1583
+2026-03-22 18:23:06,686 - INFO - Step 45500 | ID_Cos_Sim_Mean: 0.5342 | ID_Cos_Sim_Std: 0.4097
+2026-03-22 18:26:48,621 - INFO - Step 46000 | ID_Cos_Sim_Mean: 0.6118 | ID_Cos_Sim_Std: 0.2906
+2026-03-22 18:26:48,833 - INFO - Step 46000 | Grad_Norms: {'id_proj': 1.4042397737503052, 'id_fusion': 9.872245755104814e-06, 'avg_scale': 0.005227378576819319} | Diff_Loss: 0.2514 | ID_Loss: 0.3882
+2026-03-22 18:30:28,442 - INFO - Step 46500 | ID_Cos_Sim_Mean: 0.2641 | ID_Cos_Sim_Std: 0.0949
+2026-03-22 18:34:09,640 - INFO - Step 47000 | ID_Cos_Sim_Mean: 0.4981 | ID_Cos_Sim_Std: 0.0241
+2026-03-22 18:34:09,853 - INFO - Step 47000 | Grad_Norms: {'id_proj': 2.1958696842193604, 'id_fusion': 5.00338792335242e-05, 'avg_scale': 0.009978339934605174} | Diff_Loss: 0.0623 | ID_Loss: 0.5019
+2026-03-22 18:37:50,428 - INFO - Step 47500 | ID_Cos_Sim_Mean: 0.5366 | ID_Cos_Sim_Std: 0.0737
+2026-03-22 18:41:30,742 - INFO - Step 48000 | ID_Cos_Sim_Mean: 0.4141 | ID_Cos_Sim_Std: 0.1140
+2026-03-22 18:41:30,954 - INFO - Step 48000 | Grad_Norms: {'id_proj': 1.4592180252075195, 'id_fusion': 2.7104031687485985e-05, 'avg_scale': 0.006812802046624711} | Diff_Loss: 0.1035 | ID_Loss: 0.5859
+2026-03-22 18:45:12,758 - INFO - Step 48500 | ID_Cos_Sim_Mean: 0.3337 | ID_Cos_Sim_Std: 0.0309
+2026-03-22 18:48:52,082 - INFO - Step 49000 | ID_Cos_Sim_Mean: 0.5834 | ID_Cos_Sim_Std: 0.4405
+2026-03-22 18:48:52,295 - INFO - Step 49000 | Grad_Norms: {'id_proj': 0.8478208184242249, 'id_fusion': 6.701897655148059e-05, 'avg_scale': 0.0037240120091155404} | Diff_Loss: 0.4327 | ID_Loss: 0.4166
+2026-03-22 18:52:33,332 - INFO - Step 49500 | ID_Cos_Sim_Mean: 0.5944 | ID_Cos_Sim_Std: 0.2967
+2026-03-22 18:56:04,831 - INFO - Epoch 6/50 | Step 49980 | Loss: 1.1807 | Diff_Loss: 0.1542 | ID_Loss: 0.5133 | ROI_Ratio: 0.300 | LR: 6.25e-07
+2026-03-22 18:56:14,214 - INFO - Step 50000 | ID_Cos_Sim_Mean: 0.3532 | ID_Cos_Sim_Std: 0.0830
+2026-03-22 18:56:14,425 - INFO - Step 50000 | Grad_Norms: {'id_proj': 2.074512243270874, 'id_fusion': 4.207759047858417e-05, 'avg_scale': 0.006789753499560902} | Diff_Loss: 0.0456 | ID_Loss: 0.6468
+2026-03-22 18:59:55,259 - INFO - Step 50500 | ID_Cos_Sim_Mean: 0.8971 | ID_Cos_Sim_Std: 0.0928
+2026-03-22 19:03:36,752 - INFO - Step 51000 | ID_Cos_Sim_Mean: 0.5469 | ID_Cos_Sim_Std: 0.4084
+2026-03-22 19:03:36,965 - INFO - Step 51000 | Grad_Norms: {'id_proj': 0.36683419346809387, 'id_fusion': 3.696212388604181e-06, 'avg_scale': 0.0015464591956515505} | Diff_Loss: 0.2923 | ID_Loss: 0.4531
+2026-03-22 19:07:16,839 - INFO - Step 51500 | ID_Cos_Sim_Mean: 0.8437 | ID_Cos_Sim_Std: 0.1852
+2026-03-22 19:10:58,221 - INFO - Step 52000 | ID_Cos_Sim_Mean: 0.5423 | ID_Cos_Sim_Std: 0.2886
+2026-03-22 19:10:58,433 - INFO - Step 52000 | Grad_Norms: {'id_proj': 2.394922971725464, 'id_fusion': 0.0003658366622403264, 'avg_scale': 0.015185573894996196} | Diff_Loss: 0.0618 | ID_Loss: 0.4577
+2026-03-22 19:14:38,365 - INFO - Step 52500 | ID_Cos_Sim_Mean: 0.4815 | ID_Cos_Sim_Std: 0.3179
+2026-03-22 19:18:19,408 - INFO - Step 53000 | ID_Cos_Sim_Mean: 0.6258 | ID_Cos_Sim_Std: 0.0587
+2026-03-22 19:18:19,620 - INFO - Step 53000 | Grad_Norms: {'id_proj': 1.2123453617095947, 'id_fusion': 4.66873862023931e-05, 'avg_scale': 0.006546468212036416} | Diff_Loss: 0.1168 | ID_Loss: 0.3742
+2026-03-22 19:22:00,408 - INFO - Step 53500 | ID_Cos_Sim_Mean: 0.6674 | ID_Cos_Sim_Std: 0.3187
+2026-03-22 19:25:40,463 - INFO - Step 54000 | ID_Cos_Sim_Mean: 0.6519 | ID_Cos_Sim_Std: 0.0189
+2026-03-22 19:25:40,675 - INFO - Step 54000 | Grad_Norms: {'id_proj': 1.5706348419189453, 'id_fusion': 9.996328299166635e-05, 'avg_scale': 0.008055350258473482} | Diff_Loss: 0.2020 | ID_Loss: 0.3481
+2026-03-22 19:29:22,333 - INFO - Step 54500 | ID_Cos_Sim_Mean: 0.3117 | ID_Cos_Sim_Std: 0.1668
+2026-03-22 19:33:02,247 - INFO - Step 55000 | ID_Cos_Sim_Mean: 0.5496 | ID_Cos_Sim_Std: 0.3785
+2026-03-22 19:33:02,458 - INFO - Step 55000 | Grad_Norms: {'id_proj': 1.4832098484039307, 'id_fusion': 8.161611913237721e-05, 'avg_scale': 0.005190853832573339} | Diff_Loss: 0.1022 | ID_Loss: 0.4504
+2026-03-22 19:36:43,162 - INFO - Step 55500 | ID_Cos_Sim_Mean: 0.5589 | ID_Cos_Sim_Std: 0.2367
+2026-03-22 19:40:24,179 - INFO - Step 56000 | ID_Cos_Sim_Mean: 0.6304 | ID_Cos_Sim_Std: 0.2553
+2026-03-22 19:40:24,391 - INFO - Step 56000 | Grad_Norms: {'id_proj': 1.6093007326126099, 'id_fusion': 0.00013504765229299664, 'avg_scale': 0.006423361553970608} | Diff_Loss: 0.1038 | ID_Loss: 0.3696
+2026-03-22 19:44:04,274 - INFO - Step 56500 | ID_Cos_Sim_Mean: 0.4389 | ID_Cos_Sim_Std: 0.2168
+2026-03-22 19:47:45,963 - INFO - Step 57000 | ID_Cos_Sim_Mean: 0.3548 | ID_Cos_Sim_Std: 0.0628
+2026-03-22 19:47:46,175 - INFO - Step 57000 | Grad_Norms: {'id_proj': 2.119112014770508, 'id_fusion': 4.953511233907193e-05, 'avg_scale': 0.008932613282013335} | Diff_Loss: 0.1481 | ID_Loss: 0.6452
+2026-03-22 19:51:26,008 - INFO - Step 57500 | ID_Cos_Sim_Mean: 0.5608 | ID_Cos_Sim_Std: 0.5099
+2026-03-22 19:55:06,952 - INFO - Step 58000 | ID_Cos_Sim_Mean: 0.5038 | ID_Cos_Sim_Std: 0.0741
+2026-03-22 19:55:07,164 - INFO - Step 58000 | Grad_Norms: {'id_proj': 2.3646063804626465, 'id_fusion': 2.6575713491183706e-05, 'avg_scale': 0.005780644381957245} | Diff_Loss: 0.0108 | ID_Loss: 0.4962
+2026-03-22 19:57:23,068 - INFO - Epoch 7/50 | Step 58310 | Loss: 1.2532 | Diff_Loss: 0.1549 | ID_Loss: 0.4992 | ROI_Ratio: 0.307 | LR: 7.50e-07
+2026-03-22 19:58:48,062 - INFO - Step 58500 | ID_Cos_Sim_Mean: 0.4834 | ID_Cos_Sim_Std: 0.2236
+2026-03-22 20:02:28,282 - INFO - Step 59000 | ID_Cos_Sim_Mean: 0.4625 | ID_Cos_Sim_Std: 0.3016
+2026-03-22 20:02:28,494 - INFO - Step 59000 | Grad_Norms: {'id_proj': 2.3127362728118896, 'id_fusion': 2.245252107968554e-05, 'avg_scale': 0.004311948299346113} | Diff_Loss: 0.1448 | ID_Loss: 0.5375
+2026-03-22 20:06:10,316 - INFO - Step 59500 | ID_Cos_Sim_Mean: 0.1926 | ID_Cos_Sim_Std: 0.1519
+2026-03-22 20:09:49,525 - INFO - Step 60000 | ID_Cos_Sim_Mean: 0.2248 | ID_Cos_Sim_Std: 0.0016
+2026-03-22 20:09:49,737 - INFO - Step 60000 | Grad_Norms: {'id_proj': 1.7823407649993896, 'id_fusion': 7.45371071388945e-05, 'avg_scale': 0.0084317561777425} | Diff_Loss: 0.0629 | ID_Loss: 0.7752
+2026-03-22 20:13:31,411 - INFO - Step 60500 | ID_Cos_Sim_Mean: 0.5368 | ID_Cos_Sim_Std: 0.2554
+2026-03-22 20:17:11,554 - INFO - Step 61000 | ID_Cos_Sim_Mean: 0.5307 | ID_Cos_Sim_Std: 0.3324
+2026-03-22 20:17:11,766 - INFO - Step 61000 | Grad_Norms: {'id_proj': 2.422278881072998, 'id_fusion': 5.169528321857797e-06, 'avg_scale': 0.0042400908391755365} | Diff_Loss: 0.1758 | ID_Loss: 0.4693
+2026-03-22 20:20:52,288 - INFO - Step 61500 | ID_Cos_Sim_Mean: 0.3817 | ID_Cos_Sim_Std: 0.0308
+2026-03-22 20:24:34,172 - INFO - Step 62000 | ID_Cos_Sim_Mean: 0.3427 | ID_Cos_Sim_Std: 0.0265
+2026-03-22 20:24:34,384 - INFO - Step 62000 | Grad_Norms: {'id_proj': 3.193333387374878, 'id_fusion': 8.138344128383324e-06, 'avg_scale': 0.006952130404897616} | Diff_Loss: 0.1941 | ID_Loss: 0.6573
+2026-03-22 20:28:13,541 - INFO - Step 62500 | ID_Cos_Sim_Mean: 0.2834 | ID_Cos_Sim_Std: 0.1257
+2026-03-22 20:31:54,585 - INFO - Step 63000 | ID_Cos_Sim_Mean: 0.6348 | ID_Cos_Sim_Std: 0.3062
+2026-03-22 20:31:54,796 - INFO - Step 63000 | Grad_Norms: {'id_proj': 0.4752464294433594, 'id_fusion': 1.1391386578907259e-05, 'avg_scale': 0.0011314147113807849} | Diff_Loss: 0.4173 | ID_Loss: 0.3652
+2026-03-22 20:35:34,707 - INFO - Step 63500 | ID_Cos_Sim_Mean: 0.1650 | ID_Cos_Sim_Std: 0.0159
+2026-03-22 20:39:15,371 - INFO - Step 64000 | ID_Cos_Sim_Mean: 0.2885 | ID_Cos_Sim_Std: 0.1615
+2026-03-22 20:39:15,583 - INFO - Step 64000 | Grad_Norms: {'id_proj': 5.126320838928223, 'id_fusion': 0.0004500446666497737, 'avg_scale': 0.011581396831388702} | Diff_Loss: 0.0101 | ID_Loss: 0.7115
+2026-03-22 20:42:56,959 - INFO - Step 64500 | ID_Cos_Sim_Mean: 0.4676 | ID_Cos_Sim_Std: 0.2204
+2026-03-22 20:46:36,548 - INFO - Step 65000 | ID_Cos_Sim_Mean: 0.2151 | ID_Cos_Sim_Std: 0.0890
+2026-03-22 20:46:36,760 - INFO - Step 65000 | Grad_Norms: {'id_proj': 2.453479051589966, 'id_fusion': 0.0001744357869029045, 'avg_scale': 0.008074394419963937} | Diff_Loss: 0.0897 | ID_Loss: 0.7849
+2026-03-22 20:50:17,856 - INFO - Step 65500 | ID_Cos_Sim_Mean: 0.3796 | ID_Cos_Sim_Std: 0.0165
+2026-03-22 20:53:57,589 - INFO - Step 66000 | ID_Cos_Sim_Mean: 0.2801 | ID_Cos_Sim_Std: 0.1787
+2026-03-22 20:53:57,800 - INFO - Step 66000 | Grad_Norms: {'id_proj': 3.4788081645965576, 'id_fusion': 1.090482601284748e-05, 'avg_scale': 0.015232133169774897} | Diff_Loss: 0.1251 | ID_Loss: 0.7199
+2026-03-22 20:57:38,302 - INFO - Step 66500 | ID_Cos_Sim_Mean: 0.7026 | ID_Cos_Sim_Std: 0.0422
+2026-03-22 20:58:39,536 - INFO - Epoch 8/50 | Step 66640 | Loss: 1.3062 | Diff_Loss: 0.1566 | ID_Loss: 0.4790 | ROI_Ratio: 0.304 | LR: 8.75e-07
+2026-03-22 21:01:19,079 - INFO - Step 67000 | ID_Cos_Sim_Mean: 0.4960 | ID_Cos_Sim_Std: 0.1140
+2026-03-22 21:01:19,291 - INFO - Step 67000 | Grad_Norms: {'id_proj': 1.2564055919647217, 'id_fusion': 3.1112133001443e-05, 'avg_scale': 0.0035679905464576223} | Diff_Loss: 0.2536 | ID_Loss: 0.5040
+2026-03-22 21:04:58,961 - INFO - Step 67500 | ID_Cos_Sim_Mean: 0.4192 | ID_Cos_Sim_Std: 0.0988
+2026-03-22 21:08:40,774 - INFO - Step 68000 | ID_Cos_Sim_Mean: 0.4858 | ID_Cos_Sim_Std: 0.0552
+2026-03-22 21:08:40,985 - INFO - Step 68000 | Grad_Norms: {'id_proj': 3.2276265621185303, 'id_fusion': 0.00018938793800771236, 'avg_scale': 0.007448087664670311} | Diff_Loss: 0.1405 | ID_Loss: 0.5142
+2026-03-22 21:12:19,753 - INFO - Step 68500 | ID_Cos_Sim_Mean: 0.5841 | ID_Cos_Sim_Std: 0.1088
+2026-03-22 21:16:00,928 - INFO - Step 69000 | ID_Cos_Sim_Mean: 0.5421 | ID_Cos_Sim_Std: 0.2159
+2026-03-22 21:16:01,139 - INFO - Step 69000 | Grad_Norms: {'id_proj': 3.431779623031616, 'id_fusion': 0.0002540569403208792, 'avg_scale': 0.00891183322892175} | Diff_Loss: 0.0747 | ID_Loss: 0.4579
+2026-03-22 21:19:40,928 - INFO - Step 69500 | ID_Cos_Sim_Mean: 0.6543 | ID_Cos_Sim_Std: 0.1101
+2026-03-22 21:23:21,320 - INFO - Step 70000 | ID_Cos_Sim_Mean: 0.7649 | ID_Cos_Sim_Std: 0.2275
+2026-03-22 21:23:21,533 - INFO - Step 70000 | Grad_Norms: {'id_proj': 4.000298976898193, 'id_fusion': 0.00028336094692349434, 'avg_scale': 0.01755428982869489} | Diff_Loss: 0.2402 | ID_Loss: 0.2351
+2026-03-22 21:27:03,315 - INFO - Step 70500 | ID_Cos_Sim_Mean: 0.6002 | ID_Cos_Sim_Std: 0.2453
+2026-03-22 21:30:42,425 - INFO - Step 71000 | ID_Cos_Sim_Mean: 0.3631 | ID_Cos_Sim_Std: 0.0449
+2026-03-22 21:30:42,637 - INFO - Step 71000 | Grad_Norms: {'id_proj': 3.0805652141571045, 'id_fusion': 8.127621549647301e-05, 'avg_scale': 0.016222746944549726} | Diff_Loss: 0.2314 | ID_Loss: 0.6369
+2026-03-22 21:34:23,702 - INFO - Step 71500 | ID_Cos_Sim_Mean: 0.6322 | ID_Cos_Sim_Std: 0.3943
+2026-03-22 21:38:03,897 - INFO - Step 72000 | ID_Cos_Sim_Mean: 0.6813 | ID_Cos_Sim_Std: 0.3212
+2026-03-22 21:38:04,109 - INFO - Step 72000 | Grad_Norms: {'id_proj': 1.3027921915054321, 'id_fusion': 8.029062155401334e-05, 'avg_scale': 0.004328780169089441} | Diff_Loss: 0.1298 | ID_Loss: 0.3187
+2026-03-22 21:41:44,452 - INFO - Step 72500 | ID_Cos_Sim_Mean: 0.3792 | ID_Cos_Sim_Std: 0.1622
+2026-03-22 21:45:25,848 - INFO - Step 73000 | ID_Cos_Sim_Mean: 0.5082 | ID_Cos_Sim_Std: 0.2610
+2026-03-22 21:45:26,060 - INFO - Step 73000 | Grad_Norms: {'id_proj': 2.636354684829712, 'id_fusion': 1.3489916455000639e-05, 'avg_scale': 0.010605262130411575} | Diff_Loss: 0.0811 | ID_Loss: 0.4918
+2026-03-22 21:49:05,395 - INFO - Step 73500 | ID_Cos_Sim_Mean: 0.6202 | ID_Cos_Sim_Std: 0.0903
+2026-03-22 21:52:46,735 - INFO - Step 74000 | ID_Cos_Sim_Mean: 0.2098 | ID_Cos_Sim_Std: 0.0824
+2026-03-22 21:52:46,947 - INFO - Step 74000 | Grad_Norms: {'id_proj': 6.05925178527832, 'id_fusion': 8.937956590671092e-05, 'avg_scale': 0.020627228630473837} | Diff_Loss: 0.0218 | ID_Loss: 0.7902
+2026-03-22 21:56:26,878 - INFO - Step 74500 | ID_Cos_Sim_Mean: 0.3226 | ID_Cos_Sim_Std: 0.0632
+2026-03-22 21:59:54,155 - INFO - Epoch 9/50 | Step 74970 | Loss: 1.3415 | Diff_Loss: 0.1573 | ID_Loss: 0.4555 | ROI_Ratio: 0.301 | LR: 1.00e-06
+2026-03-22 22:00:07,907 - INFO - Step 75000 | ID_Cos_Sim_Mean: 0.5309 | ID_Cos_Sim_Std: 0.0558
+2026-03-22 22:00:08,119 - INFO - Step 75000 | Grad_Norms: {'id_proj': 2.420897960662842, 'id_fusion': 0.0002189545484725386, 'avg_scale': 0.005975351170491194} | Diff_Loss: 0.0617 | ID_Loss: 0.4691
+2026-03-22 22:03:47,818 - INFO - Step 75500 | ID_Cos_Sim_Mean: 0.3263 | ID_Cos_Sim_Std: 0.0418
+2026-03-22 22:07:28,666 - INFO - Step 76000 | ID_Cos_Sim_Mean: 0.7258 | ID_Cos_Sim_Std: 0.3296
+2026-03-22 22:07:28,878 - INFO - Step 76000 | Grad_Norms: {'id_proj': 10.300185203552246, 'id_fusion': 0.0007978163775987923, 'avg_scale': 0.033030515420250595} | Diff_Loss: 0.3060 | ID_Loss: 0.2742
+2026-03-22 22:11:09,545 - INFO - Step 76500 | ID_Cos_Sim_Mean: 0.5056 | ID_Cos_Sim_Std: 0.2400
+2026-03-22 22:14:49,423 - INFO - Step 77000 | ID_Cos_Sim_Mean: 0.5762 | ID_Cos_Sim_Std: 0.3939
+2026-03-22 22:14:49,635 - INFO - Step 77000 | Grad_Norms: {'id_proj': 2.3490264415740967, 'id_fusion': 5.923180879108259e-07, 'avg_scale': 0.0036111471436015563} | Diff_Loss: 0.1506 | ID_Loss: 0.4238
+2026-03-22 22:18:31,003 - INFO - Step 77500 | ID_Cos_Sim_Mean: 0.6060 | ID_Cos_Sim_Std: 0.1859
+2026-03-22 22:22:10,863 - INFO - Step 78000 | ID_Cos_Sim_Mean: 0.6600 | ID_Cos_Sim_Std: 0.4237
+2026-03-22 22:22:11,076 - INFO - Step 78000 | Grad_Norms: {'id_proj': 1.788804531097412, 'id_fusion': 2.229108304163674e-06, 'avg_scale': 0.005076437748357421} | Diff_Loss: 0.3275 | ID_Loss: 0.3400
+2026-03-22 22:25:51,693 - INFO - Step 78500 | ID_Cos_Sim_Mean: 0.7218 | ID_Cos_Sim_Std: 0.0039
+2026-03-22 22:29:32,339 - INFO - Step 79000 | ID_Cos_Sim_Mean: 0.4691 | ID_Cos_Sim_Std: 0.0593
+2026-03-22 22:29:32,551 - INFO - Step 79000 | Grad_Norms: {'id_proj': 6.39289665222168, 'id_fusion': 0.00010931431461358443, 'avg_scale': 0.02828762148419628} | Diff_Loss: 0.0664 | ID_Loss: 0.5309
+2026-03-22 22:33:12,650 - INFO - Step 79500 | ID_Cos_Sim_Mean: 0.5209 | ID_Cos_Sim_Std: 0.1312
+2026-03-22 22:36:54,308 - INFO - Step 80000 | ID_Cos_Sim_Mean: 0.5153 | ID_Cos_Sim_Std: 0.0199
+2026-03-22 22:36:54,520 - INFO - Step 80000 | Grad_Norms: {'id_proj': 6.3665876388549805, 'id_fusion': 0.00013909525296185166, 'avg_scale': 0.016365360239433357} | Diff_Loss: 0.1217 | ID_Loss: 0.4847
+2026-03-22 22:40:33,803 - INFO - Step 80500 | ID_Cos_Sim_Mean: 0.5268 | ID_Cos_Sim_Std: 0.1997
+2026-03-22 22:44:14,714 - INFO - Step 81000 | ID_Cos_Sim_Mean: 0.4064 | ID_Cos_Sim_Std: 0.0511
+2026-03-22 22:44:14,925 - INFO - Step 81000 | Grad_Norms: {'id_proj': 5.247030735015869, 'id_fusion': 0.0004383769992273301, 'avg_scale': 0.019479854589008028} | Diff_Loss: 0.0916 | ID_Loss: 0.5936
+2026-03-22 22:47:55,780 - INFO - Step 81500 | ID_Cos_Sim_Mean: 0.5837 | ID_Cos_Sim_Std: 0.4538
+2026-03-22 22:51:35,860 - INFO - Step 82000 | ID_Cos_Sim_Mean: 0.7044 | ID_Cos_Sim_Std: 0.2941
+2026-03-22 22:51:36,072 - INFO - Step 82000 | Grad_Norms: {'id_proj': 4.213589668273926, 'id_fusion': 0.00032363453647121787, 'avg_scale': 0.017732347616401967} | Diff_Loss: 0.3854 | ID_Loss: 0.2956
+2026-03-22 22:55:17,399 - INFO - Step 82500 | ID_Cos_Sim_Mean: 0.3253 | ID_Cos_Sim_Std: 0.1451
+2026-03-22 22:58:56,844 - INFO - Step 83000 | ID_Cos_Sim_Mean: 0.9145 | ID_Cos_Sim_Std: 0.0075
+2026-03-22 22:58:57,057 - INFO - Step 83000 | Grad_Norms: {'id_proj': 0.6606503129005432, 'id_fusion': 3.499422689401399e-07, 'avg_scale': 0.003234570390304725} | Diff_Loss: 0.5953 | ID_Loss: 0.0855
+2026-03-22 23:01:10,385 - INFO - Epoch 10/50 | Step 83300 | Loss: 1.3532 | Diff_Loss: 0.1599 | ID_Loss: 0.4262 | ROI_Ratio: 0.300 | LR: 1.13e-06
+2026-03-22 23:02:40,466 - INFO - Step 83500 | ID_Cos_Sim_Mean: 0.6333 | ID_Cos_Sim_Std: 0.1203
+2026-03-22 23:06:20,083 - INFO - Step 84000 | ID_Cos_Sim_Mean: 0.6155 | ID_Cos_Sim_Std: 0.0438
+2026-03-22 23:06:20,295 - INFO - Step 84000 | Grad_Norms: {'id_proj': 5.788949489593506, 'id_fusion': 0.0007258421392180026, 'avg_scale': 0.014327226502246049} | Diff_Loss: 0.1658 | ID_Loss: 0.3845
+2026-03-22 23:10:01,032 - INFO - Step 84500 | ID_Cos_Sim_Mean: 0.6367 | ID_Cos_Sim_Std: 0.2107
+2026-03-22 23:13:41,690 - INFO - Step 85000 | ID_Cos_Sim_Mean: 0.5484 | ID_Cos_Sim_Std: 0.0345
+2026-03-22 23:13:41,902 - INFO - Step 85000 | Grad_Norms: {'id_proj': 6.185791969299316, 'id_fusion': 0.0001557887444505468, 'avg_scale': 0.021428155130706728} | Diff_Loss: 0.1127 | ID_Loss: 0.4516
+2026-03-22 23:17:22,369 - INFO - Step 85500 | ID_Cos_Sim_Mean: 0.8350 | ID_Cos_Sim_Std: 0.0325
+2026-03-22 23:21:03,909 - INFO - Step 86000 | ID_Cos_Sim_Mean: 0.6392 | ID_Cos_Sim_Std: 0.3312
+2026-03-22 23:21:04,121 - INFO - Step 86000 | Grad_Norms: {'id_proj': 5.09128475189209, 'id_fusion': 0.00028201835812069476, 'avg_scale': 0.014029809186467901} | Diff_Loss: 0.2146 | ID_Loss: 0.3608
+2026-03-22 23:24:43,126 - INFO - Step 86500 | ID_Cos_Sim_Mean: 0.7252 | ID_Cos_Sim_Std: 0.2306
+2026-03-22 23:28:24,405 - INFO - Step 87000 | ID_Cos_Sim_Mean: 0.7107 | ID_Cos_Sim_Std: 0.0807
+2026-03-22 23:28:24,617 - INFO - Step 87000 | Grad_Norms: {'id_proj': 4.639599323272705, 'id_fusion': 5.490643889061175e-05, 'avg_scale': 0.012948188625159673} | Diff_Loss: 0.1742 | ID_Loss: 0.2893
+2026-03-22 23:32:04,960 - INFO - Step 87500 | ID_Cos_Sim_Mean: 0.7686 | ID_Cos_Sim_Std: 0.1993
+2026-03-22 23:35:45,298 - INFO - Step 88000 | ID_Cos_Sim_Mean: 0.7603 | ID_Cos_Sim_Std: 0.0796
+2026-03-22 23:35:45,511 - INFO - Step 88000 | Grad_Norms: {'id_proj': 4.671575546264648, 'id_fusion': 0.00017364759696647525, 'avg_scale': 0.009157079948636238} | Diff_Loss: 0.1123 | ID_Loss: 0.2397
+2026-03-22 23:39:27,219 - INFO - Step 88500 | ID_Cos_Sim_Mean: 0.4670 | ID_Cos_Sim_Std: 0.0541
+2026-03-22 23:43:06,450 - INFO - Step 89000 | ID_Cos_Sim_Mean: 0.5962 | ID_Cos_Sim_Std: 0.2695
+2026-03-22 23:43:06,663 - INFO - Step 89000 | Grad_Norms: {'id_proj': 4.461923122406006, 'id_fusion': 0.00010975181794492528, 'avg_scale': 0.009270859914977336} | Diff_Loss: 0.1894 | ID_Loss: 0.4038
+2026-03-22 23:46:47,659 - INFO - Step 89500 | ID_Cos_Sim_Mean: 0.4108 | ID_Cos_Sim_Std: 0.1031
+2026-03-22 23:50:28,010 - INFO - Step 90000 | ID_Cos_Sim_Mean: 0.7519 | ID_Cos_Sim_Std: 0.3291
+2026-03-22 23:50:28,223 - INFO - Step 90000 | Grad_Norms: {'id_proj': 3.654388904571533, 'id_fusion': 0.00010436484444653615, 'avg_scale': 0.0076663412946800236} | Diff_Loss: 0.3843 | ID_Loss: 0.2481
+2026-03-22 23:54:08,519 - INFO - Step 90500 | ID_Cos_Sim_Mean: 0.6075 | ID_Cos_Sim_Std: 0.0564
+2026-03-22 23:57:49,982 - INFO - Step 91000 | ID_Cos_Sim_Mean: 0.4179 | ID_Cos_Sim_Std: 0.0692
+2026-03-22 23:57:50,194 - INFO - Step 91000 | Grad_Norms: {'id_proj': 5.688614845275879, 'id_fusion': 0.00035924179246649146, 'avg_scale': 0.02579527187936037} | Diff_Loss: 0.0282 | ID_Loss: 0.5821
+2026-03-23 00:01:29,515 - INFO - Step 91500 | ID_Cos_Sim_Mean: 0.7966 | ID_Cos_Sim_Std: 0.2175
+2026-03-23 00:02:26,758 - INFO - Epoch 11/50 | Step 91630 | Loss: 1.3473 | Diff_Loss: 0.1614 | ID_Loss: 0.3953 | ROI_Ratio: 0.301 | LR: 1.25e-06
+2026-03-23 00:05:11,630 - INFO - Step 92000 | ID_Cos_Sim_Mean: 0.5528 | ID_Cos_Sim_Std: 0.0899
+2026-03-23 00:05:11,842 - INFO - Step 92000 | Grad_Norms: {'id_proj': 5.519813060760498, 'id_fusion': 2.148753628716804e-05, 'avg_scale': 0.02855239853306557} | Diff_Loss: 0.0360 | ID_Loss: 0.4472
+2026-03-23 00:08:51,524 - INFO - Step 92500 | ID_Cos_Sim_Mean: 0.5158 | ID_Cos_Sim_Std: 0.0195
+2026-03-23 00:12:32,469 - INFO - Step 93000 | ID_Cos_Sim_Mean: 0.6735 | ID_Cos_Sim_Std: 0.2838
+2026-03-23 00:12:32,681 - INFO - Step 93000 | Grad_Norms: {'id_proj': 3.993255615234375, 'id_fusion': 0.0001999486848944798, 'avg_scale': 0.010229171875835164} | Diff_Loss: 0.1412 | ID_Loss: 0.3265
+2026-03-23 00:16:12,953 - INFO - Step 93500 | ID_Cos_Sim_Mean: 0.6980 | ID_Cos_Sim_Std: 0.0963
+2026-03-23 00:19:53,056 - INFO - Step 94000 | ID_Cos_Sim_Mean: 0.4615 | ID_Cos_Sim_Std: 0.1086
+2026-03-23 00:19:53,268 - INFO - Step 94000 | Grad_Norms: {'id_proj': 7.380629062652588, 'id_fusion': 3.345934965182096e-05, 'avg_scale': 0.023570595687488094} | Diff_Loss: 0.0233 | ID_Loss: 0.5385
+2026-03-23 00:23:34,823 - INFO - Step 94500 | ID_Cos_Sim_Mean: 0.7718 | ID_Cos_Sim_Std: 0.2173
+2026-03-23 00:27:13,891 - INFO - Step 95000 | ID_Cos_Sim_Mean: 0.7200 | ID_Cos_Sim_Std: 0.2156
+2026-03-23 00:27:14,102 - INFO - Step 95000 | Grad_Norms: {'id_proj': 4.4392313957214355, 'id_fusion': 0.0004564042901620269, 'avg_scale': 0.011572986240935279} | Diff_Loss: 0.0856 | ID_Loss: 0.2800
+2026-03-23 00:30:55,095 - INFO - Step 95500 | ID_Cos_Sim_Mean: 0.6585 | ID_Cos_Sim_Std: 0.0335
+2026-03-23 00:34:35,467 - INFO - Step 96000 | ID_Cos_Sim_Mean: 0.7367 | ID_Cos_Sim_Std: 0.0511
+2026-03-23 00:34:35,679 - INFO - Step 96000 | Grad_Norms: {'id_proj': 6.6918745040893555, 'id_fusion': 0.00043332952191121876, 'avg_scale': 0.019194863005395746} | Diff_Loss: 0.0249 | ID_Loss: 0.2633
+2026-03-23 00:38:16,051 - INFO - Step 96500 | ID_Cos_Sim_Mean: 0.8758 | ID_Cos_Sim_Std: 0.0864
+2026-03-23 00:41:58,041 - INFO - Step 97000 | ID_Cos_Sim_Mean: 0.6148 | ID_Cos_Sim_Std: 0.2312
+2026-03-23 00:41:58,253 - INFO - Step 97000 | Grad_Norms: {'id_proj': 4.4038519859313965, 'id_fusion': 0.00024087008205242455, 'avg_scale': 0.013574147789768176} | Diff_Loss: 0.0909 | ID_Loss: 0.3852
+2026-03-23 00:45:37,343 - INFO - Step 97500 | ID_Cos_Sim_Mean: 0.6157 | ID_Cos_Sim_Std: 0.3023
+2026-03-23 00:49:18,557 - INFO - Step 98000 | ID_Cos_Sim_Mean: 0.7480 | ID_Cos_Sim_Std: 0.2315
+2026-03-23 00:49:18,769 - INFO - Step 98000 | Grad_Norms: {'id_proj': 4.993531703948975, 'id_fusion': 6.575219595106319e-05, 'avg_scale': 0.014865002564420138} | Diff_Loss: 0.1240 | ID_Loss: 0.2520
+2026-03-23 00:52:58,767 - INFO - Step 98500 | ID_Cos_Sim_Mean: 0.7581 | ID_Cos_Sim_Std: 0.1186
+2026-03-23 00:56:39,294 - INFO - Step 99000 | ID_Cos_Sim_Mean: 0.6836 | ID_Cos_Sim_Std: 0.2144
+2026-03-23 00:56:39,506 - INFO - Step 99000 | Grad_Norms: {'id_proj': 4.565253257751465, 'id_fusion': 9.028625936480239e-05, 'avg_scale': 0.008603510681268745} | Diff_Loss: 0.2467 | ID_Loss: 0.3164
+2026-03-23 01:00:21,133 - INFO - Step 99500 | ID_Cos_Sim_Mean: 0.8068 | ID_Cos_Sim_Std: 0.1075
+2026-03-23 01:03:42,796 - INFO - Epoch 12/50 | Step 99960 | Loss: 1.2533 | Diff_Loss: 0.1628 | ID_Loss: 0.3635 | ROI_Ratio: 0.301 | LR: 1.38e-06
+2026-03-23 01:04:01,263 - INFO - Step 100000 | ID_Cos_Sim_Mean: 0.6492 | ID_Cos_Sim_Std: 0.2840
+2026-03-23 01:04:01,475 - INFO - Step 100000 | Grad_Norms: {'id_proj': 3.463438034057617, 'id_fusion': 0.0001250882778549567, 'avg_scale': 0.01128188901361682} | Diff_Loss: 0.0893 | ID_Loss: 0.3508
+2026-03-23 01:07:42,936 - INFO - Step 100500 | ID_Cos_Sim_Mean: 0.8234 | ID_Cos_Sim_Std: 0.2078
+2026-03-23 01:11:22,474 - INFO - Step 101000 | ID_Cos_Sim_Mean: 0.8063 | ID_Cos_Sim_Std: 0.1120
+2026-03-23 01:11:22,686 - INFO - Step 101000 | Grad_Norms: {'id_proj': 8.02224063873291, 'id_fusion': 0.00048570221406407654, 'avg_scale': 0.03594792930834956} | Diff_Loss: 0.3503 | ID_Loss: 0.1937
+2026-03-23 01:15:03,343 - INFO - Step 101500 | ID_Cos_Sim_Mean: 0.7745 | ID_Cos_Sim_Std: 0.1825
+2026-03-23 01:18:43,967 - INFO - Step 102000 | ID_Cos_Sim_Mean: 0.5335 | ID_Cos_Sim_Std: 0.0414
+2026-03-23 01:18:44,179 - INFO - Step 102000 | Grad_Norms: {'id_proj': 9.165840148925781, 'id_fusion': 0.00025260026450268924, 'avg_scale': 0.02225122719778483} | Diff_Loss: 0.0852 | ID_Loss: 0.4665
+2026-03-23 01:22:24,189 - INFO - Step 102500 | ID_Cos_Sim_Mean: 0.8946 | ID_Cos_Sim_Std: 0.0751
+2026-03-23 01:26:06,269 - INFO - Step 103000 | ID_Cos_Sim_Mean: 0.6403 | ID_Cos_Sim_Std: 0.2292
+2026-03-23 01:26:06,481 - INFO - Step 103000 | Grad_Norms: {'id_proj': 6.152356147766113, 'id_fusion': 0.0002998410491272807, 'avg_scale': 0.024082237752736546} | Diff_Loss: 0.0506 | ID_Loss: 0.3597
+2026-03-23 01:29:45,541 - INFO - Step 103500 | ID_Cos_Sim_Mean: 0.5823 | ID_Cos_Sim_Std: 0.4840
+2026-03-23 01:33:26,794 - INFO - Step 104000 | ID_Cos_Sim_Mean: 0.5945 | ID_Cos_Sim_Std: 0.0526
+2026-03-23 01:33:27,006 - INFO - Step 104000 | Grad_Norms: {'id_proj': 6.3048176765441895, 'id_fusion': 0.00036173337139189243, 'avg_scale': 0.016965660739515442} | Diff_Loss: 0.0935 | ID_Loss: 0.4055
+2026-03-23 01:37:07,330 - INFO - Step 104500 | ID_Cos_Sim_Mean: 0.6274 | ID_Cos_Sim_Std: 0.2144
+2026-03-23 01:40:47,404 - INFO - Step 105000 | ID_Cos_Sim_Mean: 0.8904 | ID_Cos_Sim_Std: 0.0437
+2026-03-23 01:40:47,616 - INFO - Step 105000 | Grad_Norms: {'id_proj': 1.541260838508606, 'id_fusion': 5.66299058846198e-05, 'avg_scale': 0.005875288987226668} | Diff_Loss: 0.3486 | ID_Loss: 0.1096
+2026-03-23 01:44:29,415 - INFO - Step 105500 | ID_Cos_Sim_Mean: 0.8968 | ID_Cos_Sim_Std: 0.0019
+2026-03-23 01:48:08,628 - INFO - Step 106000 | ID_Cos_Sim_Mean: 0.7415 | ID_Cos_Sim_Std: 0.1812
+2026-03-23 01:48:08,840 - INFO - Step 106000 | Grad_Norms: {'id_proj': 4.397012710571289, 'id_fusion': 0.0003986430529039353, 'avg_scale': 0.006018973381287651} | Diff_Loss: 0.3265 | ID_Loss: 0.2585
+2026-03-23 01:51:49,752 - INFO - Step 106500 | ID_Cos_Sim_Mean: 0.4540 | ID_Cos_Sim_Std: 0.0291
+2026-03-23 01:55:29,986 - INFO - Step 107000 | ID_Cos_Sim_Mean: 0.5469 | ID_Cos_Sim_Std: 0.0185
+2026-03-23 01:55:30,198 - INFO - Step 107000 | Grad_Norms: {'id_proj': 7.125234127044678, 'id_fusion': 2.7452320864540525e-05, 'avg_scale': 0.02023962127714185} | Diff_Loss: 0.0136 | ID_Loss: 0.4531
+2026-03-23 01:59:10,585 - INFO - Step 107500 | ID_Cos_Sim_Mean: 0.6177 | ID_Cos_Sim_Std: 0.1097
+2026-03-23 02:02:52,324 - INFO - Step 108000 | ID_Cos_Sim_Mean: 0.6346 | ID_Cos_Sim_Std: 0.4111
+2026-03-23 02:02:52,535 - INFO - Step 108000 | Grad_Norms: {'id_proj': 4.324305534362793, 'id_fusion': 0.0002471703046467155, 'avg_scale': 0.012429430817064713} | Diff_Loss: 0.2047 | ID_Loss: 0.3654
+2026-03-23 02:04:59,352 - INFO - Epoch 13/50 | Step 108290 | Loss: 1.1345 | Diff_Loss: 0.1663 | ID_Loss: 0.3227 | ROI_Ratio: 0.301 | LR: 1.50e-06
+2026-03-23 02:06:31,956 - INFO - Step 108500 | ID_Cos_Sim_Mean: 0.7258 | ID_Cos_Sim_Std: 0.0098
+2026-03-23 02:10:13,007 - INFO - Step 109000 | ID_Cos_Sim_Mean: 0.8928 | ID_Cos_Sim_Std: 0.0607
+2026-03-23 02:10:13,219 - INFO - Step 109000 | Grad_Norms: {'id_proj': 1.5696594715118408, 'id_fusion': 4.487065780267585e-06, 'avg_scale': 0.0031288734116969863} | Diff_Loss: 0.2589 | ID_Loss: 0.1072
+2026-03-23 02:13:52,479 - INFO - Step 109500 | ID_Cos_Sim_Mean: 0.8567 | ID_Cos_Sim_Std: 0.0717
+2026-03-23 02:17:33,951 - INFO - Step 110000 | ID_Cos_Sim_Mean: 0.5506 | ID_Cos_Sim_Std: 0.2600
+2026-03-23 02:17:34,162 - INFO - Step 110000 | Grad_Norms: {'id_proj': 5.6769633293151855, 'id_fusion': 8.06163006927818e-05, 'avg_scale': 0.014693934237584472} | Diff_Loss: 0.1242 | ID_Loss: 0.4494
+2026-03-23 02:21:13,903 - INFO - Step 110500 | ID_Cos_Sim_Mean: 0.8192 | ID_Cos_Sim_Std: 0.1675
+2026-03-23 02:24:54,766 - INFO - Step 111000 | ID_Cos_Sim_Mean: 0.6069 | ID_Cos_Sim_Std: 0.1603
+2026-03-23 02:24:54,978 - INFO - Step 111000 | Grad_Norms: {'id_proj': 6.993239879608154, 'id_fusion': 0.0009964988566935062, 'avg_scale': 0.013692273878405103} | Diff_Loss: 0.1079 | ID_Loss: 0.3931
+2026-03-23 02:28:35,624 - INFO - Step 111500 | ID_Cos_Sim_Mean: 0.6172 | ID_Cos_Sim_Std: 0.1627
+2026-03-23 02:32:15,443 - INFO - Step 112000 | ID_Cos_Sim_Mean: 0.5568 | ID_Cos_Sim_Std: 0.2721
+2026-03-23 02:32:15,654 - INFO - Step 112000 | Grad_Norms: {'id_proj': 3.270561933517456, 'id_fusion': 9.381251584272832e-05, 'avg_scale': 0.007975620923389215} | Diff_Loss: 0.2636 | ID_Loss: 0.4432
+2026-03-23 02:35:57,029 - INFO - Step 112500 | ID_Cos_Sim_Mean: 0.6994 | ID_Cos_Sim_Std: 0.1243
+2026-03-23 02:39:36,884 - INFO - Step 113000 | ID_Cos_Sim_Mean: 0.6354 | ID_Cos_Sim_Std: 0.0711
+2026-03-23 02:39:37,096 - INFO - Step 113000 | Grad_Norms: {'id_proj': 6.348663330078125, 'id_fusion': 0.0005777904880233109, 'avg_scale': 0.027260938375547994} | Diff_Loss: 0.2111 | ID_Loss: 0.3646
+2026-03-23 02:43:17,718 - INFO - Step 113500 | ID_Cos_Sim_Mean: 0.6400 | ID_Cos_Sim_Std: 0.1221
+2026-03-23 02:46:58,685 - INFO - Step 114000 | ID_Cos_Sim_Mean: 0.7676 | ID_Cos_Sim_Std: 0.0948
+2026-03-23 02:46:58,897 - INFO - Step 114000 | Grad_Norms: {'id_proj': 5.703744411468506, 'id_fusion': 0.0003108944511041045, 'avg_scale': 0.00985080169630237} | Diff_Loss: 0.1433 | ID_Loss: 0.2324
+2026-03-23 02:50:38,498 - INFO - Step 114500 | ID_Cos_Sim_Mean: 0.8681 | ID_Cos_Sim_Std: 0.1199
+2026-03-23 02:54:20,163 - INFO - Step 115000 | ID_Cos_Sim_Mean: 0.6723 | ID_Cos_Sim_Std: 0.1128
+2026-03-23 02:54:20,374 - INFO - Step 115000 | Grad_Norms: {'id_proj': 8.24258041381836, 'id_fusion': 2.2927979443920776e-05, 'avg_scale': 0.02748098733036386} | Diff_Loss: 0.2699 | ID_Loss: 0.3277
+2026-03-23 02:57:59,711 - INFO - Step 115500 | ID_Cos_Sim_Mean: 0.6101 | ID_Cos_Sim_Std: 0.1483
+2026-03-23 03:01:41,018 - INFO - Step 116000 | ID_Cos_Sim_Mean: 0.7706 | ID_Cos_Sim_Std: 0.0066
+2026-03-23 03:01:41,230 - INFO - Step 116000 | Grad_Norms: {'id_proj': 5.524683475494385, 'id_fusion': 3.905364064848982e-05, 'avg_scale': 0.01633258986112196} | Diff_Loss: 0.0415 | ID_Loss: 0.2294
+2026-03-23 03:05:21,734 - INFO - Step 116500 | ID_Cos_Sim_Mean: 0.7820 | ID_Cos_Sim_Std: 0.1030
+2026-03-23 03:06:15,319 - INFO - Epoch 14/50 | Step 116620 | Loss: 1.0174 | Diff_Loss: 0.1703 | ID_Loss: 0.2824 | ROI_Ratio: 0.303 | LR: 1.63e-06
+2026-03-23 03:09:02,346 - INFO - Step 117000 | ID_Cos_Sim_Mean: 0.6134 | ID_Cos_Sim_Std: 0.1212
+2026-03-23 03:09:02,558 - INFO - Step 117000 | Grad_Norms: {'id_proj': 6.71140193939209, 'id_fusion': 0.00010175468196393922, 'avg_scale': 0.011199140400549368} | Diff_Loss: 0.2541 | ID_Loss: 0.3866
+2026-03-23 03:12:44,271 - INFO - Step 117500 | ID_Cos_Sim_Mean: 0.7555 | ID_Cos_Sim_Std: 0.0193
+2026-03-23 03:16:23,481 - INFO - Step 118000 | ID_Cos_Sim_Mean: 0.4761 | ID_Cos_Sim_Std: 0.2619
+2026-03-23 03:16:23,693 - INFO - Step 118000 | Grad_Norms: {'id_proj': 5.086315631866455, 'id_fusion': 6.659436621703207e-05, 'avg_scale': 0.009211397573380964} | Diff_Loss: 0.0981 | ID_Loss: 0.5239
+2026-03-23 03:20:04,629 - INFO - Step 118500 | ID_Cos_Sim_Mean: 0.7665 | ID_Cos_Sim_Std: 0.0581
+2026-03-23 03:23:44,986 - INFO - Step 119000 | ID_Cos_Sim_Mean: 0.8630 | ID_Cos_Sim_Std: 0.1504
+2026-03-23 03:23:45,198 - INFO - Step 119000 | Grad_Norms: {'id_proj': 5.074171543121338, 'id_fusion': 0.0001609436731087044, 'avg_scale': 0.006163706926599843} | Diff_Loss: 0.1543 | ID_Loss: 0.1370
+2026-03-23 03:27:25,538 - INFO - Step 119500 | ID_Cos_Sim_Mean: 0.6991 | ID_Cos_Sim_Std: 0.0948
+2026-03-23 03:31:07,517 - INFO - Step 120000 | ID_Cos_Sim_Mean: 0.7892 | ID_Cos_Sim_Std: 0.1624
+2026-03-23 03:31:07,728 - INFO - Step 120000 | Grad_Norms: {'id_proj': 7.380965709686279, 'id_fusion': 5.454877100419253e-05, 'avg_scale': 0.007640911902853986} | Diff_Loss: 0.2183 | ID_Loss: 0.2108
+2026-03-23 03:34:46,656 - INFO - Step 120500 | ID_Cos_Sim_Mean: 0.8650 | ID_Cos_Sim_Std: 0.0690
+2026-03-23 03:38:27,856 - INFO - Step 121000 | ID_Cos_Sim_Mean: 0.8535 | ID_Cos_Sim_Std: 0.1419
+2026-03-23 03:38:28,068 - INFO - Step 121000 | Grad_Norms: {'id_proj': 5.472109317779541, 'id_fusion': 0.00037192594027146697, 'avg_scale': 0.011613949699949444} | Diff_Loss: 0.3966 | ID_Loss: 0.1465
+2026-03-23 03:42:08,049 - INFO - Step 121500 | ID_Cos_Sim_Mean: 0.6949 | ID_Cos_Sim_Std: 0.1108
+2026-03-23 03:45:48,604 - INFO - Step 122000 | ID_Cos_Sim_Mean: 0.6958 | ID_Cos_Sim_Std: 0.1212
+2026-03-23 03:45:48,817 - INFO - Step 122000 | Grad_Norms: {'id_proj': 5.222312927246094, 'id_fusion': 0.00032486606505699456, 'avg_scale': 0.00908506361884065} | Diff_Loss: 0.1428 | ID_Loss: 0.3042
+2026-03-23 03:49:30,120 - INFO - Step 122500 | ID_Cos_Sim_Mean: 0.7093 | ID_Cos_Sim_Std: 0.2537
+2026-03-23 03:53:09,566 - INFO - Step 123000 | ID_Cos_Sim_Mean: 0.6696 | ID_Cos_Sim_Std: 0.1499
+2026-03-23 03:53:09,778 - INFO - Step 123000 | Grad_Norms: {'id_proj': 4.912108421325684, 'id_fusion': 0.0002265018702019006, 'avg_scale': 0.01144159618706908} | Diff_Loss: 0.1722 | ID_Loss: 0.3304
+2026-03-23 03:56:50,997 - INFO - Step 123500 | ID_Cos_Sim_Mean: 0.6919 | ID_Cos_Sim_Std: 0.0398
+2026-03-23 04:00:31,252 - INFO - Step 124000 | ID_Cos_Sim_Mean: 0.9402 | ID_Cos_Sim_Std: 0.0244
+2026-03-23 04:00:31,464 - INFO - Step 124000 | Grad_Norms: {'id_proj': 0.4618209898471832, 'id_fusion': 7.349442967097275e-06, 'avg_scale': 0.002051654453680385} | Diff_Loss: 0.3559 | ID_Loss: 0.0597
+2026-03-23 04:04:11,819 - INFO - Step 124500 | ID_Cos_Sim_Mean: 0.5733 | ID_Cos_Sim_Std: 0.0710
+2026-03-23 04:07:30,735 - INFO - Epoch 15/50 | Step 124950 | Loss: 0.9152 | Diff_Loss: 0.1737 | ID_Loss: 0.2472 | ROI_Ratio: 0.302 | LR: 1.75e-06
+2026-03-23 04:07:53,568 - INFO - Step 125000 | ID_Cos_Sim_Mean: 0.9243 | ID_Cos_Sim_Std: 0.0618
+2026-03-23 04:07:53,782 - INFO - Step 125000 | Grad_Norms: {'id_proj': 0.5482035875320435, 'id_fusion': 6.124757055658847e-05, 'avg_scale': 0.002038021712110094} | Diff_Loss: 0.3935 | ID_Loss: 0.0757
+2026-03-23 04:11:33,323 - INFO - Step 125500 | ID_Cos_Sim_Mean: 0.6502 | ID_Cos_Sim_Std: 0.0562
+2026-03-23 04:15:14,766 - INFO - Step 126000 | ID_Cos_Sim_Mean: 0.7989 | ID_Cos_Sim_Std: 0.1640
+2026-03-23 04:15:14,981 - INFO - Step 126000 | Grad_Norms: {'id_proj': 8.893864631652832, 'id_fusion': 0.0001304841716773808, 'avg_scale': 0.01205926928014378} | Diff_Loss: 0.1601 | ID_Loss: 0.2011
+2026-03-23 04:18:54,594 - INFO - Step 126500 | ID_Cos_Sim_Mean: 0.8001 | ID_Cos_Sim_Std: 0.0518
+2026-03-23 04:22:35,625 - INFO - Step 127000 | ID_Cos_Sim_Mean: 0.7445 | ID_Cos_Sim_Std: 0.0298
+2026-03-23 04:22:35,837 - INFO - Step 127000 | Grad_Norms: {'id_proj': 8.186440467834473, 'id_fusion': 7.68373574828729e-05, 'avg_scale': 0.008968863045083708} | Diff_Loss: 0.0883 | ID_Loss: 0.2555
+2026-03-23 04:26:16,476 - INFO - Step 127500 | ID_Cos_Sim_Mean: 0.7091 | ID_Cos_Sim_Std: 0.2065
+2026-03-23 04:29:56,298 - INFO - Step 128000 | ID_Cos_Sim_Mean: 0.8286 | ID_Cos_Sim_Std: 0.1475
+2026-03-23 04:29:56,510 - INFO - Step 128000 | Grad_Norms: {'id_proj': 4.006710529327393, 'id_fusion': 0.00015706304111517966, 'avg_scale': 0.009448909357161028} | Diff_Loss: 0.2354 | ID_Loss: 0.1714
+2026-03-23 04:33:37,741 - INFO - Step 128500 | ID_Cos_Sim_Mean: 0.9324 | ID_Cos_Sim_Std: 0.0136
+2026-03-23 04:37:17,284 - INFO - Step 129000 | ID_Cos_Sim_Mean: 0.7400 | ID_Cos_Sim_Std: 0.1735
+2026-03-23 04:37:17,496 - INFO - Step 129000 | Grad_Norms: {'id_proj': 6.072311878204346, 'id_fusion': 0.00015670890570618212, 'avg_scale': 0.022501732630189508} | Diff_Loss: 0.1176 | ID_Loss: 0.2600
+2026-03-23 04:40:58,552 - INFO - Step 129500 | ID_Cos_Sim_Mean: 0.6938 | ID_Cos_Sim_Std: 0.2611
+2026-03-23 04:44:39,198 - INFO - Step 130000 | ID_Cos_Sim_Mean: 0.8709 | ID_Cos_Sim_Std: 0.0961
+2026-03-23 04:44:39,410 - INFO - Step 130000 | Grad_Norms: {'id_proj': 5.669875144958496, 'id_fusion': 0.00016536287148483098, 'avg_scale': 0.016551762713788776} | Diff_Loss: 0.1815 | ID_Loss: 0.1291
+2026-03-23 04:48:19,416 - INFO - Step 130500 | ID_Cos_Sim_Mean: 0.8647 | ID_Cos_Sim_Std: 0.0435
+2026-03-23 04:52:01,026 - INFO - Step 131000 | ID_Cos_Sim_Mean: 0.6843 | ID_Cos_Sim_Std: 0.1503
+2026-03-23 04:52:01,238 - INFO - Step 131000 | Grad_Norms: {'id_proj': 9.588671684265137, 'id_fusion': 0.00013938368647359312, 'avg_scale': 0.015195391351880971} | Diff_Loss: 0.1237 | ID_Loss: 0.3157
+2026-03-23 04:55:40,434 - INFO - Step 131500 | ID_Cos_Sim_Mean: 0.7900 | ID_Cos_Sim_Std: 0.0089
+2026-03-23 04:59:21,544 - INFO - Step 132000 | ID_Cos_Sim_Mean: 0.8592 | ID_Cos_Sim_Std: 0.1204
+2026-03-23 04:59:21,757 - INFO - Step 132000 | Grad_Norms: {'id_proj': 4.482645511627197, 'id_fusion': 0.0003455227706581354, 'avg_scale': 0.008889206605090294} | Diff_Loss: 0.3890 | ID_Loss: 0.1408
+2026-03-23 05:03:02,247 - INFO - Step 132500 | ID_Cos_Sim_Mean: 0.8274 | ID_Cos_Sim_Std: 0.0045
+2026-03-23 05:06:42,530 - INFO - Step 133000 | ID_Cos_Sim_Mean: 0.8636 | ID_Cos_Sim_Std: 0.0845
+2026-03-23 05:06:42,741 - INFO - Step 133000 | Grad_Norms: {'id_proj': 4.713131427764893, 'id_fusion': 0.00026554835494607687, 'avg_scale': 0.02027395451477787} | Diff_Loss: 0.2773 | ID_Loss: 0.1364
+2026-03-23 05:08:45,903 - INFO - Epoch 16/50 | Step 133280 | Loss: 0.8336 | Diff_Loss: 0.1783 | ID_Loss: 0.2184 | ROI_Ratio: 0.297 | LR: 1.88e-06
+2026-03-23 05:10:24,583 - INFO - Step 133500 | ID_Cos_Sim_Mean: 0.8406 | ID_Cos_Sim_Std: 0.0150
+2026-03-23 05:14:04,141 - INFO - Step 134000 | ID_Cos_Sim_Mean: 0.7954 | ID_Cos_Sim_Std: 0.0481
+2026-03-23 05:14:04,353 - INFO - Step 134000 | Grad_Norms: {'id_proj': 6.494970321655273, 'id_fusion': 0.00045711241546086967, 'avg_scale': 0.012494278068515996} | Diff_Loss: 0.0962 | ID_Loss: 0.2046
+2026-03-23 05:17:45,777 - INFO - Step 134500 | ID_Cos_Sim_Mean: 0.7594 | ID_Cos_Sim_Std: 0.0701
+2026-03-23 05:21:25,904 - INFO - Step 135000 | ID_Cos_Sim_Mean: 0.7166 | ID_Cos_Sim_Std: 0.0600
+2026-03-23 05:21:26,116 - INFO - Step 135000 | Grad_Norms: {'id_proj': 7.616392135620117, 'id_fusion': 2.8418469810276292e-05, 'avg_scale': 0.01833433355204761} | Diff_Loss: 0.0435 | ID_Loss: 0.2834
+2026-03-23 05:25:06,851 - INFO - Step 135500 | ID_Cos_Sim_Mean: 0.7690 | ID_Cos_Sim_Std: 0.0749
+2026-03-23 05:28:47,818 - INFO - Step 136000 | ID_Cos_Sim_Mean: 0.6114 | ID_Cos_Sim_Std: 0.3103
+2026-03-23 05:28:48,030 - INFO - Step 136000 | Grad_Norms: {'id_proj': 2.931776523590088, 'id_fusion': 0.0002999602002091706, 'avg_scale': 0.014690676565805916} | Diff_Loss: 0.3503 | ID_Loss: 0.3886
+2026-03-23 05:32:27,697 - INFO - Step 136500 | ID_Cos_Sim_Mean: 0.8176 | ID_Cos_Sim_Std: 0.0137
+2026-03-23 05:36:09,218 - INFO - Step 137000 | ID_Cos_Sim_Mean: 0.8347 | ID_Cos_Sim_Std: 0.0458
+2026-03-23 05:36:09,431 - INFO - Step 137000 | Grad_Norms: {'id_proj': 6.132557392120361, 'id_fusion': 0.0003820557030849159, 'avg_scale': 0.007879699316617916} | Diff_Loss: 0.0221 | ID_Loss: 0.1653
+2026-03-23 05:39:48,749 - INFO - Step 137500 | ID_Cos_Sim_Mean: 0.8307 | ID_Cos_Sim_Std: 0.0169
+2026-03-23 05:43:29,932 - INFO - Step 138000 | ID_Cos_Sim_Mean: 0.8441 | ID_Cos_Sim_Std: 0.0098
+2026-03-23 05:43:30,144 - INFO - Step 138000 | Grad_Norms: {'id_proj': 4.481522083282471, 'id_fusion': 0.00015290812007151544, 'avg_scale': 0.009043975191161735} | Diff_Loss: 0.0587 | ID_Loss: 0.1559
+2026-03-23 05:47:10,489 - INFO - Step 138500 | ID_Cos_Sim_Mean: 0.8376 | ID_Cos_Sim_Std: 0.0494
+2026-03-23 05:50:50,554 - INFO - Step 139000 | ID_Cos_Sim_Mean: 0.8110 | ID_Cos_Sim_Std: 0.0734
+2026-03-23 05:50:50,766 - INFO - Step 139000 | Grad_Norms: {'id_proj': 9.326353073120117, 'id_fusion': 0.00012160679034423083, 'avg_scale': 0.01567068542317429} | Diff_Loss: 0.1619 | ID_Loss: 0.1890
+2026-03-23 05:54:32,359 - INFO - Step 139500 | ID_Cos_Sim_Mean: 0.6407 | ID_Cos_Sim_Std: 0.1346
+2026-03-23 05:58:11,488 - INFO - Step 140000 | ID_Cos_Sim_Mean: 0.9206 | ID_Cos_Sim_Std: 0.0013
+2026-03-23 05:58:11,700 - INFO - Step 140000 | Grad_Norms: {'id_proj': 2.000931739807129, 'id_fusion': 0.00011903288395842537, 'avg_scale': 0.007239380534883821} | Diff_Loss: 0.4265 | ID_Loss: 0.0794
+2026-03-23 06:01:52,617 - INFO - Step 140500 | ID_Cos_Sim_Mean: 0.7247 | ID_Cos_Sim_Std: 0.1223
+2026-03-23 06:05:33,017 - INFO - Step 141000 | ID_Cos_Sim_Mean: 0.5512 | ID_Cos_Sim_Std: 0.2079
+2026-03-23 06:05:33,229 - INFO - Step 141000 | Grad_Norms: {'id_proj': 4.477203369140625, 'id_fusion': 0.00029670889489352703, 'avg_scale': 0.010362067809182918} | Diff_Loss: 0.2442 | ID_Loss: 0.4488
+2026-03-23 06:09:13,458 - INFO - Step 141500 | ID_Cos_Sim_Mean: 0.8436 | ID_Cos_Sim_Std: 0.0379
+2026-03-23 06:10:01,612 - INFO - Epoch 17/50 | Step 141610 | Loss: 0.7663 | Diff_Loss: 0.1795 | ID_Loss: 0.1956 | ROI_Ratio: 0.301 | LR: 2.00e-06
+2026-03-23 06:12:54,739 - INFO - Step 142000 | ID_Cos_Sim_Mean: 0.7129 | ID_Cos_Sim_Std: 0.2654
+2026-03-23 06:12:54,952 - INFO - Step 142000 | Grad_Norms: {'id_proj': 0.9061617851257324, 'id_fusion': 7.876551535446197e-06, 'avg_scale': 0.0014771031919735833} | Diff_Loss: 0.3853 | ID_Loss: 0.2871
+2026-03-23 06:16:34,907 - INFO - Step 142500 | ID_Cos_Sim_Mean: 0.8181 | ID_Cos_Sim_Std: 0.0882
+2026-03-23 06:20:16,391 - INFO - Step 143000 | ID_Cos_Sim_Mean: 0.7881 | ID_Cos_Sim_Std: 0.0246
+2026-03-23 06:20:16,603 - INFO - Step 143000 | Grad_Norms: {'id_proj': 9.093897819519043, 'id_fusion': 0.00011343534424668178, 'avg_scale': 0.0155255270874477} | Diff_Loss: 0.0503 | ID_Loss: 0.2119
+2026-03-23 06:23:55,857 - INFO - Step 143500 | ID_Cos_Sim_Mean: 0.8012 | ID_Cos_Sim_Std: 0.0318
+2026-03-23 06:27:36,801 - INFO - Step 144000 | ID_Cos_Sim_Mean: 0.8112 | ID_Cos_Sim_Std: 0.0965
+2026-03-23 06:27:37,013 - INFO - Step 144000 | Grad_Norms: {'id_proj': 5.638697147369385, 'id_fusion': 6.844192103017122e-05, 'avg_scale': 0.012450018264644314} | Diff_Loss: 0.0143 | ID_Loss: 0.1888
+2026-03-23 06:31:17,214 - INFO - Step 144500 | ID_Cos_Sim_Mean: 0.8018 | ID_Cos_Sim_Std: 0.1412
+2026-03-23 06:34:57,821 - INFO - Step 145000 | ID_Cos_Sim_Mean: 0.8317 | ID_Cos_Sim_Std: 0.0493
+2026-03-23 06:34:58,034 - INFO - Step 145000 | Grad_Norms: {'id_proj': 3.683171272277832, 'id_fusion': 2.9194334274507128e-05, 'avg_scale': 0.006493481786492339} | Diff_Loss: 0.1831 | ID_Loss: 0.1683
+2026-03-23 06:38:39,614 - INFO - Step 145500 | ID_Cos_Sim_Mean: 0.8654 | ID_Cos_Sim_Std: 0.1154
+2026-03-23 06:42:21,174 - INFO - Step 146000 | ID_Cos_Sim_Mean: 0.7302 | ID_Cos_Sim_Std: 0.0230
+2026-03-23 06:42:21,386 - INFO - Step 146000 | Grad_Norms: {'id_proj': 7.146383762359619, 'id_fusion': 0.00041444753878749907, 'avg_scale': 0.016952326774116955} | Diff_Loss: 0.2944 | ID_Loss: 0.2698
+2026-03-23 06:46:02,133 - INFO - Step 146500 | ID_Cos_Sim_Mean: 0.9219 | ID_Cos_Sim_Std: 0.0002
+2026-03-23 06:49:42,663 - INFO - Step 147000 | ID_Cos_Sim_Mean: 0.7937 | ID_Cos_Sim_Std: 0.0719
+2026-03-23 06:49:42,875 - INFO - Step 147000 | Grad_Norms: {'id_proj': 9.041900634765625, 'id_fusion': 0.0006041002925485373, 'avg_scale': 0.019165992449870828} | Diff_Loss: 0.0142 | ID_Loss: 0.2063
+2026-03-23 06:53:22,939 - INFO - Step 147500 | ID_Cos_Sim_Mean: 0.8135 | ID_Cos_Sim_Std: 0.0807
+2026-03-23 06:57:04,943 - INFO - Step 148000 | ID_Cos_Sim_Mean: 0.9111 | ID_Cos_Sim_Std: 0.0109
+2026-03-23 06:57:05,155 - INFO - Step 148000 | Grad_Norms: {'id_proj': 2.916240930557251, 'id_fusion': 5.80974156036973e-05, 'avg_scale': 0.008673329637531424} | Diff_Loss: 0.2776 | ID_Loss: 0.0889
+2026-03-23 07:00:44,217 - INFO - Step 148500 | ID_Cos_Sim_Mean: 0.7414 | ID_Cos_Sim_Std: 0.0474
+2026-03-23 07:04:25,406 - INFO - Step 149000 | ID_Cos_Sim_Mean: 0.7912 | ID_Cos_Sim_Std: 0.1618
+2026-03-23 07:04:25,618 - INFO - Step 149000 | Grad_Norms: {'id_proj': 6.025119781494141, 'id_fusion': 2.8162792659713887e-05, 'avg_scale': 0.009761725830685464} | Diff_Loss: 0.0982 | ID_Loss: 0.2088
+2026-03-23 07:08:06,081 - INFO - Step 149500 | ID_Cos_Sim_Mean: 0.8378 | ID_Cos_Sim_Std: 0.1221
+2026-03-23 07:11:20,001 - INFO - Epoch 18/50 | Step 149940 | Loss: 0.7239 | Diff_Loss: 0.1819 | ID_Loss: 0.1807 | ROI_Ratio: 0.301 | LR: 2.13e-06
+2026-03-23 07:11:46,840 - INFO - Step 150000 | ID_Cos_Sim_Mean: 0.8593 | ID_Cos_Sim_Std: 0.0048
+2026-03-23 07:11:47,052 - INFO - Step 150000 | Grad_Norms: {'id_proj': 4.90359354019165, 'id_fusion': 0.00011884249397553504, 'avg_scale': 0.010985518851157394} | Diff_Loss: 0.0218 | ID_Loss: 0.1407
+2026-03-23 07:15:27,126 - INFO - Step 150500 | ID_Cos_Sim_Mean: 0.8251 | ID_Cos_Sim_Std: 0.0233
+2026-03-23 07:19:07,586 - INFO - Step 151000 | ID_Cos_Sim_Mean: 0.8424 | ID_Cos_Sim_Std: 0.0810
+2026-03-23 07:19:07,798 - INFO - Step 151000 | Grad_Norms: {'id_proj': 4.284564018249512, 'id_fusion': 9.72058842307888e-05, 'avg_scale': 0.010159067977838276} | Diff_Loss: 0.3719 | ID_Loss: 0.1576
+2026-03-23 07:22:48,793 - INFO - Step 151500 | ID_Cos_Sim_Mean: 0.9307 | ID_Cos_Sim_Std: 0.0147
+2026-03-23 07:26:28,720 - INFO - Step 152000 | ID_Cos_Sim_Mean: 0.8214 | ID_Cos_Sim_Std: 0.1113
+2026-03-23 07:26:28,944 - INFO - Step 152000 | Grad_Norms: {'id_proj': 5.830482006072998, 'id_fusion': 0.0003470273222774267, 'avg_scale': 0.01049310573762341} | Diff_Loss: 0.1061 | ID_Loss: 0.1786
+2026-03-23 07:30:10,079 - INFO - Step 152500 | ID_Cos_Sim_Mean: 0.9097 | ID_Cos_Sim_Std: 0.0746
+2026-03-23 07:33:49,872 - INFO - Step 153000 | ID_Cos_Sim_Mean: 0.7275 | ID_Cos_Sim_Std: 0.1980
+2026-03-23 07:33:50,085 - INFO - Step 153000 | Grad_Norms: {'id_proj': 6.818467617034912, 'id_fusion': 0.00017599607235752046, 'avg_scale': 0.024251897259091493} | Diff_Loss: 0.1786 | ID_Loss: 0.2725
+2026-03-23 07:37:30,836 - INFO - Step 153500 | ID_Cos_Sim_Mean: 0.9115 | ID_Cos_Sim_Std: 0.0159
+2026-03-23 07:41:11,935 - INFO - Step 154000 | ID_Cos_Sim_Mean: 0.8367 | ID_Cos_Sim_Std: 0.0522
+2026-03-23 07:41:12,147 - INFO - Step 154000 | Grad_Norms: {'id_proj': 5.071811199188232, 'id_fusion': 0.00010706336615839973, 'avg_scale': 0.009158892917184858} | Diff_Loss: 0.1314 | ID_Loss: 0.1633
+2026-03-23 07:44:51,461 - INFO - Step 154500 | ID_Cos_Sim_Mean: 0.8501 | ID_Cos_Sim_Std: 0.0068
+2026-03-23 07:48:33,183 - INFO - Step 155000 | ID_Cos_Sim_Mean: 0.8790 | ID_Cos_Sim_Std: 0.0560
+2026-03-23 07:48:33,395 - INFO - Step 155000 | Grad_Norms: {'id_proj': 4.616846561431885, 'id_fusion': 0.00010789898806251585, 'avg_scale': 0.011617161020694766} | Diff_Loss: 0.2197 | ID_Loss: 0.1210
+2026-03-23 07:52:13,070 - INFO - Step 155500 | ID_Cos_Sim_Mean: 0.7997 | ID_Cos_Sim_Std: 0.0396
+2026-03-23 07:55:54,004 - INFO - Step 156000 | ID_Cos_Sim_Mean: 0.9066 | ID_Cos_Sim_Std: 0.0057
+2026-03-23 07:55:54,216 - INFO - Step 156000 | Grad_Norms: {'id_proj': 3.8145875930786133, 'id_fusion': 0.00010007293167291209, 'avg_scale': 0.014125439645795268} | Diff_Loss: 0.1844 | ID_Loss: 0.0934
+2026-03-23 07:59:35,063 - INFO - Step 156500 | ID_Cos_Sim_Mean: 0.6402 | ID_Cos_Sim_Std: 0.3916
+2026-03-23 08:03:14,889 - INFO - Step 157000 | ID_Cos_Sim_Mean: 0.7196 | ID_Cos_Sim_Std: 0.1328
+2026-03-23 08:03:15,101 - INFO - Step 157000 | Grad_Norms: {'id_proj': 3.7152726650238037, 'id_fusion': 0.00017169854254461825, 'avg_scale': 0.00942257357564813} | Diff_Loss: 0.3632 | ID_Loss: 0.2804
+2026-03-23 08:06:56,562 - INFO - Step 157500 | ID_Cos_Sim_Mean: 0.8257 | ID_Cos_Sim_Std: 0.0255
+2026-03-23 08:10:36,326 - INFO - Step 158000 | ID_Cos_Sim_Mean: 0.7628 | ID_Cos_Sim_Std: 0.2279
+2026-03-23 08:10:36,537 - INFO - Step 158000 | Grad_Norms: {'id_proj': 3.472107410430908, 'id_fusion': 9.027460328070447e-05, 'avg_scale': 0.010467757576407166} | Diff_Loss: 0.2646 | ID_Loss: 0.2372
+2026-03-23 08:12:36,323 - INFO - Epoch 19/50 | Step 158270 | Loss: 0.6824 | Diff_Loss: 0.1841 | ID_Loss: 0.1661 | ROI_Ratio: 0.300 | LR: 2.25e-06
+2026-03-23 08:14:17,607 - INFO - Step 158500 | ID_Cos_Sim_Mean: 0.8426 | ID_Cos_Sim_Std: 0.0011
+2026-03-23 08:17:58,017 - INFO - Step 159000 | ID_Cos_Sim_Mean: 0.8648 | ID_Cos_Sim_Std: 0.0285
+2026-03-23 08:17:58,229 - INFO - Step 159000 | Grad_Norms: {'id_proj': 4.647714614868164, 'id_fusion': 2.2439433450927027e-05, 'avg_scale': 0.007974703399668215} | Diff_Loss: 0.1855 | ID_Loss: 0.1352
+2026-03-23 08:21:38,557 - INFO - Step 159500 | ID_Cos_Sim_Mean: 0.8953 | ID_Cos_Sim_Std: 0.0147
+2026-03-23 08:25:20,012 - INFO - Step 160000 | ID_Cos_Sim_Mean: 0.9061 | ID_Cos_Sim_Std: 0.0028
+2026-03-23 08:25:20,225 - INFO - Step 160000 | Grad_Norms: {'id_proj': 4.4777750968933105, 'id_fusion': 8.516266098013148e-05, 'avg_scale': 0.0069576905079884455} | Diff_Loss: 0.1901 | ID_Loss: 0.0939
+2026-03-23 08:28:59,168 - INFO - Step 160500 | ID_Cos_Sim_Mean: 0.8725 | ID_Cos_Sim_Std: 0.0517
+2026-03-23 08:32:40,295 - INFO - Step 161000 | ID_Cos_Sim_Mean: 0.8232 | ID_Cos_Sim_Std: 0.0132
+2026-03-23 08:32:40,507 - INFO - Step 161000 | Grad_Norms: {'id_proj': 3.707505941390991, 'id_fusion': 0.00025457676383666694, 'avg_scale': 0.011317323267576285} | Diff_Loss: 0.1825 | ID_Loss: 0.1768
+2026-03-23 08:36:20,880 - INFO - Step 161500 | ID_Cos_Sim_Mean: 0.8994 | ID_Cos_Sim_Std: 0.0308
+2026-03-23 08:40:01,090 - INFO - Step 162000 | ID_Cos_Sim_Mean: 0.8378 | ID_Cos_Sim_Std: 0.0129
+2026-03-23 08:40:01,302 - INFO - Step 162000 | Grad_Norms: {'id_proj': 7.968272686004639, 'id_fusion': 6.361870327964425e-05, 'avg_scale': 0.0139055238396395} | Diff_Loss: 0.0133 | ID_Loss: 0.1622
+2026-03-23 08:43:42,894 - INFO - Step 162500 | ID_Cos_Sim_Mean: 0.7498 | ID_Cos_Sim_Std: 0.0806
+2026-03-23 08:47:22,095 - INFO - Step 163000 | ID_Cos_Sim_Mean: 0.8804 | ID_Cos_Sim_Std: 0.0189
+2026-03-23 08:47:22,306 - INFO - Step 163000 | Grad_Norms: {'id_proj': 3.1885485649108887, 'id_fusion': 5.9098128986079246e-05, 'avg_scale': 0.008689608143413352} | Diff_Loss: 0.0945 | ID_Loss: 0.1196
+2026-03-23 08:51:03,323 - INFO - Step 163500 | ID_Cos_Sim_Mean: 0.7506 | ID_Cos_Sim_Std: 0.1763
+2026-03-23 08:54:43,661 - INFO - Step 164000 | ID_Cos_Sim_Mean: 0.7951 | ID_Cos_Sim_Std: 0.0733
+2026-03-23 08:54:43,873 - INFO - Step 164000 | Grad_Norms: {'id_proj': 4.577297687530518, 'id_fusion': 0.00012561272887978703, 'avg_scale': 0.008152384296579385} | Diff_Loss: 0.1642 | ID_Loss: 0.2049
+2026-03-23 08:58:24,249 - INFO - Step 164500 | ID_Cos_Sim_Mean: 0.9417 | ID_Cos_Sim_Std: 0.0612
+2026-03-23 09:02:05,909 - INFO - Step 165000 | ID_Cos_Sim_Mean: 0.8074 | ID_Cos_Sim_Std: 0.1076
+2026-03-23 09:02:06,121 - INFO - Step 165000 | Grad_Norms: {'id_proj': 5.514650821685791, 'id_fusion': 8.32283913041465e-05, 'avg_scale': 0.016240472614299506} | Diff_Loss: 0.1512 | ID_Loss: 0.1926
+2026-03-23 09:05:45,467 - INFO - Step 165500 | ID_Cos_Sim_Mean: 0.9671 | ID_Cos_Sim_Std: 0.0119
+2026-03-23 09:09:26,695 - INFO - Step 166000 | ID_Cos_Sim_Mean: 0.9135 | ID_Cos_Sim_Std: 0.0401
+2026-03-23 09:09:26,907 - INFO - Step 166000 | Grad_Norms: {'id_proj': 2.990185022354126, 'id_fusion': 9.196280734613538e-05, 'avg_scale': 0.006490321953606326} | Diff_Loss: 0.0585 | ID_Loss: 0.0865
+2026-03-23 09:13:06,923 - INFO - Step 166500 | ID_Cos_Sim_Mean: 0.9066 | ID_Cos_Sim_Std: 0.0334
+2026-03-23 09:13:51,374 - INFO - Epoch 20/50 | Step 166600 | Loss: 0.6549 | Diff_Loss: 0.1877 | ID_Loss: 0.1557 | ROI_Ratio: 0.300 | LR: 2.38e-06
+2026-03-23 09:16:49,238 - INFO - Step 167000 | ID_Cos_Sim_Mean: 0.8949 | ID_Cos_Sim_Std: 0.0212
+2026-03-23 09:16:49,450 - INFO - Step 167000 | Grad_Norms: {'id_proj': 3.6658616065979004, 'id_fusion': 5.850304660270922e-05, 'avg_scale': 0.013757641970641998} | Diff_Loss: 0.1192 | ID_Loss: 0.1051
+2026-03-23 09:20:29,502 - INFO - Step 167500 | ID_Cos_Sim_Mean: 0.8593 | ID_Cos_Sim_Std: 0.0162
+2026-03-23 09:24:10,143 - INFO - Step 168000 | ID_Cos_Sim_Mean: 0.5290 | ID_Cos_Sim_Std: 0.1806
+2026-03-23 09:24:10,358 - INFO - Step 168000 | Grad_Norms: {'id_proj': 4.432981014251709, 'id_fusion': 0.00035666735493578017, 'avg_scale': 0.015541527122650223} | Diff_Loss: 0.4262 | ID_Loss: 0.4710
+2026-03-23 09:27:51,917 - INFO - Step 168500 | ID_Cos_Sim_Mean: 0.7763 | ID_Cos_Sim_Std: 0.1610
+2026-03-23 09:31:31,511 - INFO - Step 169000 | ID_Cos_Sim_Mean: 0.8675 | ID_Cos_Sim_Std: 0.0569
+2026-03-23 09:31:31,722 - INFO - Step 169000 | Grad_Norms: {'id_proj': 3.644413948059082, 'id_fusion': 8.376763435080647e-05, 'avg_scale': 0.007239825921715237} | Diff_Loss: 0.2168 | ID_Loss: 0.1325
+2026-03-23 09:35:12,793 - INFO - Step 169500 | ID_Cos_Sim_Mean: 0.8506 | ID_Cos_Sim_Std: 0.0284
+2026-03-23 09:38:52,647 - INFO - Step 170000 | ID_Cos_Sim_Mean: 0.8387 | ID_Cos_Sim_Std: 0.0841
+2026-03-23 09:38:52,862 - INFO - Step 170000 | Grad_Norms: {'id_proj': 8.307912826538086, 'id_fusion': 0.00012726959539577365, 'avg_scale': 0.013464063962601358} | Diff_Loss: 0.2338 | ID_Loss: 0.1613
+2026-03-23 09:42:33,574 - INFO - Step 170500 | ID_Cos_Sim_Mean: 0.8614 | ID_Cos_Sim_Std: 0.0086
+2026-03-23 09:46:15,035 - INFO - Step 171000 | ID_Cos_Sim_Mean: 0.8959 | ID_Cos_Sim_Std: 0.0508
+2026-03-23 09:46:15,248 - INFO - Step 171000 | Grad_Norms: {'id_proj': 2.4798896312713623, 'id_fusion': 2.9773991627735086e-06, 'avg_scale': 0.008013450194027882} | Diff_Loss: 0.1372 | ID_Loss: 0.1041
+2026-03-23 09:49:54,472 - INFO - Step 171500 | ID_Cos_Sim_Mean: 0.8454 | ID_Cos_Sim_Std: 0.0669
+2026-03-23 09:53:36,284 - INFO - Step 172000 | ID_Cos_Sim_Mean: 0.8536 | ID_Cos_Sim_Std: 0.0868
+2026-03-23 09:53:36,495 - INFO - Step 172000 | Grad_Norms: {'id_proj': 3.3034114837646484, 'id_fusion': 5.776406032964587e-05, 'avg_scale': 0.005043230046794633} | Diff_Loss: 0.3944 | ID_Loss: 0.1464
+2026-03-23 09:57:16,229 - INFO - Step 172500 | ID_Cos_Sim_Mean: 0.8762 | ID_Cos_Sim_Std: 0.0599
+2026-03-23 10:00:57,034 - INFO - Step 173000 | ID_Cos_Sim_Mean: 0.9106 | ID_Cos_Sim_Std: 0.0141
+2026-03-23 10:00:57,245 - INFO - Step 173000 | Grad_Norms: {'id_proj': 3.243480920791626, 'id_fusion': 0.0001230731577379629, 'avg_scale': 0.005344357731701166} | Diff_Loss: 0.4699 | ID_Loss: 0.0894
+2026-03-23 10:04:38,003 - INFO - Step 173500 | ID_Cos_Sim_Mean: 0.9133 | ID_Cos_Sim_Std: 0.0477
+2026-03-23 10:08:17,955 - INFO - Step 174000 | ID_Cos_Sim_Mean: 0.8826 | ID_Cos_Sim_Std: 0.0584
+2026-03-23 10:08:18,167 - INFO - Step 174000 | Grad_Norms: {'id_proj': 1.3147077560424805, 'id_fusion': 7.541124796262011e-05, 'avg_scale': 0.005134416074724868} | Diff_Loss: 0.4371 | ID_Loss: 0.1174
+2026-03-23 10:11:59,609 - INFO - Step 174500 | ID_Cos_Sim_Mean: 0.8305 | ID_Cos_Sim_Std: 0.0137
+2026-03-23 10:15:08,279 - INFO - Epoch 21/50 | Step 174930 | Loss: 0.6210 | Diff_Loss: 0.1872 | ID_Loss: 0.1446 | ROI_Ratio: 0.293 | LR: 2.50e-06
+2026-03-23 10:15:39,900 - INFO - Step 175000 | ID_Cos_Sim_Mean: 0.8563 | ID_Cos_Sim_Std: 0.1180
+2026-03-23 10:15:40,112 - INFO - Step 175000 | Grad_Norms: {'id_proj': 2.9220001697540283, 'id_fusion': 3.119285611319356e-05, 'avg_scale': 0.006301182685319873} | Diff_Loss: 0.1397 | ID_Loss: 0.1437
+2026-03-23 10:19:20,715 - INFO - Step 175500 | ID_Cos_Sim_Mean: 0.8506 | ID_Cos_Sim_Std: 0.0313
+2026-03-23 10:23:01,364 - INFO - Step 176000 | ID_Cos_Sim_Mean: 0.8789 | ID_Cos_Sim_Std: 0.0445
+2026-03-23 10:23:01,575 - INFO - Step 176000 | Grad_Norms: {'id_proj': 4.7222795486450195, 'id_fusion': 0.00010790930537041277, 'avg_scale': 0.00937781546417682} | Diff_Loss: 0.0432 | ID_Loss: 0.1211
+2026-03-23 10:26:41,744 - INFO - Step 176500 | ID_Cos_Sim_Mean: 0.8890 | ID_Cos_Sim_Std: 0.0688
+2026-03-23 10:30:23,705 - INFO - Step 177000 | ID_Cos_Sim_Mean: 0.8640 | ID_Cos_Sim_Std: 0.0417
+2026-03-23 10:30:23,918 - INFO - Step 177000 | Grad_Norms: {'id_proj': 4.732058048248291, 'id_fusion': 0.0001796666329028085, 'avg_scale': 0.009751197607329232} | Diff_Loss: 0.2335 | ID_Loss: 0.1360
+2026-03-23 10:34:02,938 - INFO - Step 177500 | ID_Cos_Sim_Mean: 0.8785 | ID_Cos_Sim_Std: 0.0229
+2026-03-23 10:37:44,299 - INFO - Step 178000 | ID_Cos_Sim_Mean: 0.5820 | ID_Cos_Sim_Std: 0.3562
+2026-03-23 10:37:44,511 - INFO - Step 178000 | Grad_Norms: {'id_proj': 8.08259105682373, 'id_fusion': 0.00024844022118486464, 'avg_scale': 0.018579477391256205} | Diff_Loss: 0.1324 | ID_Loss: 0.4180
+2026-03-23 10:41:24,648 - INFO - Step 178500 | ID_Cos_Sim_Mean: 0.7840 | ID_Cos_Sim_Std: 0.1836
+2026-03-23 10:45:05,142 - INFO - Step 179000 | ID_Cos_Sim_Mean: 0.7422 | ID_Cos_Sim_Std: 0.1536
+2026-03-23 10:45:05,355 - INFO - Step 179000 | Grad_Norms: {'id_proj': 3.881016492843628, 'id_fusion': 0.00020964094437658787, 'avg_scale': 0.011999685717455577} | Diff_Loss: 0.2617 | ID_Loss: 0.2578
+2026-03-23 10:48:46,659 - INFO - Step 179500 | ID_Cos_Sim_Mean: 0.8303 | ID_Cos_Sim_Std: 0.1440
+2026-03-23 10:52:26,233 - INFO - Step 180000 | ID_Cos_Sim_Mean: 0.9438 | ID_Cos_Sim_Std: 0.0350
+2026-03-23 10:52:26,445 - INFO - Step 180000 | Grad_Norms: {'id_proj': 2.1853580474853516, 'id_fusion': 9.283265535486862e-05, 'avg_scale': 0.009552323015213915} | Diff_Loss: 0.3776 | ID_Loss: 0.0562
+2026-03-23 10:56:07,471 - INFO - Step 180500 | ID_Cos_Sim_Mean: 0.8825 | ID_Cos_Sim_Std: 0.0532
+2026-03-23 10:59:47,688 - INFO - Step 181000 | ID_Cos_Sim_Mean: 0.9127 | ID_Cos_Sim_Std: 0.0310
+2026-03-23 10:59:47,900 - INFO - Step 181000 | Grad_Norms: {'id_proj': 3.5790772438049316, 'id_fusion': 0.00010729495988925919, 'avg_scale': 0.009117334980061287} | Diff_Loss: 0.1059 | ID_Loss: 0.0873
+2026-03-23 11:03:28,264 - INFO - Step 181500 | ID_Cos_Sim_Mean: 0.9208 | ID_Cos_Sim_Std: 0.0240
+2026-03-23 11:07:10,081 - INFO - Step 182000 | ID_Cos_Sim_Mean: 0.9039 | ID_Cos_Sim_Std: 0.0807
+2026-03-23 11:07:10,294 - INFO - Step 182000 | Grad_Norms: {'id_proj': 4.584629058837891, 'id_fusion': 5.3916148317512125e-05, 'avg_scale': 0.008305821152816861} | Diff_Loss: 0.2734 | ID_Loss: 0.0961
+2026-03-23 11:10:49,564 - INFO - Step 182500 | ID_Cos_Sim_Mean: 0.9127 | ID_Cos_Sim_Std: 0.0621
+2026-03-23 11:14:30,795 - INFO - Step 183000 | ID_Cos_Sim_Mean: 0.9356 | ID_Cos_Sim_Std: 0.0212
+2026-03-23 11:14:31,008 - INFO - Step 183000 | Grad_Norms: {'id_proj': 2.60231876373291, 'id_fusion': 7.608348096255213e-05, 'avg_scale': 0.004627311300737347} | Diff_Loss: 0.1235 | ID_Loss: 0.0644
+2026-03-23 11:16:24,714 - INFO - Epoch 22/50 | Step 183260 | Loss: 0.6121 | Diff_Loss: 0.1928 | ID_Loss: 0.1398 | ROI_Ratio: 0.297 | LR: 2.62e-06
+2026-03-23 11:18:10,773 - INFO - Step 183500 | ID_Cos_Sim_Mean: 0.7479 | ID_Cos_Sim_Std: 0.1378
+2026-03-23 11:21:51,990 - INFO - Step 184000 | ID_Cos_Sim_Mean: 0.7817 | ID_Cos_Sim_Std: 0.1115
+2026-03-23 11:21:52,202 - INFO - Step 184000 | Grad_Norms: {'id_proj': 3.779446840286255, 'id_fusion': 0.00020037576905451715, 'avg_scale': 0.009181758126942441} | Diff_Loss: 0.2334 | ID_Loss: 0.2183
+2026-03-23 11:25:32,687 - INFO - Step 184500 | ID_Cos_Sim_Mean: 0.8887 | ID_Cos_Sim_Std: 0.0292
+2026-03-23 11:29:12,871 - INFO - Step 185000 | ID_Cos_Sim_Mean: 0.6453 | ID_Cos_Sim_Std: 0.3007
+2026-03-23 11:29:13,083 - INFO - Step 185000 | Grad_Norms: {'id_proj': 8.680585861206055, 'id_fusion': 7.831397670088336e-05, 'avg_scale': 0.009887264015560504} | Diff_Loss: 0.2479 | ID_Loss: 0.3547
+2026-03-23 11:32:54,979 - INFO - Step 185500 | ID_Cos_Sim_Mean: 0.8130 | ID_Cos_Sim_Std: 0.0474
+2026-03-23 11:36:34,208 - INFO - Step 186000 | ID_Cos_Sim_Mean: 0.8289 | ID_Cos_Sim_Std: 0.0761
+2026-03-23 11:36:34,421 - INFO - Step 186000 | Grad_Norms: {'id_proj': 1.4644982814788818, 'id_fusion': 1.9730507119675167e-05, 'avg_scale': 0.001895172903459752} | Diff_Loss: 0.2358 | ID_Loss: 0.1711
+2026-03-23 11:40:15,597 - INFO - Step 186500 | ID_Cos_Sim_Mean: 0.8878 | ID_Cos_Sim_Std: 0.0089
+2026-03-23 11:43:55,863 - INFO - Step 187000 | ID_Cos_Sim_Mean: 0.8863 | ID_Cos_Sim_Std: 0.0282
+2026-03-23 11:43:56,079 - INFO - Step 187000 | Grad_Norms: {'id_proj': 2.6061880588531494, 'id_fusion': 4.5066048187436536e-05, 'avg_scale': 0.006825759946877952} | Diff_Loss: 0.1281 | ID_Loss: 0.1137
+2026-03-23 11:47:36,356 - INFO - Step 187500 | ID_Cos_Sim_Mean: 0.9142 | ID_Cos_Sim_Std: 0.0110
+2026-03-23 11:51:18,006 - INFO - Step 188000 | ID_Cos_Sim_Mean: 0.8581 | ID_Cos_Sim_Std: 0.0515
+2026-03-23 11:51:18,218 - INFO - Step 188000 | Grad_Norms: {'id_proj': 6.569143295288086, 'id_fusion': 1.5238123523886316e-05, 'avg_scale': 0.024907016893848777} | Diff_Loss: 0.1074 | ID_Loss: 0.1419
+2026-03-23 11:54:57,645 - INFO - Step 188500 | ID_Cos_Sim_Mean: 0.9299 | ID_Cos_Sim_Std: 0.0214
+2026-03-23 11:58:38,827 - INFO - Step 189000 | ID_Cos_Sim_Mean: 0.8848 | ID_Cos_Sim_Std: 0.0152
+2026-03-23 11:58:39,039 - INFO - Step 189000 | Grad_Norms: {'id_proj': 4.534771919250488, 'id_fusion': 0.0001971932506421581, 'avg_scale': 0.006277147193031851} | Diff_Loss: 0.0349 | ID_Loss: 0.1152
+2026-03-23 12:02:19,130 - INFO - Step 189500 | ID_Cos_Sim_Mean: 0.9124 | ID_Cos_Sim_Std: 0.0203
+2026-03-23 12:05:59,714 - INFO - Step 190000 | ID_Cos_Sim_Mean: 0.8412 | ID_Cos_Sim_Std: 0.0630
+2026-03-23 12:05:59,926 - INFO - Step 190000 | Grad_Norms: {'id_proj': 4.135227680206299, 'id_fusion': 0.0001559386873850599, 'avg_scale': 0.011854405667691026} | Diff_Loss: 0.2342 | ID_Loss: 0.1588
+2026-03-23 12:09:41,013 - INFO - Step 190500 | ID_Cos_Sim_Mean: 0.8131 | ID_Cos_Sim_Std: 0.0085
+2026-03-23 12:13:20,874 - INFO - Step 191000 | ID_Cos_Sim_Mean: 0.9243 | ID_Cos_Sim_Std: 0.0354
+2026-03-23 12:13:21,086 - INFO - Step 191000 | Grad_Norms: {'id_proj': 4.071321964263916, 'id_fusion': 7.37459731681156e-06, 'avg_scale': 0.006197895125296782} | Diff_Loss: 0.0739 | ID_Loss: 0.0757
+2026-03-23 12:17:02,090 - INFO - Step 191500 | ID_Cos_Sim_Mean: 0.8071 | ID_Cos_Sim_Std: 0.1590
+2026-03-23 12:17:41,201 - INFO - Epoch 23/50 | Step 191590 | Loss: 0.5930 | Diff_Loss: 0.1924 | ID_Loss: 0.1335 | ROI_Ratio: 0.302 | LR: 2.75e-06
+2026-03-23 12:20:41,627 - INFO - Step 192000 | ID_Cos_Sim_Mean: 0.8329 | ID_Cos_Sim_Std: 0.0970
+2026-03-23 12:20:41,838 - INFO - Step 192000 | Grad_Norms: {'id_proj': 4.373833656311035, 'id_fusion': 4.342302054283209e-05, 'avg_scale': 0.006767049873815267} | Diff_Loss: 0.2936 | ID_Loss: 0.1671
+2026-03-23 12:24:23,117 - INFO - Step 192500 | ID_Cos_Sim_Mean: 0.8765 | ID_Cos_Sim_Std: 0.0455
+2026-03-23 12:28:02,806 - INFO - Step 193000 | ID_Cos_Sim_Mean: 0.8879 | ID_Cos_Sim_Std: 0.0356
+2026-03-23 12:28:03,018 - INFO - Step 193000 | Grad_Norms: {'id_proj': 3.893866539001465, 'id_fusion': 7.3836781666614115e-06, 'avg_scale': 0.011752715239708778} | Diff_Loss: 0.1281 | ID_Loss: 0.1121
+2026-03-23 12:31:43,648 - INFO - Step 193500 | ID_Cos_Sim_Mean: 0.8720 | ID_Cos_Sim_Std: 0.0086
+2026-03-23 12:35:24,538 - INFO - Step 194000 | ID_Cos_Sim_Mean: 0.8918 | ID_Cos_Sim_Std: 0.0121
+2026-03-23 12:35:24,749 - INFO - Step 194000 | Grad_Norms: {'id_proj': 2.7092525959014893, 'id_fusion': 0.00018067944620270282, 'avg_scale': 0.00339099425036693} | Diff_Loss: 0.1540 | ID_Loss: 0.1082
+2026-03-23 12:39:04,807 - INFO - Step 194500 | ID_Cos_Sim_Mean: 0.8462 | ID_Cos_Sim_Std: 0.1048
+2026-03-23 12:42:46,486 - INFO - Step 195000 | ID_Cos_Sim_Mean: 0.8731 | ID_Cos_Sim_Std: 0.1254
+2026-03-23 12:42:46,698 - INFO - Step 195000 | Grad_Norms: {'id_proj': 0.8983835577964783, 'id_fusion': 6.329230382107198e-05, 'avg_scale': 0.0013443693223962327} | Diff_Loss: 0.4868 | ID_Loss: 0.1269
+2026-03-23 12:46:26,203 - INFO - Step 195500 | ID_Cos_Sim_Mean: 0.8699 | ID_Cos_Sim_Std: 0.0969
+2026-03-23 12:50:07,133 - INFO - Step 196000 | ID_Cos_Sim_Mean: 0.9000 | ID_Cos_Sim_Std: 0.0004
+2026-03-23 12:50:07,345 - INFO - Step 196000 | Grad_Norms: {'id_proj': 5.139155864715576, 'id_fusion': 5.508899994310923e-05, 'avg_scale': 0.007565464777144371} | Diff_Loss: 0.0672 | ID_Loss: 0.1000
+2026-03-23 12:53:47,844 - INFO - Step 196500 | ID_Cos_Sim_Mean: 0.8918 | ID_Cos_Sim_Std: 0.0824
+2026-03-23 12:57:28,264 - INFO - Step 197000 | ID_Cos_Sim_Mean: 0.8003 | ID_Cos_Sim_Std: 0.0391
+2026-03-23 12:57:28,476 - INFO - Step 197000 | Grad_Norms: {'id_proj': 6.893495559692383, 'id_fusion': 0.00011069209722336382, 'avg_scale': 0.026802198212863004} | Diff_Loss: 0.1223 | ID_Loss: 0.1997
+2026-03-23 13:01:09,846 - INFO - Step 197500 | ID_Cos_Sim_Mean: 0.9140 | ID_Cos_Sim_Std: 0.0379
+2026-03-23 13:04:49,350 - INFO - Step 198000 | ID_Cos_Sim_Mean: 0.9157 | ID_Cos_Sim_Std: 0.0356
+2026-03-23 13:04:49,561 - INFO - Step 198000 | Grad_Norms: {'id_proj': 0.85008704662323, 'id_fusion': 3.0250375857576728e-05, 'avg_scale': 0.003093452929533669} | Diff_Loss: 0.4969 | ID_Loss: 0.0843
+2026-03-23 13:08:30,690 - INFO - Step 198500 | ID_Cos_Sim_Mean: 0.9201 | ID_Cos_Sim_Std: 0.0056
+2026-03-23 13:12:10,812 - INFO - Step 199000 | ID_Cos_Sim_Mean: 0.8200 | ID_Cos_Sim_Std: 0.1076
+2026-03-23 13:12:11,024 - INFO - Step 199000 | Grad_Norms: {'id_proj': 4.434535980224609, 'id_fusion': 4.3524440116016194e-05, 'avg_scale': 0.0133474697577185} | Diff_Loss: 0.1654 | ID_Loss: 0.1800
+2026-03-23 13:15:51,443 - INFO - Step 199500 | ID_Cos_Sim_Mean: 0.8922 | ID_Cos_Sim_Std: 0.0526
+2026-03-23 13:18:57,076 - INFO - Epoch 24/50 | Step 199920 | Loss: 0.5709 | Diff_Loss: 0.1916 | ID_Loss: 0.1264 | ROI_Ratio: 0.301 | LR: 2.88e-06
+2026-03-23 13:19:33,618 - INFO - Step 200000 | ID_Cos_Sim_Mean: 0.9201 | ID_Cos_Sim_Std: 0.0028
+2026-03-23 13:19:33,830 - INFO - Step 200000 | Grad_Norms: {'id_proj': 2.764251470565796, 'id_fusion': 0.00010163131810259074, 'avg_scale': 0.00657963720823318} | Diff_Loss: 0.0223 | ID_Loss: 0.0799
+2026-03-23 13:23:13,137 - INFO - Step 200500 | ID_Cos_Sim_Mean: 0.9365 | ID_Cos_Sim_Std: 0.0042
+2026-03-23 13:26:54,597 - INFO - Step 201000 | ID_Cos_Sim_Mean: 0.9080 | ID_Cos_Sim_Std: 0.0011
+2026-03-23 13:26:54,809 - INFO - Step 201000 | Grad_Norms: {'id_proj': 1.117413878440857, 'id_fusion': 3.043020115001127e-05, 'avg_scale': 0.0026807088106579613} | Diff_Loss: 0.3990 | ID_Loss: 0.0920
+2026-03-23 13:30:34,388 - INFO - Step 201500 | ID_Cos_Sim_Mean: 0.9143 | ID_Cos_Sim_Std: 0.0279
+2026-03-23 13:34:15,357 - INFO - Step 202000 | ID_Cos_Sim_Mean: 0.8927 | ID_Cos_Sim_Std: 0.0473
+2026-03-23 13:34:15,568 - INFO - Step 202000 | Grad_Norms: {'id_proj': 4.251300811767578, 'id_fusion': 2.446048347337637e-05, 'avg_scale': 0.00810307169740554} | Diff_Loss: 0.0748 | ID_Loss: 0.1073
+2026-03-23 13:37:56,253 - INFO - Step 202500 | ID_Cos_Sim_Mean: 0.9055 | ID_Cos_Sim_Std: 0.0339
+2026-03-23 13:41:36,117 - INFO - Step 203000 | ID_Cos_Sim_Mean: 0.7799 | ID_Cos_Sim_Std: 0.2051
+2026-03-23 13:41:36,329 - INFO - Step 203000 | Grad_Norms: {'id_proj': 3.135368824005127, 'id_fusion': 0.0003189361887052655, 'avg_scale': 0.012995977815990045} | Diff_Loss: 0.2019 | ID_Loss: 0.2201
+2026-03-23 13:45:17,940 - INFO - Step 203500 | ID_Cos_Sim_Mean: 0.9133 | ID_Cos_Sim_Std: 0.0185
+2026-03-23 13:48:57,958 - INFO - Step 204000 | ID_Cos_Sim_Mean: 0.8740 | ID_Cos_Sim_Std: 0.0248
+2026-03-23 13:48:58,171 - INFO - Step 204000 | Grad_Norms: {'id_proj': 3.005659818649292, 'id_fusion': 0.00023526567383669317, 'avg_scale': 0.00890095343493158} | Diff_Loss: 0.1887 | ID_Loss: 0.1260
+2026-03-23 13:52:38,834 - INFO - Step 204500 | ID_Cos_Sim_Mean: 0.9030 | ID_Cos_Sim_Std: 0.0435
+2026-03-23 13:56:19,766 - INFO - Step 205000 | ID_Cos_Sim_Mean: 0.8823 | ID_Cos_Sim_Std: 0.0681
+2026-03-23 13:56:19,978 - INFO - Step 205000 | Grad_Norms: {'id_proj': 4.032747745513916, 'id_fusion': 5.13032719027251e-05, 'avg_scale': 0.020882877734948124} | Diff_Loss: 0.2757 | ID_Loss: 0.1177
+2026-03-23 13:59:59,600 - INFO - Step 205500 | ID_Cos_Sim_Mean: 0.9126 | ID_Cos_Sim_Std: 0.0244
+2026-03-23 14:03:41,224 - INFO - Step 206000 | ID_Cos_Sim_Mean: 0.7877 | ID_Cos_Sim_Std: 0.0929
+2026-03-23 14:03:41,436 - INFO - Step 206000 | Grad_Norms: {'id_proj': 5.933470726013184, 'id_fusion': 8.337214239872992e-05, 'avg_scale': 0.023865992632636335} | Diff_Loss: 0.3657 | ID_Loss: 0.2123
+2026-03-23 14:07:20,739 - INFO - Step 206500 | ID_Cos_Sim_Mean: 0.8619 | ID_Cos_Sim_Std: 0.0138
+2026-03-23 14:11:01,995 - INFO - Step 207000 | ID_Cos_Sim_Mean: 0.8670 | ID_Cos_Sim_Std: 0.0571
+2026-03-23 14:11:02,207 - INFO - Step 207000 | Grad_Norms: {'id_proj': 4.714295387268066, 'id_fusion': 0.0001141073735198006, 'avg_scale': 0.009673285947428667} | Diff_Loss: 0.1339 | ID_Loss: 0.1330
+2026-03-23 14:14:42,461 - INFO - Step 207500 | ID_Cos_Sim_Mean: 0.8263 | ID_Cos_Sim_Std: 0.1070
+2026-03-23 14:18:22,608 - INFO - Step 208000 | ID_Cos_Sim_Mean: 0.9180 | ID_Cos_Sim_Std: 0.0013
+2026-03-23 14:18:22,820 - INFO - Step 208000 | Grad_Norms: {'id_proj': 2.789928436279297, 'id_fusion': 5.205532943364233e-05, 'avg_scale': 0.008659608523885254} | Diff_Loss: 0.0084 | ID_Loss: 0.0820
+2026-03-23 14:20:12,882 - INFO - Epoch 25/50 | Step 208250 | Loss: 0.5602 | Diff_Loss: 0.1940 | ID_Loss: 0.1221 | ROI_Ratio: 0.302 | LR: 3.00e-06
+2026-03-23 14:22:05,058 - INFO - Step 208500 | ID_Cos_Sim_Mean: 0.8942 | ID_Cos_Sim_Std: 0.0225
+2026-03-23 14:25:44,352 - INFO - Step 209000 | ID_Cos_Sim_Mean: 0.9299 | ID_Cos_Sim_Std: 0.0055
+2026-03-23 14:25:44,563 - INFO - Step 209000 | Grad_Norms: {'id_proj': 2.6311676502227783, 'id_fusion': 8.841812814353034e-05, 'avg_scale': 0.005966490398350288} | Diff_Loss: 0.2911 | ID_Loss: 0.0701
+2026-03-23 14:29:25,485 - INFO - Step 209500 | ID_Cos_Sim_Mean: 0.9312 | ID_Cos_Sim_Std: 0.0229
+2026-03-23 14:33:06,054 - INFO - Step 210000 | ID_Cos_Sim_Mean: 0.8345 | ID_Cos_Sim_Std: 0.0371
+2026-03-23 14:33:06,265 - INFO - Step 210000 | Grad_Norms: {'id_proj': 3.7874958515167236, 'id_fusion': 3.418610504013486e-05, 'avg_scale': 0.00977528344537859} | Diff_Loss: 0.2557 | ID_Loss: 0.1655
+2026-03-23 14:36:46,410 - INFO - Step 210500 | ID_Cos_Sim_Mean: 0.8478 | ID_Cos_Sim_Std: 0.1132
+2026-03-23 14:40:28,445 - INFO - Step 211000 | ID_Cos_Sim_Mean: 0.8778 | ID_Cos_Sim_Std: 0.0331
+2026-03-23 14:40:28,657 - INFO - Step 211000 | Grad_Norms: {'id_proj': 7.608593463897705, 'id_fusion': 3.5444420063868165e-05, 'avg_scale': 0.010621739893394988} | Diff_Loss: 0.0889 | ID_Loss: 0.1222
+2026-03-23 14:44:07,624 - INFO - Step 211500 | ID_Cos_Sim_Mean: 0.8869 | ID_Cos_Sim_Std: 0.0439
+2026-03-23 14:47:48,919 - INFO - Step 212000 | ID_Cos_Sim_Mean: 0.8902 | ID_Cos_Sim_Std: 0.0359
+2026-03-23 14:47:49,132 - INFO - Step 212000 | Grad_Norms: {'id_proj': 3.3185477256774902, 'id_fusion': 0.00011493069177959114, 'avg_scale': 0.007730463748885086} | Diff_Loss: 0.0600 | ID_Loss: 0.1098
+2026-03-23 14:51:29,057 - INFO - Step 212500 | ID_Cos_Sim_Mean: 0.8971 | ID_Cos_Sim_Std: 0.0204
+2026-03-23 14:55:09,514 - INFO - Step 213000 | ID_Cos_Sim_Mean: 0.9238 | ID_Cos_Sim_Std: 0.0081
+2026-03-23 14:55:09,726 - INFO - Step 213000 | Grad_Norms: {'id_proj': 2.979321002960205, 'id_fusion': 7.27705764802522e-06, 'avg_scale': 0.006286048872425454} | Diff_Loss: 0.1419 | ID_Loss: 0.0762
+2026-03-23 14:58:51,144 - INFO - Step 213500 | ID_Cos_Sim_Mean: 0.9314 | ID_Cos_Sim_Std: 0.0377
+2026-03-23 15:02:30,799 - INFO - Step 214000 | ID_Cos_Sim_Mean: 0.9156 | ID_Cos_Sim_Std: 0.0133
+2026-03-23 15:02:31,012 - INFO - Step 214000 | Grad_Norms: {'id_proj': 3.205838918685913, 'id_fusion': 2.4260740246973e-05, 'avg_scale': 0.009736954631080152} | Diff_Loss: 0.0713 | ID_Loss: 0.0844
+2026-03-23 15:06:11,978 - INFO - Step 214500 | ID_Cos_Sim_Mean: 0.9008 | ID_Cos_Sim_Std: 0.0126
+2026-03-23 15:09:52,364 - INFO - Step 215000 | ID_Cos_Sim_Mean: 0.8222 | ID_Cos_Sim_Std: 0.0988
+2026-03-23 15:09:52,576 - INFO - Step 215000 | Grad_Norms: {'id_proj': 4.310202121734619, 'id_fusion': 0.00013383652549237013, 'avg_scale': 0.010209926302195527} | Diff_Loss: 0.1935 | ID_Loss: 0.1778
+2026-03-23 15:13:32,952 - INFO - Step 215500 | ID_Cos_Sim_Mean: 0.9086 | ID_Cos_Sim_Std: 0.0378
+2026-03-23 15:17:14,365 - INFO - Step 216000 | ID_Cos_Sim_Mean: 0.7829 | ID_Cos_Sim_Std: 0.1626
+2026-03-23 15:17:14,576 - INFO - Step 216000 | Grad_Norms: {'id_proj': 3.6161558628082275, 'id_fusion': 0.000184312739293091, 'avg_scale': 0.01091062090381456} | Diff_Loss: 0.3287 | ID_Loss: 0.2171
+2026-03-23 15:20:54,106 - INFO - Step 216500 | ID_Cos_Sim_Mean: 0.9387 | ID_Cos_Sim_Std: 0.0054
+2026-03-23 15:21:29,202 - INFO - Epoch 26/50 | Step 216580 | Loss: 0.5420 | Diff_Loss: 0.1906 | ID_Loss: 0.1171 | ROI_Ratio: 0.302 | LR: 3.13e-06
+2026-03-23 15:24:36,150 - INFO - Step 217000 | ID_Cos_Sim_Mean: 0.7550 | ID_Cos_Sim_Std: 0.2100
+2026-03-23 15:24:36,361 - INFO - Step 217000 | Grad_Norms: {'id_proj': 4.625208854675293, 'id_fusion': 0.0003439933934714645, 'avg_scale': 0.011646416831354145} | Diff_Loss: 0.2221 | ID_Loss: 0.2450
+2026-03-23 15:28:15,844 - INFO - Step 217500 | ID_Cos_Sim_Mean: 0.9245 | ID_Cos_Sim_Std: 0.0321
+2026-03-23 15:31:56,893 - INFO - Step 218000 | ID_Cos_Sim_Mean: 0.9442 | ID_Cos_Sim_Std: 0.0164
+2026-03-23 15:31:57,105 - INFO - Step 218000 | Grad_Norms: {'id_proj': 3.398794174194336, 'id_fusion': 0.0001067130797309801, 'avg_scale': 0.004439295256929654} | Diff_Loss: 0.0798 | ID_Loss: 0.0558
+2026-03-23 15:35:37,800 - INFO - Step 218500 | ID_Cos_Sim_Mean: 0.9309 | ID_Cos_Sim_Std: 0.0180
+2026-03-23 15:39:18,061 - INFO - Step 219000 | ID_Cos_Sim_Mean: 0.9310 | ID_Cos_Sim_Std: 0.0095
+2026-03-23 15:39:18,272 - INFO - Step 219000 | Grad_Norms: {'id_proj': 1.8842861652374268, 'id_fusion': 4.0109865949489176e-05, 'avg_scale': 0.006096620951211662} | Diff_Loss: 0.1647 | ID_Loss: 0.0690
+2026-03-23 15:42:59,580 - INFO - Step 219500 | ID_Cos_Sim_Mean: 0.9191 | ID_Cos_Sim_Std: 0.0219
+2026-03-23 15:46:39,195 - INFO - Step 220000 | ID_Cos_Sim_Mean: 0.9316 | ID_Cos_Sim_Std: 0.0140
+2026-03-23 15:46:39,406 - INFO - Step 220000 | Grad_Norms: {'id_proj': 3.372854471206665, 'id_fusion': 0.00029303014161996543, 'avg_scale': 0.0055079924222809495} | Diff_Loss: 0.1000 | ID_Loss: 0.0684
+2026-03-23 15:50:20,227 - INFO - Step 220500 | ID_Cos_Sim_Mean: 0.9211 | ID_Cos_Sim_Std: 0.0316
+2026-03-23 15:54:00,974 - INFO - Step 221000 | ID_Cos_Sim_Mean: 0.8348 | ID_Cos_Sim_Std: 0.0611
+2026-03-23 15:54:01,186 - INFO - Step 221000 | Grad_Norms: {'id_proj': 4.023349285125732, 'id_fusion': 0.0001403775968356058, 'avg_scale': 0.012001190527371364} | Diff_Loss: 0.2690 | ID_Loss: 0.1652
+2026-03-23 15:57:41,622 - INFO - Step 221500 | ID_Cos_Sim_Mean: 0.8214 | ID_Cos_Sim_Std: 0.0765
+2026-03-23 16:01:23,069 - INFO - Step 222000 | ID_Cos_Sim_Mean: 0.9082 | ID_Cos_Sim_Std: 0.0134
+2026-03-23 16:01:23,280 - INFO - Step 222000 | Grad_Norms: {'id_proj': 3.054155111312866, 'id_fusion': 3.273130641900934e-05, 'avg_scale': 0.0072035099947243} | Diff_Loss: 0.0768 | ID_Loss: 0.0918
+2026-03-23 16:05:02,663 - INFO - Step 222500 | ID_Cos_Sim_Mean: 0.9151 | ID_Cos_Sim_Std: 0.0235
+2026-03-23 16:08:43,588 - INFO - Step 223000 | ID_Cos_Sim_Mean: 0.9193 | ID_Cos_Sim_Std: 0.0268
+2026-03-23 16:08:43,801 - INFO - Step 223000 | Grad_Norms: {'id_proj': 3.9894068241119385, 'id_fusion': 0.0001496210170444101, 'avg_scale': 0.00812399401274888} | Diff_Loss: 0.1702 | ID_Loss: 0.0807
+2026-03-23 16:12:24,116 - INFO - Step 223500 | ID_Cos_Sim_Mean: 0.8608 | ID_Cos_Sim_Std: 0.0345
+2026-03-23 16:16:04,599 - INFO - Step 224000 | ID_Cos_Sim_Mean: 0.8162 | ID_Cos_Sim_Std: 0.0777
+2026-03-23 16:16:04,811 - INFO - Step 224000 | Grad_Norms: {'id_proj': 2.8939173221588135, 'id_fusion': 0.00012119697203161195, 'avg_scale': 0.004798397249942354} | Diff_Loss: 0.3593 | ID_Loss: 0.1838
+2026-03-23 16:19:46,621 - INFO - Step 224500 | ID_Cos_Sim_Mean: 0.9091 | ID_Cos_Sim_Std: 0.0082
+2026-03-23 16:22:45,966 - INFO - Epoch 27/50 | Step 224910 | Loss: 0.5389 | Diff_Loss: 0.1952 | ID_Loss: 0.1146 | ROI_Ratio: 0.303 | LR: 3.25e-06
+2026-03-23 16:23:26,261 - INFO - Step 225000 | ID_Cos_Sim_Mean: 0.9429 | ID_Cos_Sim_Std: 0.0034
+2026-03-23 16:23:26,473 - INFO - Step 225000 | Grad_Norms: {'id_proj': 1.0703974962234497, 'id_fusion': 1.7535399820189923e-05, 'avg_scale': 0.003804847450737725} | Diff_Loss: 0.3643 | ID_Loss: 0.0571
+2026-03-23 16:27:07,913 - INFO - Step 225500 | ID_Cos_Sim_Mean: 0.8994 | ID_Cos_Sim_Std: 0.0471
+2026-03-23 16:30:47,515 - INFO - Step 226000 | ID_Cos_Sim_Mean: 0.9381 | ID_Cos_Sim_Std: 0.0269
+2026-03-23 16:30:47,727 - INFO - Step 226000 | Grad_Norms: {'id_proj': 4.071397304534912, 'id_fusion': 0.00013866747030988336, 'avg_scale': 0.013087036754768633} | Diff_Loss: 0.3096 | ID_Loss: 0.0619
+2026-03-23 16:34:28,446 - INFO - Step 226500 | ID_Cos_Sim_Mean: 0.9035 | ID_Cos_Sim_Std: 0.0049
+2026-03-23 16:38:09,450 - INFO - Step 227000 | ID_Cos_Sim_Mean: 0.9157 | ID_Cos_Sim_Std: 0.0177
+2026-03-23 16:38:09,662 - INFO - Step 227000 | Grad_Norms: {'id_proj': 2.9159560203552246, 'id_fusion': 9.700169903226197e-05, 'avg_scale': 0.006103957210029876} | Diff_Loss: 0.0852 | ID_Loss: 0.0843
+2026-03-23 16:41:49,686 - INFO - Step 227500 | ID_Cos_Sim_Mean: 0.9122 | ID_Cos_Sim_Std: 0.0088
+2026-03-23 16:45:31,119 - INFO - Step 228000 | ID_Cos_Sim_Mean: 0.9128 | ID_Cos_Sim_Std: 0.0259
+2026-03-23 16:45:31,331 - INFO - Step 228000 | Grad_Norms: {'id_proj': 2.626945972442627, 'id_fusion': 0.00013292915537022054, 'avg_scale': 0.0064318293898395495} | Diff_Loss: 0.2708 | ID_Loss: 0.0872
+2026-03-23 16:49:10,702 - INFO - Step 228500 | ID_Cos_Sim_Mean: 0.7887 | ID_Cos_Sim_Std: 0.1204
+2026-03-23 16:52:51,745 - INFO - Step 229000 | ID_Cos_Sim_Mean: 0.8895 | ID_Cos_Sim_Std: 0.0393
+2026-03-23 16:52:51,958 - INFO - Step 229000 | Grad_Norms: {'id_proj': 3.2563986778259277, 'id_fusion': 2.5042156266863458e-05, 'avg_scale': 0.00850472245929268} | Diff_Loss: 0.2126 | ID_Loss: 0.1105
+2026-03-23 16:56:32,292 - INFO - Step 229500 | ID_Cos_Sim_Mean: 0.8994 | ID_Cos_Sim_Std: 0.0075
+2026-03-23 17:00:12,821 - INFO - Step 230000 | ID_Cos_Sim_Mean: 0.7870 | ID_Cos_Sim_Std: 0.1082
+2026-03-23 17:00:13,034 - INFO - Step 230000 | Grad_Norms: {'id_proj': 3.120206832885742, 'id_fusion': 0.00014407506387215108, 'avg_scale': 0.006696139877931273} | Diff_Loss: 0.2034 | ID_Loss: 0.2130
+2026-03-23 17:03:54,486 - INFO - Step 230500 | ID_Cos_Sim_Mean: 0.9138 | ID_Cos_Sim_Std: 0.0345
+2026-03-23 17:07:34,054 - INFO - Step 231000 | ID_Cos_Sim_Mean: 0.8142 | ID_Cos_Sim_Std: 0.0340
+2026-03-23 17:07:34,266 - INFO - Step 231000 | Grad_Norms: {'id_proj': 4.935685157775879, 'id_fusion': 0.00030203795176930726, 'avg_scale': 0.01775917493068846} | Diff_Loss: 0.2166 | ID_Loss: 0.1858
+2026-03-23 17:11:14,968 - INFO - Step 231500 | ID_Cos_Sim_Mean: 0.8870 | ID_Cos_Sim_Std: 0.0031
+2026-03-23 17:14:55,705 - INFO - Step 232000 | ID_Cos_Sim_Mean: 0.9078 | ID_Cos_Sim_Std: 0.0179
+2026-03-23 17:14:55,917 - INFO - Step 232000 | Grad_Norms: {'id_proj': 2.373948574066162, 'id_fusion': 4.601168257067911e-06, 'avg_scale': 0.005485084448082489} | Diff_Loss: 0.0239 | ID_Loss: 0.0922
+2026-03-23 17:18:35,994 - INFO - Step 232500 | ID_Cos_Sim_Mean: 0.8185 | ID_Cos_Sim_Std: 0.1368
+2026-03-23 17:22:17,934 - INFO - Step 233000 | ID_Cos_Sim_Mean: 0.8779 | ID_Cos_Sim_Std: 0.0472
+2026-03-23 17:22:18,145 - INFO - Step 233000 | Grad_Norms: {'id_proj': 3.5383646488189697, 'id_fusion': 0.00015870676725171506, 'avg_scale': 0.006942063886526739} | Diff_Loss: 0.1603 | ID_Loss: 0.1221
+2026-03-23 17:24:02,820 - INFO - Epoch 28/50 | Step 233240 | Loss: 0.5221 | Diff_Loss: 0.1928 | ID_Loss: 0.1098 | ROI_Ratio: 0.304 | LR: 3.38e-06
+2026-03-23 17:25:57,232 - INFO - Step 233500 | ID_Cos_Sim_Mean: 0.8998 | ID_Cos_Sim_Std: 0.0679
+2026-03-23 17:29:38,343 - INFO - Step 234000 | ID_Cos_Sim_Mean: 0.7160 | ID_Cos_Sim_Std: 0.2048
+2026-03-23 17:29:38,557 - INFO - Step 234000 | Grad_Norms: {'id_proj': 1.850458025932312, 'id_fusion': 1.7463926269556396e-05, 'avg_scale': 0.0047107511693127435} | Diff_Loss: 0.5367 | ID_Loss: 0.2840
+2026-03-23 17:33:18,099 - INFO - Step 234500 | ID_Cos_Sim_Mean: 0.8841 | ID_Cos_Sim_Std: 0.0126
+2026-03-23 17:36:59,479 - INFO - Step 235000 | ID_Cos_Sim_Mean: 0.8961 | ID_Cos_Sim_Std: 0.0548
+2026-03-23 17:36:59,691 - INFO - Step 235000 | Grad_Norms: {'id_proj': 4.616225242614746, 'id_fusion': 1.3471960301103536e-05, 'avg_scale': 0.007392004834400723} | Diff_Loss: 0.2537 | ID_Loss: 0.1039
+2026-03-23 17:40:39,424 - INFO - Step 235500 | ID_Cos_Sim_Mean: 0.8989 | ID_Cos_Sim_Std: 0.0218
+2026-03-23 17:44:20,185 - INFO - Step 236000 | ID_Cos_Sim_Mean: 0.9195 | ID_Cos_Sim_Std: 0.0056
+2026-03-23 17:44:20,398 - INFO - Step 236000 | Grad_Norms: {'id_proj': 5.480360984802246, 'id_fusion': 0.00039190510869957507, 'avg_scale': 0.013393353641731665} | Diff_Loss: 0.0337 | ID_Loss: 0.0805
+2026-03-23 17:48:01,354 - INFO - Step 236500 | ID_Cos_Sim_Mean: 0.9136 | ID_Cos_Sim_Std: 0.0185
+2026-03-23 17:51:40,912 - INFO - Step 237000 | ID_Cos_Sim_Mean: 0.9349 | ID_Cos_Sim_Std: 0.0051
+2026-03-23 17:51:41,125 - INFO - Step 237000 | Grad_Norms: {'id_proj': 2.259173631668091, 'id_fusion': 3.427199408179149e-05, 'avg_scale': 0.0044532211431942414} | Diff_Loss: 0.0324 | ID_Loss: 0.0651
+2026-03-23 17:55:22,459 - INFO - Step 237500 | ID_Cos_Sim_Mean: 0.9104 | ID_Cos_Sim_Std: 0.0296
+2026-03-23 17:59:02,352 - INFO - Step 238000 | ID_Cos_Sim_Mean: 0.9353 | ID_Cos_Sim_Std: 0.0085
+2026-03-23 17:59:02,564 - INFO - Step 238000 | Grad_Norms: {'id_proj': 2.3129189014434814, 'id_fusion': 2.6116920707863756e-05, 'avg_scale': 0.00492991387454822} | Diff_Loss: 0.0322 | ID_Loss: 0.0647
+2026-03-23 18:02:43,372 - INFO - Step 238500 | ID_Cos_Sim_Mean: 0.9403 | ID_Cos_Sim_Std: 0.0036
+2026-03-23 18:06:24,290 - INFO - Step 239000 | ID_Cos_Sim_Mean: 0.9232 | ID_Cos_Sim_Std: 0.0189
+2026-03-23 18:06:24,502 - INFO - Step 239000 | Grad_Norms: {'id_proj': 2.5091476440429688, 'id_fusion': 0.00023739923199173063, 'avg_scale': 0.008851720322809342} | Diff_Loss: 0.1842 | ID_Loss: 0.0768
+2026-03-23 18:10:04,265 - INFO - Step 239500 | ID_Cos_Sim_Mean: 0.9190 | ID_Cos_Sim_Std: 0.0260
+2026-03-23 18:13:45,810 - INFO - Step 240000 | ID_Cos_Sim_Mean: 0.9059 | ID_Cos_Sim_Std: 0.0431
+2026-03-23 18:13:46,022 - INFO - Step 240000 | Grad_Norms: {'id_proj': 3.189607858657837, 'id_fusion': 7.97398533904925e-05, 'avg_scale': 0.010929446825684863} | Diff_Loss: 0.1919 | ID_Loss: 0.0941
+2026-03-23 18:17:25,851 - INFO - Step 240500 | ID_Cos_Sim_Mean: 0.8931 | ID_Cos_Sim_Std: 0.0813
+2026-03-23 18:21:06,823 - INFO - Step 241000 | ID_Cos_Sim_Mean: 0.8886 | ID_Cos_Sim_Std: 0.0013
+2026-03-23 18:21:07,035 - INFO - Step 241000 | Grad_Norms: {'id_proj': 1.851456642150879, 'id_fusion': 8.239948328991886e-06, 'avg_scale': 0.00570298892489518} | Diff_Loss: 0.3923 | ID_Loss: 0.1114
+2026-03-23 18:24:47,442 - INFO - Step 241500 | ID_Cos_Sim_Mean: 0.8931 | ID_Cos_Sim_Std: 0.0005
+2026-03-23 18:25:18,804 - INFO - Epoch 29/50 | Step 241570 | Loss: 0.5198 | Diff_Loss: 0.1958 | ID_Loss: 0.1080 | ROI_Ratio: 0.293 | LR: 3.50e-06
+2026-03-23 18:28:28,301 - INFO - Step 242000 | ID_Cos_Sim_Mean: 0.9288 | ID_Cos_Sim_Std: 0.0115
+2026-03-23 18:28:28,514 - INFO - Step 242000 | Grad_Norms: {'id_proj': 0.8037643432617188, 'id_fusion': 2.3523334675701335e-05, 'avg_scale': 0.002871306445740629} | Diff_Loss: 0.3284 | ID_Loss: 0.0712
+2026-03-23 18:32:09,829 - INFO - Step 242500 | ID_Cos_Sim_Mean: 0.8751 | ID_Cos_Sim_Std: 0.0265
+2026-03-23 18:35:49,225 - INFO - Step 243000 | ID_Cos_Sim_Mean: 0.9191 | ID_Cos_Sim_Std: 0.0380
+2026-03-23 18:35:49,437 - INFO - Step 243000 | Grad_Norms: {'id_proj': 2.7762746810913086, 'id_fusion': 8.051079930737615e-05, 'avg_scale': 0.007815129727532621} | Diff_Loss: 0.1267 | ID_Loss: 0.0809
+2026-03-23 18:39:30,017 - INFO - Step 243500 | ID_Cos_Sim_Mean: 0.8903 | ID_Cos_Sim_Std: 0.0427
+2026-03-23 18:43:10,633 - INFO - Step 244000 | ID_Cos_Sim_Mean: 0.8952 | ID_Cos_Sim_Std: 0.0691
+2026-03-23 18:43:10,847 - INFO - Step 244000 | Grad_Norms: {'id_proj': 5.020685195922852, 'id_fusion': 0.0002754507295321673, 'avg_scale': 0.010334349621189176} | Diff_Loss: 0.1171 | ID_Loss: 0.1048
+2026-03-23 18:46:51,367 - INFO - Step 244500 | ID_Cos_Sim_Mean: 0.9424 | ID_Cos_Sim_Std: 0.0190
+2026-03-23 18:50:32,916 - INFO - Step 245000 | ID_Cos_Sim_Mean: 0.8755 | ID_Cos_Sim_Std: 0.0047
+2026-03-23 18:50:33,128 - INFO - Step 245000 | Grad_Norms: {'id_proj': 5.412080764770508, 'id_fusion': 0.00011765919771278277, 'avg_scale': 0.005930721901677316} | Diff_Loss: 0.2000 | ID_Loss: 0.1245
+2026-03-23 18:54:12,019 - INFO - Step 245500 | ID_Cos_Sim_Mean: 0.9325 | ID_Cos_Sim_Std: 0.0492
+2026-03-23 18:57:53,196 - INFO - Step 246000 | ID_Cos_Sim_Mean: 0.8154 | ID_Cos_Sim_Std: 0.1673
+2026-03-23 18:57:53,409 - INFO - Step 246000 | Grad_Norms: {'id_proj': 1.5871047973632812, 'id_fusion': 4.176446600467898e-05, 'avg_scale': 0.002961109729767486} | Diff_Loss: 0.3997 | ID_Loss: 0.1846
+2026-03-23 19:01:33,921 - INFO - Step 246500 | ID_Cos_Sim_Mean: 0.9373 | ID_Cos_Sim_Std: 0.0048
+2026-03-23 19:05:14,145 - INFO - Step 247000 | ID_Cos_Sim_Mean: 0.9132 | ID_Cos_Sim_Std: 0.0146
+2026-03-23 19:05:14,357 - INFO - Step 247000 | Grad_Norms: {'id_proj': 3.189383029937744, 'id_fusion': 7.818577432772145e-05, 'avg_scale': 0.004102232453078614} | Diff_Loss: 0.1875 | ID_Loss: 0.0868
+2026-03-23 19:08:56,010 - INFO - Step 247500 | ID_Cos_Sim_Mean: 0.9218 | ID_Cos_Sim_Std: 0.0178
+2026-03-23 19:12:35,211 - INFO - Step 248000 | ID_Cos_Sim_Mean: 0.9370 | ID_Cos_Sim_Std: 0.0263
+2026-03-23 19:12:35,423 - INFO - Step 248000 | Grad_Norms: {'id_proj': 1.9997797012329102, 'id_fusion': 3.7371466987679014e-06, 'avg_scale': 0.00518895328787039} | Diff_Loss: 0.0453 | ID_Loss: 0.0630
+2026-03-23 19:16:16,512 - INFO - Step 248500 | ID_Cos_Sim_Mean: 0.9255 | ID_Cos_Sim_Std: 0.0277
+2026-03-23 19:19:56,728 - INFO - Step 249000 | ID_Cos_Sim_Mean: 0.9274 | ID_Cos_Sim_Std: 0.0272
+2026-03-23 19:19:56,940 - INFO - Step 249000 | Grad_Norms: {'id_proj': 1.437447190284729, 'id_fusion': 4.4550302845891565e-05, 'avg_scale': 0.003808199388004141} | Diff_Loss: 0.2093 | ID_Loss: 0.0726
+2026-03-23 19:23:37,179 - INFO - Step 249500 | ID_Cos_Sim_Mean: 0.8996 | ID_Cos_Sim_Std: 0.0358
+2026-03-23 19:26:33,818 - INFO - Epoch 30/50 | Step 249900 | Loss: 0.5148 | Diff_Loss: 0.1961 | ID_Loss: 0.1062 | ROI_Ratio: 0.299 | LR: 3.63e-06
+2026-03-23 19:27:19,114 - INFO - Step 250000 | ID_Cos_Sim_Mean: 0.9388 | ID_Cos_Sim_Std: 0.0245
+2026-03-23 19:27:19,327 - INFO - Step 250000 | Grad_Norms: {'id_proj': 2.558422565460205, 'id_fusion': 0.00010443359497003257, 'avg_scale': 0.005583646459854208} | Diff_Loss: 0.0299 | ID_Loss: 0.0612
+2026-03-23 19:30:59,605 - INFO - Step 250500 | ID_Cos_Sim_Mean: 0.9528 | ID_Cos_Sim_Std: 0.0206
+2026-03-23 19:34:41,230 - INFO - Step 251000 | ID_Cos_Sim_Mean: 0.7891 | ID_Cos_Sim_Std: 0.2117
+2026-03-23 19:34:41,442 - INFO - Step 251000 | Grad_Norms: {'id_proj': 1.2313400506973267, 'id_fusion': 5.9629739553201944e-05, 'avg_scale': 0.003583185908382802} | Diff_Loss: 0.4536 | ID_Loss: 0.2109
+2026-03-23 19:38:20,690 - INFO - Step 251500 | ID_Cos_Sim_Mean: 0.8099 | ID_Cos_Sim_Std: 0.0897
+2026-03-23 19:42:01,808 - INFO - Step 252000 | ID_Cos_Sim_Mean: 0.9344 | ID_Cos_Sim_Std: 0.0123
+2026-03-23 19:42:02,020 - INFO - Step 252000 | Grad_Norms: {'id_proj': 1.5230942964553833, 'id_fusion': 2.9121263651177287e-05, 'avg_scale': 0.003349251241843376} | Diff_Loss: 0.2550 | ID_Loss: 0.0656
+2026-03-23 19:45:41,507 - INFO - Step 252500 | ID_Cos_Sim_Mean: 0.9458 | ID_Cos_Sim_Std: 0.0086
+2026-03-23 19:49:22,279 - INFO - Step 253000 | ID_Cos_Sim_Mean: 0.9039 | ID_Cos_Sim_Std: 0.0032
+2026-03-23 19:49:22,490 - INFO - Step 253000 | Grad_Norms: {'id_proj': 2.618560314178467, 'id_fusion': 9.994312858907506e-05, 'avg_scale': 0.004136926847422728} | Diff_Loss: 0.2630 | ID_Loss: 0.0961
+2026-03-23 19:53:03,499 - INFO - Step 253500 | ID_Cos_Sim_Mean: 0.7995 | ID_Cos_Sim_Std: 0.2297
+2026-03-23 19:56:42,915 - INFO - Step 254000 | ID_Cos_Sim_Mean: 0.8862 | ID_Cos_Sim_Std: 0.0095
+2026-03-23 19:56:43,128 - INFO - Step 254000 | Grad_Norms: {'id_proj': 2.728057622909546, 'id_fusion': 2.1876903701922856e-05, 'avg_scale': 0.005649577381063864} | Diff_Loss: 0.3285 | ID_Loss: 0.1138
+2026-03-23 20:00:24,732 - INFO - Step 254500 | ID_Cos_Sim_Mean: 0.9235 | ID_Cos_Sim_Std: 0.0174
+2026-03-23 20:04:04,568 - INFO - Step 255000 | ID_Cos_Sim_Mean: 0.9368 | ID_Cos_Sim_Std: 0.0149
+2026-03-23 20:04:04,780 - INFO - Step 255000 | Grad_Norms: {'id_proj': 4.010760307312012, 'id_fusion': 3.783865031437017e-05, 'avg_scale': 0.006956072258617496} | Diff_Loss: 0.0740 | ID_Loss: 0.0632
+2026-03-23 20:07:45,636 - INFO - Step 255500 | ID_Cos_Sim_Mean: 0.9104 | ID_Cos_Sim_Std: 0.0348
+2026-03-23 20:11:26,500 - INFO - Step 256000 | ID_Cos_Sim_Mean: 0.8810 | ID_Cos_Sim_Std: 0.0112
+2026-03-23 20:11:26,714 - INFO - Step 256000 | Grad_Norms: {'id_proj': 1.9392396211624146, 'id_fusion': 3.824494706350379e-05, 'avg_scale': 0.00422950614211004} | Diff_Loss: 0.4132 | ID_Loss: 0.1190
+2026-03-23 20:15:06,339 - INFO - Step 256500 | ID_Cos_Sim_Mean: 0.8960 | ID_Cos_Sim_Std: 0.0136
+2026-03-23 20:18:47,836 - INFO - Step 257000 | ID_Cos_Sim_Mean: 0.9475 | ID_Cos_Sim_Std: 0.0064
+2026-03-23 20:18:48,047 - INFO - Step 257000 | Grad_Norms: {'id_proj': 1.9564993381500244, 'id_fusion': 5.7641636885819025e-06, 'avg_scale': 0.0029991253424554998} | Diff_Loss: 0.1901 | ID_Loss: 0.0525
+2026-03-23 20:22:27,585 - INFO - Step 257500 | ID_Cos_Sim_Mean: 0.9293 | ID_Cos_Sim_Std: 0.0296
+2026-03-23 20:26:08,438 - INFO - Step 258000 | ID_Cos_Sim_Mean: 0.9093 | ID_Cos_Sim_Std: 0.0014
+2026-03-23 20:26:08,654 - INFO - Step 258000 | Grad_Norms: {'id_proj': 2.386361598968506, 'id_fusion': 7.548011490143836e-05, 'avg_scale': 0.005587055544310715} | Diff_Loss: 0.1342 | ID_Loss: 0.0907
+2026-03-23 20:27:49,350 - INFO - Epoch 31/50 | Step 258230 | Loss: 0.5061 | Diff_Loss: 0.1972 | ID_Loss: 0.1030 | ROI_Ratio: 0.296 | LR: 3.75e-06
+2026-03-23 20:29:49,207 - INFO - Step 258500 | ID_Cos_Sim_Mean: 0.7489 | ID_Cos_Sim_Std: 0.2159
+2026-03-23 20:33:29,668 - INFO - Step 259000 | ID_Cos_Sim_Mean: 0.9071 | ID_Cos_Sim_Std: 0.0048
+2026-03-23 20:33:29,881 - INFO - Step 259000 | Grad_Norms: {'id_proj': 2.3454482555389404, 'id_fusion': 1.4856863344903104e-05, 'avg_scale': 0.003917832955266931} | Diff_Loss: 0.2682 | ID_Loss: 0.0929
+2026-03-23 20:37:11,597 - INFO - Step 259500 | ID_Cos_Sim_Mean: 0.8996 | ID_Cos_Sim_Std: 0.0193
+2026-03-23 20:40:50,756 - INFO - Step 260000 | ID_Cos_Sim_Mean: 0.9317 | ID_Cos_Sim_Std: 0.0060
+2026-03-23 20:40:50,970 - INFO - Step 260000 | Grad_Norms: {'id_proj': 2.7638423442840576, 'id_fusion': 0.00011097411334048957, 'avg_scale': 0.005578128214438038} | Diff_Loss: 0.0542 | ID_Loss: 0.0683
+2026-03-23 20:44:32,005 - INFO - Step 260500 | ID_Cos_Sim_Mean: 0.9274 | ID_Cos_Sim_Std: 0.0058
+2026-03-23 20:48:12,226 - INFO - Step 261000 | ID_Cos_Sim_Mean: 0.9437 | ID_Cos_Sim_Std: 0.0214
+2026-03-23 20:48:12,439 - INFO - Step 261000 | Grad_Norms: {'id_proj': 1.6904232501983643, 'id_fusion': 5.718761167372577e-05, 'avg_scale': 0.005026100537179445} | Diff_Loss: 0.0648 | ID_Loss: 0.0563
+2026-03-23 20:51:52,777 - INFO - Step 261500 | ID_Cos_Sim_Mean: 0.9207 | ID_Cos_Sim_Std: 0.0251
+2026-03-23 20:55:34,503 - INFO - Step 262000 | ID_Cos_Sim_Mean: 0.9032 | ID_Cos_Sim_Std: 0.0212
+2026-03-23 20:55:34,715 - INFO - Step 262000 | Grad_Norms: {'id_proj': 3.0286970138549805, 'id_fusion': 6.689762813039124e-05, 'avg_scale': 0.009830257346678195} | Diff_Loss: 0.1461 | ID_Loss: 0.0968
+2026-03-23 20:59:14,027 - INFO - Step 262500 | ID_Cos_Sim_Mean: 0.8617 | ID_Cos_Sim_Std: 0.0525
+2026-03-23 21:02:55,202 - INFO - Step 263000 | ID_Cos_Sim_Mean: 0.8805 | ID_Cos_Sim_Std: 0.0380
+2026-03-23 21:02:55,414 - INFO - Step 263000 | Grad_Norms: {'id_proj': 4.115528583526611, 'id_fusion': 5.4072872444521636e-05, 'avg_scale': 0.011132565843581688} | Diff_Loss: 0.0473 | ID_Loss: 0.1195
+2026-03-23 21:06:35,526 - INFO - Step 263500 | ID_Cos_Sim_Mean: 0.8353 | ID_Cos_Sim_Std: 0.0839
+2026-03-23 21:10:16,155 - INFO - Step 264000 | ID_Cos_Sim_Mean: 0.9218 | ID_Cos_Sim_Std: 0.0335
+2026-03-23 21:10:16,367 - INFO - Step 264000 | Grad_Norms: {'id_proj': 1.5028220415115356, 'id_fusion': 3.2471514714416116e-05, 'avg_scale': 0.0030622208851127652} | Diff_Loss: 0.2672 | ID_Loss: 0.0782
+2026-03-23 21:13:57,551 - INFO - Step 264500 | ID_Cos_Sim_Mean: 0.9464 | ID_Cos_Sim_Std: 0.0283
+2026-03-23 21:17:37,548 - INFO - Step 265000 | ID_Cos_Sim_Mean: 0.9474 | ID_Cos_Sim_Std: 0.0017
+2026-03-23 21:17:37,760 - INFO - Step 265000 | Grad_Norms: {'id_proj': 3.507838249206543, 'id_fusion': 0.00011817451741080731, 'avg_scale': 0.00912657228639091} | Diff_Loss: 0.0246 | ID_Loss: 0.0526
+2026-03-23 21:21:18,901 - INFO - Step 265500 | ID_Cos_Sim_Mean: 0.9488 | ID_Cos_Sim_Std: 0.0229
+2026-03-23 21:24:58,795 - INFO - Step 266000 | ID_Cos_Sim_Mean: 0.9081 | ID_Cos_Sim_Std: 0.0569
+2026-03-23 21:24:59,008 - INFO - Step 266000 | Grad_Norms: {'id_proj': 3.4320101737976074, 'id_fusion': 4.4548778532771394e-05, 'avg_scale': 0.00962183654837645} | Diff_Loss: 0.0971 | ID_Loss: 0.0919
+2026-03-23 21:28:39,680 - INFO - Step 266500 | ID_Cos_Sim_Mean: 0.9187 | ID_Cos_Sim_Std: 0.0093
+2026-03-23 21:29:05,703 - INFO - Epoch 32/50 | Step 266560 | Loss: 0.5026 | Diff_Loss: 0.1979 | ID_Loss: 0.1016 | ROI_Ratio: 0.300 | LR: 3.88e-06
+2026-03-23 21:32:20,547 - INFO - Step 267000 | ID_Cos_Sim_Mean: 0.8966 | ID_Cos_Sim_Std: 0.0622
+2026-03-23 21:32:20,760 - INFO - Step 267000 | Grad_Norms: {'id_proj': 3.553291082382202, 'id_fusion': 0.00010377096623415127, 'avg_scale': 0.011334551263644244} | Diff_Loss: 0.1199 | ID_Loss: 0.1034
+2026-03-23 21:36:01,272 - INFO - Step 267500 | ID_Cos_Sim_Mean: 0.9022 | ID_Cos_Sim_Std: 0.0155
+2026-03-23 21:39:42,569 - INFO - Step 268000 | ID_Cos_Sim_Mean: 0.9295 | ID_Cos_Sim_Std: 0.0513
+2026-03-23 21:39:42,792 - INFO - Step 268000 | Grad_Norms: {'id_proj': 2.0144660472869873, 'id_fusion': 5.387572673498653e-05, 'avg_scale': 0.004819101902739931} | Diff_Loss: 0.2481 | ID_Loss: 0.0705
+2026-03-23 21:43:22,629 - INFO - Step 268500 | ID_Cos_Sim_Mean: 0.9131 | ID_Cos_Sim_Std: 0.0166
+2026-03-23 21:47:03,834 - INFO - Step 269000 | ID_Cos_Sim_Mean: 0.8636 | ID_Cos_Sim_Std: 0.0520
+2026-03-23 21:47:04,047 - INFO - Step 269000 | Grad_Norms: {'id_proj': 3.0328054428100586, 'id_fusion': 6.297147774603218e-05, 'avg_scale': 0.012889865312899929} | Diff_Loss: 0.2163 | ID_Loss: 0.1364
+2026-03-23 21:50:43,775 - INFO - Step 269500 | ID_Cos_Sim_Mean: 0.9078 | ID_Cos_Sim_Std: 0.0428
+2026-03-23 21:54:24,720 - INFO - Step 270000 | ID_Cos_Sim_Mean: 0.9317 | ID_Cos_Sim_Std: 0.0299
+2026-03-23 21:54:24,932 - INFO - Step 270000 | Grad_Norms: {'id_proj': 2.11423921585083, 'id_fusion': 9.947041689883918e-05, 'avg_scale': 0.002893565847443824} | Diff_Loss: 0.2601 | ID_Loss: 0.0683
+2026-03-23 21:58:06,002 - INFO - Step 270500 | ID_Cos_Sim_Mean: 0.9150 | ID_Cos_Sim_Std: 0.0098
+2026-03-23 22:01:45,650 - INFO - Step 271000 | ID_Cos_Sim_Mean: 0.9041 | ID_Cos_Sim_Std: 0.0061
+2026-03-23 22:01:45,862 - INFO - Step 271000 | Grad_Norms: {'id_proj': 3.5999069213867188, 'id_fusion': 5.5243155657080933e-05, 'avg_scale': 0.014154240450807265} | Diff_Loss: 0.0544 | ID_Loss: 0.0959
+2026-03-23 22:05:27,386 - INFO - Step 271500 | ID_Cos_Sim_Mean: 0.9292 | ID_Cos_Sim_Std: 0.0025
+2026-03-23 22:09:07,372 - INFO - Step 272000 | ID_Cos_Sim_Mean: 0.8041 | ID_Cos_Sim_Std: 0.1600
+2026-03-23 22:09:07,584 - INFO - Step 272000 | Grad_Norms: {'id_proj': 3.7700979709625244, 'id_fusion': 8.237161091528833e-05, 'avg_scale': 0.005485500299982959} | Diff_Loss: 0.1200 | ID_Loss: 0.1959
+2026-03-23 22:12:48,372 - INFO - Step 272500 | ID_Cos_Sim_Mean: 0.9270 | ID_Cos_Sim_Std: 0.0540
+2026-03-23 22:16:29,303 - INFO - Step 273000 | ID_Cos_Sim_Mean: 0.9345 | ID_Cos_Sim_Std: 0.0423
+2026-03-23 22:16:29,515 - INFO - Step 273000 | Grad_Norms: {'id_proj': 2.0779976844787598, 'id_fusion': 3.239984653191641e-05, 'avg_scale': 0.006391189723217394} | Diff_Loss: 0.1470 | ID_Loss: 0.0655
+2026-03-23 22:20:09,331 - INFO - Step 273500 | ID_Cos_Sim_Mean: 0.8897 | ID_Cos_Sim_Std: 0.0893
+2026-03-23 22:23:50,864 - INFO - Step 274000 | ID_Cos_Sim_Mean: 0.9155 | ID_Cos_Sim_Std: 0.0245
+2026-03-23 22:23:51,076 - INFO - Step 274000 | Grad_Norms: {'id_proj': 2.5256965160369873, 'id_fusion': 0.0001246573228854686, 'avg_scale': 0.005264159828584525} | Diff_Loss: 0.0597 | ID_Loss: 0.0845
+2026-03-23 22:27:30,950 - INFO - Step 274500 | ID_Cos_Sim_Mean: 0.9332 | ID_Cos_Sim_Std: 0.0134
+2026-03-23 22:30:23,422 - INFO - Epoch 33/50 | Step 274890 | Loss: 0.4888 | Diff_Loss: 0.1944 | ID_Loss: 0.0981 | ROI_Ratio: 0.297 | LR: 4.00e-06
+2026-03-23 22:31:12,455 - INFO - Step 275000 | ID_Cos_Sim_Mean: 0.9049 | ID_Cos_Sim_Std: 0.0155
+2026-03-23 22:31:12,667 - INFO - Step 275000 | Grad_Norms: {'id_proj': 2.759643077850342, 'id_fusion': 5.2124196372460574e-05, 'avg_scale': 0.006203292391717241} | Diff_Loss: 0.1810 | ID_Loss: 0.0951
+2026-03-23 22:34:52,436 - INFO - Step 275500 | ID_Cos_Sim_Mean: 0.9252 | ID_Cos_Sim_Std: 0.0163
+2026-03-23 22:38:33,312 - INFO - Step 276000 | ID_Cos_Sim_Mean: 0.9370 | ID_Cos_Sim_Std: 0.0046
+2026-03-23 22:38:33,523 - INFO - Step 276000 | Grad_Norms: {'id_proj': 1.9434938430786133, 'id_fusion': 1.6357784261344932e-05, 'avg_scale': 0.004557801223199931} | Diff_Loss: 0.1033 | ID_Loss: 0.0630
+2026-03-23 22:42:14,308 - INFO - Step 276500 | ID_Cos_Sim_Mean: 0.9258 | ID_Cos_Sim_Std: 0.0098
+2026-03-23 22:45:54,192 - INFO - Step 277000 | ID_Cos_Sim_Mean: 0.9188 | ID_Cos_Sim_Std: 0.0154
+2026-03-23 22:45:54,404 - INFO - Step 277000 | Grad_Norms: {'id_proj': 3.473982095718384, 'id_fusion': 2.0481158571783453e-05, 'avg_scale': 0.008245281787822023} | Diff_Loss: 0.1193 | ID_Loss: 0.0812
+2026-03-23 22:49:35,864 - INFO - Step 277500 | ID_Cos_Sim_Mean: 0.9258 | ID_Cos_Sim_Std: 0.0149
+2026-03-23 22:53:15,331 - INFO - Step 278000 | ID_Cos_Sim_Mean: 0.9466 | ID_Cos_Sim_Std: 0.0260
+2026-03-23 22:53:15,543 - INFO - Step 278000 | Grad_Norms: {'id_proj': 2.58510160446167, 'id_fusion': 1.9020266336156055e-05, 'avg_scale': 0.007268677321007999} | Diff_Loss: 0.0049 | ID_Loss: 0.0534
+2026-03-23 22:56:56,770 - INFO - Step 278500 | ID_Cos_Sim_Mean: 0.8894 | ID_Cos_Sim_Std: 0.0015
+2026-03-23 23:00:37,320 - INFO - Step 279000 | ID_Cos_Sim_Mean: 0.9135 | ID_Cos_Sim_Std: 0.0332
+2026-03-23 23:00:37,532 - INFO - Step 279000 | Grad_Norms: {'id_proj': 1.4161972999572754, 'id_fusion': 6.059179213480093e-06, 'avg_scale': 0.0026124401119886898} | Diff_Loss: 0.3691 | ID_Loss: 0.0865
+2026-03-23 23:04:17,481 - INFO - Step 279500 | ID_Cos_Sim_Mean: 0.9253 | ID_Cos_Sim_Std: 0.0670
+2026-03-23 23:07:58,889 - INFO - Step 280000 | ID_Cos_Sim_Mean: 0.9040 | ID_Cos_Sim_Std: 0.0599
+2026-03-23 23:07:59,102 - INFO - Step 280000 | Grad_Norms: {'id_proj': 3.3385608196258545, 'id_fusion': 0.0002163478930015117, 'avg_scale': 0.004812671759282239} | Diff_Loss: 0.1001 | ID_Loss: 0.0960
+2026-03-23 23:11:38,587 - INFO - Step 280500 | ID_Cos_Sim_Mean: 0.8813 | ID_Cos_Sim_Std: 0.0389

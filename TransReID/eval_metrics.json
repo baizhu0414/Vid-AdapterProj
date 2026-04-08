@@ -1,0 +1,7 @@
+{
+  "IF": 0.509603,
+  "GSR": 0.04,
+  "n_generated": 50,
+  "ckpt": "./saved_vehicle_model/adapter/vehicle_model_epoch_30.pth",
+  "prompt": "a blue sedan running in a rainy day"
+}
